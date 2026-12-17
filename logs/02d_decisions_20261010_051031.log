@@ -1,0 +1,72 @@
+[05:10:31] 日志文件：<PROJ_DIR>/logs/02d_decisions_20261010_051031.log
+[05:10:31] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[05:10:31] 核对通过：02 与 02b 的 39 个样本一致
+[05:10:31] 核对通过：02b 表中的记录性别与 02 一致
+[05:10:31] ==== 第一部分：单核数据的表达性别 ====
+[05:10:31] 核对通过：单核合并计数与样本表一致
+[05:10:31] 核对通过：XIST 与 Y 特有基因均在单核数据中
+[05:10:31] 单核 96 个样本：表达性别与记录一致 95 个
+[05:10:31] 单核中表达性别与记录不一致的样本（构建解卷积参考时另行处理）：
+ sample_id   donor Region Sex Sex_expr XIST_cpm chrY_cpm sex_log2ratio
+  ADDS_128 2004-33    PCC   F        M  114.424 570.1072      2.306818
+[05:10:31] 单核中 XIST 与 Y 基因比值接近 1、性别信号不清的样本（提示可能混有他人细胞）：
+ sample_id   donor Region Sex XIST_cpm chrY_cpm sex_log2ratio
+   ADDS_19 MD-4870    FCX   F 288.4241 242.9053    -0.2468644
+[05:10:31] 与 Visium 重叠的供者 14 位
+   donor              visium_sample Diagnosis sex_record sex_visium_expr sex_snrna_expr
+ 2005-30         Dec_13_2021_Human4     AD_DS          F               F    FCX:F PCC:F
+ 2008-38         Dec_20_2021_Human4     AD_DS          F               F          FCX:F
+ 2009-35 Nov_24_2021_VisiumHuman_16     AD_DS          F               F    FCX:F PCC:F
+ 2010-31         Dec_13_2021_Human8     AD_DS          F               F    PCC:F FCX:F
+ 2013-10  Nov_24_2021_VisiumHuman_4     AD_DS          M               M          FCX:M
+  2015-2                 Oct_2021_4     AD_DS          M               F    PCC:M FCX:M
+ 2015-48  Nov_24_2021_VisiumHuman_8     AD_DS          F               F    FCX:F PCC:F
+ 2017-31 Nov_24_2021_VisiumHuman_12     AD_DS          F               F    FCX:F PCC:F
+ 2017-39         Dec_20_2021_Human8     AD_DS          M               M    PCC:M FCX:M
+  2017-7                 Oct_2021_8     AD_DS          F               M    PCC:F FCX:F
+ 1993-16         Dec_13_2021_Human1   Control          F               M    PCC:F FCX:F
+ 1993-51         Dec_20_2021_Human5   Control          M               M    PCC:M FCX:M
+ 1999-10         Dec_13_2021_Human5   Control          M               M    FCX:M PCC:M
+  1999-2                 Oct_2021_1   Control          F               M    FCX:F PCC:F
+[05:10:31] 核对通过：单核数据中供者 1993-16 的全部样本（2 份）表达与记录均为女性
+[05:10:31] 核对通过：Dec_13_2021_Human1 记录为 1993-16，表达为男性：二者不是同一人
+[05:10:31] ==== 第二部分：Oct_2021 批次 ====
+[05:10:31] 核对通过：表达性别与记录不一致的样本恰为 Oct_2021 全部 8 个加 Dec_13_2021_Human1
+[05:10:31] 核对通过：Oct_2021_1 与 Oct_2021_5：诊断相同（Control）、捕获区相同、分处两张芯片
+[05:10:31] 核对通过：Oct_2021_1 与 Oct_2021_5：记录性别相反，各自的表达性别等于对方的记录性别
+[05:10:31] 核对通过：Oct_2021_2 与 Oct_2021_6：诊断相同（earlyAD）、捕获区相同、分处两张芯片
+[05:10:31] 核对通过：Oct_2021_2 与 Oct_2021_6：记录性别相反，各自的表达性别等于对方的记录性别
+[05:10:31] 核对通过：Oct_2021_3 与 Oct_2021_7：诊断相同（AD）、捕获区相同、分处两张芯片
+[05:10:31] 核对通过：Oct_2021_3 与 Oct_2021_7：记录性别相反，各自的表达性别等于对方的记录性别
+[05:10:31] 核对通过：Oct_2021_4 与 Oct_2021_8：诊断相同（AD_DS）、捕获区相同、分处两张芯片
+[05:10:31] 核对通过：Oct_2021_4 与 Oct_2021_8：记录性别相反，各自的表达性别等于对方的记录性别
+[05:10:31] ==== 第三部分：最终样本表 ====
+[05:10:31] 核对通过：按 R1 修正后，其余 38 个样本记录性别与表达性别全部一致
+[05:10:31] 核对通过：诊断标签未被改动
+[05:10:31] 核对通过：修正后每个供者仍只对应一个样本
+[05:10:31] 各分析集样本数（按诊断）：
+         Control earlyAD AD AD_DS 合计
+全部          10       9 10    10   39
+主分析         8       9 10    10   37
+纳回低质       9       9 10    10   38
+排除Oct        7       7  8     8   30
+[05:10:31] 被修正或排除的样本：
+             Sample Diagnosis donor_id_recorded donor_id Sex Age RIN in_primary                               exclusion_reason
+         Oct_2021_1   Control            1999-2   1991-6   M  79 9.0      FALSE 斑点检出深度异常低（每斑点检出基因中位数 398）
+         Oct_2021_2   earlyAD           2016-21  2017-14   F  89 5.8       TRUE                                               
+         Oct_2021_3        AD           2017-13  2008-14   M  86 7.5       TRUE                                               
+         Oct_2021_4     AD_DS            2015-2   2017-7   F  47 6.3       TRUE                                               
+         Oct_2021_5   Control            1991-6   1999-2   F  74 8.8       TRUE                                               
+         Oct_2021_6   earlyAD           2017-14  2016-21   M  80 6.8       TRUE                                               
+         Oct_2021_7        AD           2008-14  2017-13   F  89 7.8       TRUE                                               
+         Oct_2021_8     AD_DS            2017-7   2015-2   M  43 7.8       TRUE                                               
+ Dec_13_2021_Human1   Control           1993-16  1993-16   F  64 8.0      FALSE                                   身份无法核实
+[05:10:31] 最终样本表：<PROJ_DIR>/results/02d_decisions/02d_sample_table.csv
+[05:10:31] ==== 第四部分：斑点元数据 ====
+[05:10:31] 核对通过：每个斑点都能对应到最终样本表
+[05:10:31] 核对通过：斑点数与条码顺序不变
+[05:10:31] 核对通过：斑点诊断标签与样本表一致
+[05:10:31] 核对通过：每个样本内性别取值唯一
+[05:10:32] 修正后的斑点元数据：<DATA_DIR>/derived/02d_spot_metadata.rds（115451 行 × 42 列）。下游一律读这一份，不再读 02 号的斑点表
+[05:10:32] 主分析斑点数：108,709
+[05:10:32] 02d 号脚本完成

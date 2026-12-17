@@ -1,0 +1,99 @@
+"sample_id","orig.ident","SampleID","BrainBank","CaseYear","CaseNum","Age","Sex","PMI","APoE","DX","NPDx1","NPDx2","NPDx3","TangleStage","PlaqueStage","RIN","Region","Tissue","Diagnosis","n_nuclei","case_BrainBank","case_CaseYear","case_CaseNum","case_Age","case_Sex","case_PMI","case_DX","case_Region","case_RIN","case_TangleStage","case_PlaqueStage","case_donor_id"
+"ADDS_34","ADDS_2021","34","Maryland",NA,"5562","54","M","16","","Control","Unaffected Control","","","","","7.9","PCC","PCC","Control",3283,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_134","ADDS_2021","134","UCI","1993","16","64","F","8","","Control","Normal - No Pathology Detected","Unused","","","","7.4","PCC","PCC","Control",8067,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_86","ADDS_2021","86","UCI","2005","30","57","F","3","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","6.4","FCX","FCX","DSAD",4595,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_97","ADDS_2021","97","UCI","2017","7","47","F","6.5","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.3","PCC","PCC","DSAD",6797,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_129","ADDS_2021","129","UCI","2010","31","62","F","2.42","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","7.6","PCC","PCC","DSAD",4555,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_52","ADDS_2021","52","Maryland",NA,"6053","44","M","9","","Control","Unaffected Control","","","","","7.2","PCC","PCC","Control",2848,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_31","ADDS_2021","31","Maryland",NA,"5609","54","F","6","","Control","Unaffected Control","","","","","8.8","PCC","PCC","Control",6315,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_24","ADDS_2021","24","Maryland",NA,"5274","64","F","20","","Control","Unaffected Control","","","","","6.7","FCX","FCX","Control",4122,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_10","ADDS_2021","10","Maryland",NA,"5562","54","M","16","","Control","Unaffected Control","","","","","7.9","FCX","FCX","Control",7358,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_26","ADDS_2021","26","UCI","2017","39","58","M","6.07","","DSAD","Trisomy 21 (AD Present)","Vascular Dementia","Unused","Stage 6","Stage C","5.5","PCC","PCC","DSAD",2100,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_115","ADDS_2021","115","Maryland",NA,"5617","59","M","10","","Control","Unaffected Control","","","","","8.3","PCC","PCC","Control",3673,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_83","ADDS_2021","83","Maryland",NA,"5450","48","M","6","","Control","Unaffected Control","","","","","8.4","FCX","FCX","Control",3087,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_66","ADDS_2021","66","Maryland",NA,"1474","50","M","8","","Control","Unaffected Control","","","","","7.4","FCX","FCX","Control",3046,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_128","ADDS_2021","128","UCI","2004","33","50","F","5","e34","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.4","PCC","PCC","DSAD",6421,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_7","ADDS_2021","7","UCI","2008","8","57","F","5.28","e33","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.3","PCC","PCC","DSAD",6514,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_54","ADDS_2021","54","Maryland",NA,"6065","55","M","22","","Control","Unaffected Control","","","","","6.2","FCX","FCX","Control",4173,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_50","ADDS_2021","50","Maryland",NA,"5692","59","M","18","","Control","Unaffected Control","","","","","6.2","FCX","FCX","Control",5318,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_69","ADDS_2021","69","UCI","2007","31","52","F","4.37","e24","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","6.2","FCX","FCX","DSAD",3452,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_82","ADDS_2021","82","UCI","2015","48","55","F","4.58","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","5.9","FCX","FCX","DSAD",2959,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_104","ADDS_2021","104","UCI","2017","7","47","F","6.5","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.3","FCX","FCX","DSAD",2665,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_63","ADDS_2021","63","Maryland",NA,"5111","48","F","9","","Control","Unaffected Control","","","","","5.7","FCX","FCX","Control",3651,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_16","ADDS_2021","16","Maryland",NA,"4870","51","F","4","","DSAD","Down Syndrome;Alzheimer Disease","","","","","7.9","PCC","PCC","DSAD",1843,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_94","ADDS_2021","94","UCI","2009","35","66","F","2.83","e33","DSAD","Trisomy 21 (AD Present)","Vascular Dementia (Amyloid Angiopathy)","Unused","Stage 6","Stage C","5.6","FCX","FCX","DSAD",6657,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_28","ADDS_2021","28","Maryland",NA,"5692","59","M","18","","Control","Unaffected Control","","","","","6.2","PCC","PCC","Control",7794,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_21","ADDS_2021","21","Maryland",NA,"1581","42","M","9","","Control","Unaffected Control","","","","","6.3","FCX","FCX","Control",3337,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_41","ADDS_2021","41","Maryland",NA,"5021","43","F","11","","Control","Unaffected Control","","","","","7.3","PCC","PCC","Control",4007,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_91","ADDS_2021","91","Maryland",NA,"5768","55","M","19","","Control","Unaffected Control","","","","","6.9","FCX","FCX","Control",3707,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_135","ADDS_2021","135","UCI","1993","51","73","M","10.5","","Control","Normal (Mild Vascular Changes)","Unused","","","","6.7","PCC","PCC","Control",4421,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_84","ADDS_2021","84","Maryland",NA,"1039","49","M","9","","Control","Unaffected Control","","","","","7.4","FCX","FCX","Control",3717,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_117","ADDS_2021","117","Maryland",NA,"5768","55","M","19","","Control","Unaffected Control","","","","","6.9","PCC","PCC","Control",4667,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_40","ADDS_2021","40","Maryland",NA,"5551","54","M","9","","Control","Unaffected Control","","","","","8.5","FCX","FCX","Control",3721,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_125","ADDS_2021","125","UCI","2006","29","45","F","2.75","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","6.1","FCX","FCX","DSAD",4258,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_57","ADDS_2021","57","UCI","2017","3","57","M","4.25","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6","FCX","FCX","DSAD",4378,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_71","ADDS_2021","71","Maryland",NA,"5609","54","F","6","","Control","Unaffected Control","","","","","8.8","FCX","FCX","Control",2886,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_9","ADDS_2021","9","Maryland",NA,"5600","57","F","6","","DSAD","Down Syndrome;Alzheimer Disease","","","","","7.9","FCX","FCX","DSAD",3840,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_112","ADDS_2021","112","Maryland",NA,"5120","50","F","7","","Control","Unaffected Control","","","","","6.5","PCC","PCC","Control",2700,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_6","ADDS_2021","6","UCI","2004","23","58","M","3.42","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.9","FCX","FCX","DSAD",2949,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_105","ADDS_2021","105","Maryland",NA,"5540","53","F","11","","Control","Unaffected Control","","","","","7","FCX","FCX","Control",4131,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_75","ADDS_2021","75","Maryland",NA,"1848","58","M","9","","Control","Unaffected Control","","","","","7.8","FCX","FCX","Control",2476,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_27","ADDS_2021","27","UCI","2010","31","62","F","2.42","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","7.4","FCX","FCX","DSAD",1602,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_108","ADDS_2021","108","Maryland",NA,"1673","42","M","11","","Control","Unaffected Control","","","","","7.7","PCC","PCC","Control",4238,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_119","ADDS_2021","119","Maryland",NA,"6065","55","M","22","","Control","Unaffected Control","","","","","6.2","PCC","PCC","Control",1718,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_78","ADDS_2021","78","UCI","2017","39","58","M","6.07","","DSAD","Trisomy 21 (AD Present)","Vascular Dementia","Unused","Stage 6","Stage C","5.2","FCX","FCX","DSAD",2849,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_100","ADDS_2021","100","UCI","2008","38","63","F","3","e33","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","5.9","FCX","FCX","DSAD",6187,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_103","ADDS_2021","103","UCI","2013","10","56","M","4.37","e44","DSAD","Trisomy 21 (AD Present)","Vascular Dementia (Amyloid Angiopathy)","Unused","Stage 6","Stage C","5.9","FCX","FCX","DSAD",2179,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_15","ADDS_2021","15","Maryland",NA,"880","48","F","12","","Control","Unaffected Control","","","","","7.2","PCC","PCC","Control",1120,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_131","ADDS_2021","131","UCI","2015","48","55","F","4.58","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.3","PCC","PCC","DSAD",2667,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_88","ADDS_2021","88","UCI","2007","31","52","F","4.37","e24","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","6.3","PCC","PCC","DSAD",1824,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-99","ADDS_2021","humAD-99","UCI","1999","10","70","M","5.2","","Control","Normal - No Pathology Detected","Unused","","Stage 0","","8.4","FCX","FCX","Control",3317,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-86","ADDS_2021","humAD-86","UCI","1993","16","64","F","8","","Control","Normal - No Pathology Detected","Unused","","","","8","FCX","FCX","Control",3349,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_56","ADDS_2021","56","Maryland",NA,"5510","65","M","10","","DSAD","Down Syndrome;Alzheimer Disease;Congestive Heart Failure","","","","","8.5","PCC","PCC","DSAD",7145,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_60","ADDS_2021","60","Maryland",NA,"1581","42","M","9","","Control","Unaffected Control","","","","","6.3","PCC","PCC","Control",4854,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_48","ADDS_2021","48","UCI","2015","2","43","M","3.87","e23","DSAD","Trisomy 21 (AD Present)","Vascular Dementia (Solitary Infarct)","Unused","Stage 6","Stage C","5.8","PCC","PCC","DSAD",2266,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_79","ADDS_2021","79","Maryland",NA,"1739","48","F","10","","Control","Unaffected Control","","","","","8.5","FCX","FCX","Control",6181,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-98","ADDS_2021","humAD-98","UCI","1999","2","74","F","2.75","","Control","Normal (Mild Braak Changes)","Unused","","Stage 2","","8.8","FCX","FCX","Control",2936,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_121","ADDS_2021","121","Maryland",NA,"5697","67","M","15","","Control","Unaffected Control","","","","","8","PCC","PCC","Control",4603,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_29","ADDS_2021","29","UCI","2009","35","66","F","2.83","e33","DSAD","Trisomy 21 (AD Present)","Vascular Dementia (Amyloid Angiopathy)","Unused","Stage 6","Stage C","6.7","PCC","PCC","DSAD",2200,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_109","ADDS_2021","109","Maryland",NA,"5274","64","F","20","","Control","Unaffected Control","","","","","6.7","PCC","PCC","Control",2655,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_64","ADDS_2021","64","UCI","2008","31","49","M","2.2","e33","DSAD","Alzheimer's disease","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage C","5.9","FCX","FCX","DSAD",4012,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_62","ADDS_2021","62","UCI","2005","30","57","F","3","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","7.2","PCC","PCC","DSAD",6674,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_68","ADDS_2021","68","UCI","2014","21","50","M","4.08","e22","DSAD","Alzheimer's disease","Unused","Unused","Stage 6","Stage C","5","FCX","FCX","DSAD",4230,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_122","ADDS_2021","122","UCI","2017","3","57","M","4.25","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","6.8","PCC","PCC","DSAD",6916,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_18","ADDS_2021","18","UCI","2015","2","43","M","3.87","e23","DSAD","Trisomy 21 (AD Present)","Vascular Dementia (Solitary Infarct)","Unused","Stage 6","Stage C","7.8","FCX","FCX","DSAD",3990,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-87","ADDS_2021","humAD-87","UCI","1993","51","73","M","10.5","","Control","Normal (Mild Vascular Changes)","Unused","","","","6.3","FCX","FCX","Control",10476,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_49","ADDS_2021","49","Maryland",NA,"6151","57","M","5","","DSAD","Down Syndrome;Alzheimer Disease;Lewy Body Variant","","","","","6.1","FCX","FCX","DSAD",6231,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_98","ADDS_2021","98","Maryland",NA,"5021","43","F","11","","Control","Unaffected Control","","","","","7.3","FCX","FCX","Control",4708,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_11","ADDS_2021","11","UCI","2005","7","54","M","4.5","e33","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","5.3","FCX","FCX","DSAD",2549,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_118","ADDS_2021","118","Maryland",NA,"5439","57","M","3","","DSAD","Down Syndrome, NP diagnosis: 1. Senile cerebral disease, Alzheimer's type,  
+diffuse, severe.","","","","","7.4","FCX","FCX","DSAD",3784,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_95","ADDS_2021","95","Maryland",NA,"5600","57","F","6","","DSAD","Down Syndrome;Alzheimer Disease","","","","","7.9","PCC","PCC","DSAD",4128,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_111","ADDS_2021","111","UCI","2006","29","45","F","2.75","28-Jun","DSAD","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage 6","Stage C","5.3","PCC","PCC","DSAD",2623,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_19","ADDS_2021","19","Maryland",NA,"4870","51","F","4","","DSAD","Down Syndrome;Alzheimer Disease","","","","","7.6","FCX","FCX","DSAD",6093,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_107","ADDS_2021","107","Maryland",NA,"5111","48","F","9","","Control","Unaffected Control","","","","","5.7","PCC","PCC","Control",2774,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_132","ADDS_2021","132","Maryland",NA,"1739","48","F","10","","Control","Unaffected Control","","","","","8.5","PCC","PCC","Control",3217,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_136","ADDS_2021","136","UCI","1999","2","74","F","2.75","","Control","Normal (Mild Braak Changes)","Unused","","Stage 2","","5.9","PCC","PCC","Control",4937,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_43","ADDS_2021","43","Maryland",NA,"1610","44","F","11","","Control","Unaffected Control","","","","","8.4","FCX","FCX","Control",3867,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_32","ADDS_2021","32","Maryland",NA,"5617","59","M","10","","Control","Unaffected Control","","","","","8.3","FCX","FCX","Control",3202,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_65","ADDS_2021","65","Maryland",NA,"5450","48","M","6","","Control","Unaffected Control","","","","","8.4","PCC","PCC","Control",3405,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_76","ADDS_2021","76","UCI","2017","31","56","F","5","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage B","6.1","FCX","FCX","DSAD",2426,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_47","ADDS_2021","47","Maryland",NA,"5120","50","F","7","","Control","Unaffected Control","","","","","6.5","FCX","FCX","Control",3317,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_37","ADDS_2021","37","Maryland",NA,"5551","54","M","9","","Control","Unaffected Control","","","","","8.5","PCC","PCC","Control",6619,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_13","ADDS_2021","13","Maryland",NA,"1610","44","F","11","","Control","Unaffected Control","","","","","8.4","PCC","PCC","Control",3376,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_73","ADDS_2021","73","Maryland",NA,"1039","49","M","9","","Control","Unaffected Control","","","","","7.4","PCC","PCC","Control",1765,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_39","ADDS_2021","39","UCI","2008","31","49","M","2.2","e33","DSAD","Alzheimer's disease","Alzheimer's disease","Trisomy 21 (AD Present)","Unused","Stage C","7","PCC","PCC","DSAD",6017,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-97","ADDS_2021","humAD-97","UCI","1997","32","67","M","2.72","","Control","Normal - No Pathology Detected","Unused","","Stage 0","","7.5","FCX","FCX","Control",6551,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_12","ADDS_2021","12","Maryland",NA,"1474","50","M","8","","Control","Unaffected Control","","","","","7.4","PCC","PCC","Control",5541,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_36","ADDS_2021","36","UCI","2017","31","56","F","5","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage B","7.1","PCC","PCC","DSAD",2945,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_humAD-95","ADDS_2021","humAD-95","UCI","1997","27","66","M","10.38","","Control","Normal - No Pathology Detected","Unused","","Stage 0","","6.3","FCX","FCX","Control",3697,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_137","ADDS_2021","137","UCI","1999","10","70","M","5.2","","Control","Normal - No Pathology Detected","Unused","","Stage 0","","6.3","PCC","PCC","Control",3954,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_51","ADDS_2021","51","Maryland",NA,"5540","53","F","11","","Control","Unaffected Control","","","","","7","PCC","PCC","Control",3506,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_53","ADDS_2021","53","Maryland",NA,"5439","57","M","3","","DSAD","Down Syndrome, NP diagnosis: 1. Senile cerebral disease, Alzheimer's type,  
+diffuse, severe.","","","","","7.4","PCC","PCC","DSAD",4046,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_90","ADDS_2021","90","Maryland",NA,"1673","42","M","11","","Control","Unaffected Control","","","","","7.7","FCX","FCX","Control",5359,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_70","ADDS_2021","70","Maryland",NA,"1848","58","M","9","","Control","Unaffected Control","","","","","7.8","PCC","PCC","Control",3322,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_92","ADDS_2021","92","UCI","2014","21","50","M","4.08","e22","DSAD","Alzheimer's disease","Unused","Unused","Stage 6","Stage C","6.6","PCC","PCC","DSAD",2323,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_22","ADDS_2021","22","Maryland",NA,"4530","47","F","7","","DSAD","Down Syndrome;Alzheimer Disease","","","","","5.2","PCC","PCC","DSAD",3738,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_20","ADDS_2021","20","UCI","2015","32","49","M","6.03","","DSAD","Trisomy 21 (AD Present)","Unused","Unused","Stage 6","Stage C","7.9","PCC","PCC","DSAD",3967,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"ADDS_101","ADDS_2021","101","Maryland",NA,"880","48","F","12","","Control","Unaffected Control","","","","","7.2","FCX","FCX","Control",5614,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

@@ -1,0 +1,96 @@
+[05:02:22] 日志文件：<PROJ_DIR>/logs/02c_snrna_inspect_20261010_050222.log
+[05:02:22] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[05:02:22] SeuratObject 5.4.0；Matrix 1.7.5
+[05:02:22] 核对通过：单核对象字节数与 GEO 一致（3,529,564,878）
+[05:02:22] ==== 第一部分：对象结构 ====
+[05:02:22] 开始读入单核对象（文件 3.3 GB，可能需要数分钟）
+[05:02:22] 检测到双层 gzip，再解一层后读入
+[05:03:17] 读入完成，用时 0.9 分钟
+[05:03:17] 对象类：Seurat
+[05:03:17] 对象创建时的 SeuratObject 版本：4.0.2
+[05:03:17] assay RNA：类 Assay
+[05:03:17] 降维结果：scvi, umap
+[05:03:17] 细胞数 396277；元数据 38 列
+[05:03:17] 元数据各列概况（类型、不同取值数、前几个取值）：
+  orig.ident                   factor            1  ADDS_2021
+  nCount_RNA                   numeric       30539  范围 250 至 49990
+  nFeature_RNA                 integer        8598  范围 17 至 9864
+  cell_barcode                 character    249217  AGTGGTCATGGAACAA_9 | ACATTGGCACGCTCGA_20 | GATGAATCTCTTCACA_21 | AAGAGATCAGCAGGAA_2 | GACTAGTAGTACGCAA_14 | CGGATTGCTATC
+  rnd1_well                    integer          48  范围 0 至 47
+  rnd2_well                    integer          96  范围 0 至 95
+  rnd3_well                    integer          96  范围 0 至 95
+  Sublibrary                   character        16  Sublibrary1_S1 | Sublibrary2_S2 | Sublibrary3_S3 | Sublibrary4_S4 | Sublibrary6_S6 | Sublibrary7_S7
+  Batch                        factor            5  Batch1 | Batch2 | Batch3 | Batch4 | Batch5
+  doublet_scores               numeric        2411  范围 0.002432 至 0.8739
+  SampleID                     character        96  34 | 134 | 86 | 97 | 129 | 52
+  BrainBank                    character         2  Maryland | UCI
+  CaseYear                     numeric          15  NA | 1993 | 2005 | 2017 | 2010 | 2004
+  CaseNum                      integer          48  范围 2 至 6151
+  Age                          integer          26  范围 42 至 74
+  Sex                          factor            2  M | F
+  PMI                          numeric          35  范围 2.2 至 22
+  APoE                         character         8   | e33 | e34 | e24 | e44 | e23
+  DX                           character         2  Control | DSAD
+  NPDx1                        character        10  Unaffected Control | Normal - No Pathology Detected | Alzheimer's disease | Trisomy 21 (AD Present) | Down Syndrome;Alzh
+  NPDx2                        character         7   | Unused | Trisomy 21 (AD Present) | Vascular Dementia | Vascular Dementia (Amyloid Angiopathy) | Vascular Dementia (So
+  NPDx3                        character         3   | Unused | Trisomy 21 (AD Present)
+  TangleStage                  character         5   | Stage 6 | Stage 0 | Stage 2 | Unused
+  PlaqueStage                  character         3   | Stage C | Stage B
+  RIN                          numeric          33  范围 5 至 8.8
+  Region                       factor            2  PCC | FCX
+  total_counts_mt              numeric        1440  范围 0 至 4422
+  pct_counts_mt                numeric      157259  范围 0 至 10
+  UMAP_1                       numeric      393114  范围 -7.274 至 19.23
+  UMAP_2                       numeric      392899  范围 -7.487 至 22.18
+  leiden                       factor           29  0 | 23 | 10 | 2 | 12 | 28
+  cell_type                    character        10  EX | INH | OPC | PER | ASC | ODC
+  annotation                   factor           29  EX1 | EX12 | INH3 | EX2 | EX6 | EX15
+  subtype                      factor           16  EX L2-3 | EX L3-5 | INH SST+ | EX L2 | INH PVALB+ | EX L5
+  cell_identity                character        30  EX L2-3 | EX L3-5 | INH SST+ | EX L2 | INH PVALB+ | EX L5
+  Tissue                       character         2  PCC | FCX
+  Sample                       character        96  ADDS_34 | ADDS_134 | ADDS_86 | ADDS_97 | ADDS_129 | ADDS_52
+  Diagnosis                    character         2  Control | DSAD
+[05:03:17] 按 Region 计细胞数：
+
+   FCX    PCC 
+199189 197088 
+[05:03:17] 按 Diagnosis 计细胞数：
+
+Control    DSAD 
+ 226683  169594 
+[05:03:17] 按 Sex 计细胞数：
+
+     F      M 
+185099 211178 
+[05:03:17] 按 Batch 计细胞数：
+
+Batch1 Batch2 Batch3 Batch4 Batch5 
+ 81430  71102  92025  88967  62753 
+[05:03:17] ==== 第二部分：样本层元数据 ====
+[05:03:17] 样本标识列：Sample（96 个样本）
+[05:03:17] 核对通过：样本标识无缺失
+[05:03:21] 样本内恒定、可作样本层信息的列：orig.ident, SampleID, BrainBank, CaseYear, CaseNum, Age, Sex, PMI, APoE, DX, NPDx1, NPDx2, NPDx3, TangleStage, PlaqueStage, RIN, Region, Tissue, Diagnosis
+[05:03:21] 病例信息表：96 行；列：SampleID, Dissection.Group, BrainBank, CaseYear, CaseNum, Age, Sex, PMI, APoE, DX, NPDx1, NPDx2, NPDx3, TangleStage, PlaqueStage, RIN, Region, Randomize, Date of Dissection, RNA con (ng/ul)
+[05:03:21] 核对通过：病例信息表含 SampleID 列
+[05:03:21] 单核样本中能在病例表 SampleID 里找到的：0 / 96
+[05:03:21] 病例表 SampleID 中能在单核样本里找到的：0 / 96
+[05:03:21] 对不上的单核样本标识（最多列 40 个）：ADDS_34, ADDS_134, ADDS_86, ADDS_97, ADDS_129, ADDS_52, ADDS_31, ADDS_24, ADDS_10, ADDS_26, ADDS_115, ADDS_83, ADDS_66, ADDS_128, ADDS_7, ADDS_54, ADDS_50, ADDS_69, ADDS_82, ADDS_104, ADDS_63, ADDS_16, ADDS_94, ADDS_28, ADDS_21, ADDS_41, ADDS_91, ADDS_135, ADDS_84, ADDS_117, ADDS_40, ADDS_125, ADDS_57, ADDS_71, ADDS_9, ADDS_112, ADDS_6, ADDS_105, ADDS_75, ADDS_27
+[05:03:21] 病例表中对不上的 SampleID（最多列 40 个）：15, 101, 73, 84, 12, 66, 21, 60, 13, 43, 90, 108, 79, 132, 70, 75, 41, 98, 63, 107, 47, 112, 24, 109, 65, 83, 51, 105, 37, 40, 10, 34, 31, 71, 32, 115, 28, 50, 121, 91
+[05:03:21] 样本层元数据：<PROJ_DIR>/results/02c_snrna/02c_snrna_samples.csv
+[05:03:21] 与 Visium 相同的供者：0 位：
+[05:03:21] ==== 第三部分：逐样本合并计数 ====
+[05:03:25] 逐细胞元数据：<DATA_DIR>/derived/02c_snrna_cell_metadata.rds
+[05:03:26] 使用 assay RNA：29889 个基因 × 396277 个细胞，类 dgCMatrix
+[05:03:26] 核对通过：计数矩阵非空
+[05:03:26] 核对通过：计数矩阵的细胞顺序与元数据一致
+[05:03:28] 抽查 9,965,774 个非零值：均为非负整数（原始计数）
+[05:03:30] 核对通过：合并计数总和与细胞计数总和一致
+[05:03:32] 逐样本合并计数矩阵：<DATA_DIR>/derived/02c_snrna_pseudobulk_counts.rds（29889 × 96）
+[05:03:32] 身份核对所需基因在单核对象中是否存在：
+    XIST   RPS4Y1    DDX3Y    KDM5D      UTY   EIF1AY    USP9Y      ZFY   NLGN4Y    GSTM1 HLA-DRB5    ERAP2      APP 
+    TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE     TRUE 
+[05:03:32] 细胞类型（列 cell_type）按样本计数：<PROJ_DIR>/results/02c_snrna/02c_snrna_celltype_by_sample.csv
+
+   ASC    END     EX    FBR    INH     MG    ODC    OPC    PER    SMC 
+ 39820   2866 183088   2040  71493  10304  67714  14432   4102    418 
+[05:03:32] 02c 号脚本完成

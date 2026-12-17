@@ -1,0 +1,40 @@
+"Sample","Diagnosis","Sex","batch","XIST_cpm","chrY_cpm","Sex_expr","Sex_match"
+"Dec_13_2021_Human1","Control","Recorded female","Other batches",0,294.375018064636,"M",FALSE
+"Dec_13_2021_Human5","Control","Recorded male","Other batches",0.0680020223801456,286.968534444214,"M",TRUE
+"Dec_20_2021_Human1","Control","Recorded female","Other batches",128.818386756524,0,"F",TRUE
+"Dec_20_2021_Human5","Control","Recorded male","Other batches",0.240860082451223,304.688004300798,"M",TRUE
+"Nov_24_2021_VisiumHuman_1","Control","Recorded male","Other batches",0,322.771823648737,"M",TRUE
+"Nov_24_2021_VisiumHuman_13","Control","Recorded female","Other batches",199.99518265905,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_5","Control","Recorded female","Other batches",252.79699239686,0.600943722021062,"F",TRUE
+"Nov_24_2021_VisiumHuman_9","Control","Recorded male","Other batches",0.074039566151835,290.827415844408,"M",TRUE
+"Oct_2021_1","Control","Recorded female","Oct_2021 batch",0.284444929897125,239.218186043482,"M",FALSE
+"Oct_2021_5","Control","Recorded male","Oct_2021 batch",110.821373303799,0.0556332195300195,"F",FALSE
+"Dec_13_2021_Human2","Early AD","Recorded male","Other batches",0,270.141069503679,"M",TRUE
+"Dec_13_2021_Human6","Early AD","Recorded male","Other batches",0.0695530389565876,281.48114865731,"M",TRUE
+"Dec_20_2021_Human2","Early AD","Recorded male","Other batches",0.0798529619499838,248.582270550299,"M",TRUE
+"Nov_24_2021_VisiumHuman_10","Early AD","Recorded female","Other batches",226.624456695843,1.04918729951779,"F",TRUE
+"Nov_24_2021_VisiumHuman_14","Early AD","Recorded male","Other batches",0.213060116403264,213.060116403264,"M",TRUE
+"Nov_24_2021_VisiumHuman_2","Early AD","Recorded female","Other batches",231.275751528139,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_6","Early AD","Recorded male","Other batches",0.589421939168709,232.379599517263,"M",TRUE
+"Oct_2021_2","Early AD","Recorded male","Oct_2021 batch",372.774956982275,0.194254797802124,"F",FALSE
+"Oct_2021_6","Early AD","Recorded female","Oct_2021 batch",0,312.10986267166,"M",FALSE
+"Dec_13_2021_Human3","Late AD","Recorded female","Other batches",345.733488027748,0,"F",TRUE
+"Dec_13_2021_Human7","Late AD","Recorded female","Other batches",223.667237592792,0.113421520077481,"F",TRUE
+"Dec_20_2021_Human3","Late AD","Recorded female","Other batches",289.195895964656,0.0866115291897743,"F",TRUE
+"Dec_20_2021_Human7","Late AD","Recorded female","Other batches",155.130024865467,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_11","Late AD","Recorded male","Other batches",0.135615801519222,269.061750214137,"M",TRUE
+"Nov_24_2021_VisiumHuman_15","Late AD","Recorded male","Other batches",0.499659981382669,226.845631547732,"M",TRUE
+"Nov_24_2021_VisiumHuman_3","Late AD","Recorded female","Other batches",334.356969390278,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_7","Late AD","Recorded male","Other batches",0,289.109653685864,"M",TRUE
+"Oct_2021_3","Late AD","Recorded female","Oct_2021 batch",0,325.039312502215,"M",FALSE
+"Oct_2021_7","Late AD","Recorded male","Oct_2021 batch",216.798922386969,0.109273650396658,"F",FALSE
+"Dec_13_2021_Human4","DSAD","Recorded female","Other batches",130.563142791399,0.0598913499043116,"F",TRUE
+"Dec_13_2021_Human8","DSAD","Recorded female","Other batches",142.236705830704,0.164056177428725,"F",TRUE
+"Dec_20_2021_Human4","DSAD","Recorded female","Other batches",297.01107491532,0.155747810653026,"F",TRUE
+"Dec_20_2021_Human8","DSAD","Recorded male","Other batches",1.98030943383303,211.543643049458,"M",TRUE
+"Nov_24_2021_VisiumHuman_12","DSAD","Recorded female","Other batches",231.648715873632,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_16","DSAD","Recorded female","Other batches",162.752210762107,0,"F",TRUE
+"Nov_24_2021_VisiumHuman_4","DSAD","Recorded male","Other batches",0.150901781501162,215.336842202158,"M",TRUE
+"Nov_24_2021_VisiumHuman_8","DSAD","Recorded female","Other batches",155.430876662506,0.666268301676388,"F",TRUE
+"Oct_2021_4","DSAD","Recorded male","Oct_2021 batch",411.83441385121,0.087013398236047,"F",FALSE
+"Oct_2021_8","DSAD","Recorded female","Oct_2021 batch",0.0662841716447184,274.946743982292,"M",FALSE

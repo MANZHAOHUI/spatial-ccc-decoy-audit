@@ -1,0 +1,97 @@
+[23:52:21] 日志文件：<PROJ_DIR>/logs/02_metadata_qc_20261009_235221.log
+[23:52:21] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[23:52:21] SeuratObject 5.4.0；ggplot2 4.0.3
+[23:52:21] ==== 第一部分：补充表 1 ====
+[23:52:21] 核对通过：补充表包含所需的 17 列
+[23:52:21] 核对通过：补充表行数为 39
+[23:52:21] 核对通过：Seq.ID 无重复
+[23:52:21] 核对通过：诊断均在四个预设类别内
+[23:52:21] 核对通过：修正后分组为 Control 10、earlyAD 9、AD 10、AD_DS 10
+[23:52:21] 核对通过：每位供者只有一张切片（病例年份加编号无重复）
+[23:52:21] 核对通过：年龄、PMI、RIN 无缺失
+[23:52:21] 核对通过：性别仅为 F 或 M
+[23:52:21] 核对通过：每张芯片上每个诊断至多一例（芯片批次均衡）
+[23:52:21] Braak 分期编码统一结果：
+         Braak
+Diagnosis  0  1  2  3  4  5  6 <NA>
+  Control  1  2  4  0  0  0  0    3
+  earlyAD  0  0  0  7  2  0  0    0
+  AD       0  0  0  0  0  3  7    0
+  AD_DS    0  0  0  0  0  0 10    0
+[23:52:21] 斑块分期编码统一结果：
+         Plaque
+Diagnosis A B C None <NA>
+  Control 0 1 0    2    7
+  earlyAD 5 3 0    1    0
+  AD      0 3 7    0    0
+  AD_DS   0 1 9    0    0
+[23:52:21] 合并病理：
+                                                      
+                                                       Control earlyAD AD AD_DS
+  Hippocampal Sclerosis                                      0       1  1     0
+  Meningiom- Left Hemi (frozen tissue from right hemi)       0       0  1     0
+  none                                                      10       8  8     6
+  Vascular Dementia                                          0       0  0     1
+  Vascular Dementia (Amyloid Angiopathy)                     0       0  0     2
+  Vascular Dementia (Solitary Infarct)                       0       0  0     1
+[23:52:21] ==== 第二部分：读入对象并核对 ====
+[23:52:21] 开始读入 Visium 对象
+[23:52:21] 检测到双层 gzip，再解一层后读入
+[23:52:56] 读入完成：115451 个斑点，40 列元数据
+[23:52:56] 核对通过：对象样本集合与补充表 Seq.ID 完全一致
+[23:52:56] 核对通过：逐样本斑点数与补充表 n_Visium_spots 完全一致
+[23:52:56] 核对通过：GEO 元数据包含待对照的字段
+[23:52:56] 核对通过：GEO 元数据中每个样本的这些字段取值唯一
+[23:52:56] GEO 原始元数据与补充表不一致的样本数（按字段）：
+Diagnosis_ok       Age_ok       Sex_ok      Case_ok     Slide_ok      Area_ok 
+           5            7            3            7            7            5 
+[23:52:56] 诊断标签：GEO 原始（行）对补充表（列）：
+         Supp
+GEO       Control earlyAD AD AD_DS
+  AD            0       0  8     0
+  AD_DS         0       0  0     8
+  Control      10       1  2     2
+  earlyAD       0       8  0     0
+[23:52:56] 逐样本对照表已写出：<PROJ_DIR>/results/02_metadata_qc/02_geo_vs_supp_table1.csv
+[23:52:56] ==== 第三部分：坐标还原与几何验证 ====
+[23:52:56] 核对通过：还原后的阵列坐标在 Visium 标准范围内
+[23:52:57] 像素斜率比（应为 sqrt(3) = 1.7321）：最小 1.7331，最大 1.743；最大相对偏差 0.63%
+[23:52:57] 线性拟合 R 方：行最小 0.99994，列最小 0.99995
+[23:52:57] 每像素对应微米数：0.4218 至 0.4231
+[23:52:57] 核对通过：39 个样本的像素几何均与六边形阵列相符（偏差不超过 2%）
+[23:52:57] ==== 第四部分：生成修正后的斑点元数据 ====
+[23:52:57] 核对通过：每个斑点都能对应到补充表中的样本
+[23:52:57] 核对通过：斑点条码顺序与对象完全一致
+[23:52:57] 核对通过：斑点数不变
+[23:52:57] 核对通过：斑点表中按样本计的分组与预期一致
+[23:52:58] 斑点元数据：<DATA_DIR>/derived/02_spot_metadata.rds（115451 行 × 38 列）
+[23:52:58] 供者协变量：<PROJ_DIR>/results/02_metadata_qc/02_donor_covariates.csv
+[23:52:58] ==== 第五部分：逐供者数据质量 ====
+[23:52:59] 每斑点检出基因数的供者中位数，按诊断：
+  Diagnosis median_nFeature.min median_nFeature.median median_nFeature.max
+1   Control              398.00                1474.50             2801.00
+2   earlyAD              775.00                1029.00             2429.00
+3        AD              707.00                1130.75             2599.50
+4     AD_DS              781.00                1169.25             2590.00
+[23:52:59] RIN 与供者中位检出基因数：Spearman rho = 0.321，P = 0.0464（n = 39）
+[23:52:59] 检出基因数的组间差异：Kruskal-Wallis P = 0.518
+[23:52:59] 对数检出基因数 ~ 诊断 + RIN（供者层线性模型）：
+Analysis of Variance Table
+
+Response: log(median_nFeature)
+          Df Sum Sq Mean Sq F value Pr(>F)  
+Diagnosis  3 0.2562 0.08540  0.4338 0.7302  
+RIN        1 0.8131 0.81310  4.1301 0.0500 *
+Residuals 34 6.6936 0.19687                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+                   Estimate Std. Error    t value     Pr(>|t|)
+(Intercept)       5.8947868 0.70393535  8.3740456 8.910587e-10
+DiagnosisearlyAD  0.1759579 0.24864146  0.7076771 4.839689e-01
+DiagnosisAD      -0.1844858 0.19947342 -0.9248639 3.615548e-01
+DiagnosisAD_DS    0.2213874 0.25418600  0.8709660 3.898812e-01
+RIN               0.1726458 0.08495199  2.0322749 4.999676e-02
+[23:52:59] ==== 第六部分：图 ====
+[23:53:00] 核对通过：图已写出：02a_donor_covariates
+[23:53:00] 核对通过：图已写出：02b_RIN_vs_detection
+[23:53:00] 02 号脚本完成。修正后分组：Control 10、earlyAD 9、AD 10、AD_DS 10

@@ -1,0 +1,181 @@
+[03:33:12] 日志文件：<PROJ_DIR>/logs/17_cellchat_20261015_033312.log
+[03:33:12] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[03:33:12]   Matrix 1.7.5
+[03:33:12]   ComplexHeatmap 2.22.0
+[03:33:12]   BiocNeighbors 2.0.1
+[03:33:12]   presto 1.1.0
+[03:33:12]   CellChat 2.2.0.9001
+[03:33:12] CellChat 安装来源提交：75253cd0c9e68410e6e721a6d3a0419a1d7e358f
+[03:33:12] ==== 第一部分：数据与诱饵 ====
+[03:33:17] 核对通过：09b 的同亲性边与 09 一致
+[03:33:17] 核对通过：每条真实配对有 6 个诱饵
+[03:33:24] 核对通过：Visium 计数与分析输入的斑点顺序一致
+[03:33:24] 核对通过：全部配体、受体与诱饵基因都在 Visium 计数矩阵中
+[03:33:28] 核对通过：表达矩阵无非有限值
+[03:33:28] 表达矩阵（log1p CP10k）：928 个基因 x 108,322 个斑点
+[03:33:28] ==== 第二部分：数据库 ====
+[03:33:28] 核对通过：CellChatDB.human.rda 的 MD5 与 06 号脚本核验值一致
+[03:33:29] 核对通过：信号边的类别都能对应到 CellChatDB 的 annotation
+[03:33:29] 核对通过：数据库中的配对名唯一
+[03:33:29] 不在 CellChatDB geneInfo 中的基因：41（LINC02147, AL589740.1, LINC00595, AC113414.1, AL121761.1, AL357153.2, TMEM161B-AS1, CCNT2-AS1, AC006148.1, LINC01322…）
+[03:33:29] 审计数据库：1260 条配对（真实 180，诱饵 1080）；类别：Cell-Cell Contact 581，Secreted Signaling 679
+[03:33:29] ==== 第三部分：逐切片运行 CellChat ====
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[03:38:18] 核对通过：Oct_2021_2：CellChat 返回了通讯结果
+[03:38:18]   Oct_2021_2：2516 个斑点，1260 条（所属类型对 × 配对）结果，用时 4.8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[03:40:25] 核对通过：Oct_2021_3：CellChat 返回了通讯结果
+[03:40:25]   Oct_2021_3：1548 个斑点，1260 条（所属类型对 × 配对）结果，用时 2.1 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[03:48:27] 核对通过：Oct_2021_4：CellChat 返回了通讯结果
+[03:48:27]   Oct_2021_4：3147 个斑点，1260 条（所属类型对 × 配对）结果，用时 8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[04:00:55] 核对通过：Oct_2021_5：CellChat 返回了通讯结果
+[04:00:55]   Oct_2021_5：3833 个斑点，1260 条（所属类型对 × 配对）结果，用时 12.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[04:07:31] 核对通过：Oct_2021_6：CellChat 返回了通讯结果
+[04:07:31]   Oct_2021_6：2675 个斑点，1260 条（所属类型对 × 配对）结果，用时 6.6 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[04:14:06] 核对通过：Oct_2021_7：CellChat 返回了通讯结果
+[04:14:06]   Oct_2021_7：2736 个斑点，1260 条（所属类型对 × 配对）结果，用时 6.6 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[04:23:22] 核对通过：Oct_2021_8：CellChat 返回了通讯结果
+[04:23:22]   Oct_2021_8：3340 个斑点，1260 条（所属类型对 × 配对）结果，用时 9.3 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[04:32:26] 核对通过：Nov_24_2021_VisiumHuman_1：CellChat 返回了通讯结果
+[04:32:26]   Nov_24_2021_VisiumHuman_1：3517 个斑点，1260 条（所属类型对 × 配对）结果，用时 9.1 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[05:24:09] 核对通过：Nov_24_2021_VisiumHuman_10：CellChat 返回了通讯结果
+[05:24:09]   Nov_24_2021_VisiumHuman_10：2580 个斑点，1260 条（所属类型对 × 配对）结果，用时 51.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[05:27:46] 核对通过：Nov_24_2021_VisiumHuman_11：CellChat 返回了通讯结果
+[05:27:46]   Nov_24_2021_VisiumHuman_11：2618 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.6 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[05:33:30] 核对通过：Nov_24_2021_VisiumHuman_12：CellChat 返回了通讯结果
+[05:33:30]   Nov_24_2021_VisiumHuman_12：3123 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:29:48] 核对通过：Nov_24_2021_VisiumHuman_13：CellChat 返回了通讯结果
+[09:29:48]   Nov_24_2021_VisiumHuman_13：2430 个斑点，1260 条（所属类型对 × 配对）结果，用时 236.3 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:32:56] 核对通过：Nov_24_2021_VisiumHuman_14：CellChat 返回了通讯结果
+[09:32:56]   Nov_24_2021_VisiumHuman_14：2242 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.1 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:36:43] 核对通过：Nov_24_2021_VisiumHuman_15：CellChat 返回了通讯结果
+[09:36:43]   Nov_24_2021_VisiumHuman_15：2697 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:40:58] 核对通过：Nov_24_2021_VisiumHuman_16：CellChat 返回了通讯结果
+[09:40:58]   Nov_24_2021_VisiumHuman_16：2774 个斑点，1260 条（所属类型对 × 配对）结果，用时 4.3 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:46:42] 核对通过：Nov_24_2021_VisiumHuman_2：CellChat 返回了通讯结果
+[09:46:42]   Nov_24_2021_VisiumHuman_2：4313 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:50:12] 核对通过：Nov_24_2021_VisiumHuman_3：CellChat 返回了通讯结果
+[09:50:12]   Nov_24_2021_VisiumHuman_3：2572 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:55:47] 核对通过：Nov_24_2021_VisiumHuman_4：CellChat 返回了通讯结果
+[09:55:47]   Nov_24_2021_VisiumHuman_4：3123 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.6 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[09:58:47] 核对通过：Nov_24_2021_VisiumHuman_5：CellChat 返回了通讯结果
+[09:58:47]   Nov_24_2021_VisiumHuman_5：2559 个斑点，1260 条（所属类型对 × 配对）结果，用时 3 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:04:07] 核对通过：Nov_24_2021_VisiumHuman_6：CellChat 返回了通讯结果
+[10:04:07]   Nov_24_2021_VisiumHuman_6：3653 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.3 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:07:02] 核对通过：Nov_24_2021_VisiumHuman_7：CellChat 返回了通讯结果
+[10:07:02]   Nov_24_2021_VisiumHuman_7：2498 个斑点，1260 条（所属类型对 × 配对）结果，用时 2.9 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:10:34] 核对通过：Nov_24_2021_VisiumHuman_8：CellChat 返回了通讯结果
+[10:10:34]   Nov_24_2021_VisiumHuman_8：2974 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:15:38] 核对通过：Nov_24_2021_VisiumHuman_9：CellChat 返回了通讯结果
+[10:15:38]   Nov_24_2021_VisiumHuman_9：3665 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.1 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:18:33] 核对通过：Dec_13_2021_Human2：CellChat 返回了通讯结果
+[10:18:33]   Dec_13_2021_Human2：2211 个斑点，1260 条（所属类型对 × 配对）结果，用时 2.9 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:23:26] 核对通过：Dec_13_2021_Human3：CellChat 返回了通讯结果
+[10:23:26]   Dec_13_2021_Human3：3420 个斑点，1260 条（所属类型对 × 配对）结果，用时 4.9 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:26:15] 核对通过：Dec_13_2021_Human4：CellChat 返回了通讯结果
+[10:26:15]   Dec_13_2021_Human4：2560 个斑点，1260 条（所属类型对 × 配对）结果，用时 2.8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:29:41] 核对通过：Dec_13_2021_Human5：CellChat 返回了通讯结果
+[10:29:41]   Dec_13_2021_Human5：2746 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.4 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:35:29] 核对通过：Dec_13_2021_Human6：CellChat 返回了通讯结果
+[10:35:29]   Dec_13_2021_Human6：3471 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:40:12] 核对通过：Dec_13_2021_Human7：CellChat 返回了通讯结果
+[10:40:12]   Dec_13_2021_Human7：3541 个斑点，1260 条（所属类型对 × 配对）结果，用时 4.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:43:56] 核对通过：Dec_13_2021_Human8：CellChat 返回了通讯结果
+[10:43:56]   Dec_13_2021_Human8：2824 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:47:28] 核对通过：Dec_20_2021_Human1：CellChat 返回了通讯结果
+[10:47:28]   Dec_20_2021_Human1：2560 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:51:00] 核对通过：Dec_20_2021_Human2：CellChat 返回了通讯结果
+[10:51:00]   Dec_20_2021_Human2：2045 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[10:56:49] 核对通过：Dec_20_2021_Human3：CellChat 返回了通讯结果
+[10:56:49]   Dec_20_2021_Human3：3069 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.8 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[11:02:30] 核对通过：Dec_20_2021_Human4：CellChat 返回了通讯结果
+[11:02:30]   Dec_20_2021_Human4：3097 个斑点，1260 条（所属类型对 × 配对）结果，用时 5.7 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[11:05:41] 核对通过：Dec_20_2021_Human5：CellChat 返回了通讯结果
+[11:05:41]   Dec_20_2021_Human5：2470 个斑点，1260 条（所属类型对 × 配对）结果，用时 3.2 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[11:12:09] 核对通过：Dec_20_2021_Human7：CellChat 返回了通讯结果
+[11:12:09]   Dec_20_2021_Human7：3333 个斑点，1260 条（所属类型对 × 配对）结果，用时 6.5 分钟
+[警告] The 'meta$samples' is not a factor. We now force it as a factor! 
+
+[11:19:54] 核对通过：Dec_20_2021_Human8：CellChat 返回了通讯结果
+[11:19:54]   Dec_20_2021_Human8：3842 个斑点，1260 条（所属类型对 × 配对）结果，用时 7.7 分钟
+[11:19:55] 核对通过：有落在所属类型对上的结果
+[11:19:55] 所属类型对上的结果：46620 行（切片 × 配对）；CellChat 实际检验的配对数每切片 1260；覆盖真实配对 180 / 180 条；prob = 0 的比例 0.754
+[11:19:55] ==== 第四部分：汇总 ====
+[11:19:55] 显著（p < 0.05 且 prob > 0）的比例（切片 × 配对）：homophilic 0.255（n = 3996）；matched 0.123（n = 11988）；real 0.144（n = 6660）；swap_ligand 0.105（n = 11988）；swap_receptor 0.115（n = 11988）
+[11:19:56] 真实配对的显著比例（跨切片平均）中位数 0.054；其诱饵 0.065
+[11:19:56]   真实配对 prob 胜过换配体诱饵的平均比例 0.529（0.5 为无差别，相等记 0.5）；类型对层面真实更高 7、诱饵更高 7、持平 16（共 30 对），符号检验 p = 1
+[11:19:56]   真实配对 prob 胜过换受体诱饵的平均比例 0.498（0.5 为无差别，相等记 0.5）；类型对层面真实更高 6、诱饵更高 3、持平 21（共 30 对），符号检验 p = 0.508
+[11:19:56]   真实配对 prob 胜过表达匹配诱饵的平均比例 0.557（0.5 为无差别，相等记 0.5）；类型对层面真实更高 6、诱饵更高 3、持平 21（共 30 对），符号检验 p = 0.508
+[11:19:56]   真实配对 prob 胜过同亲性诱饵的平均比例 0.426（0.5 为无差别，相等记 0.5）；类型对层面真实更高 2、诱饵更高 4、持平 7（共 13 对），符号检验 p = 0.687
+[11:19:57] 结果已保存：<DATA_DIR>/derived/17_cellchat.rds
+[11:19:57] 17 号脚本完成

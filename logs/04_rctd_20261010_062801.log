@@ -1,0 +1,2048 @@
+[06:28:04] 日志文件：<PROJ_DIR>/logs/04_rctd_20261010_062801.log
+[06:28:04] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[06:28:05] spacexr 2.2.1；SeuratObject 5.4.0；ggplot2 4.0.3
+[06:28:05] 并行核数：16
+[06:28:05] 设置：types=ASC,EX,INH,MG,ODC,OPC,VASC;nmax=10000;seed=20260914;mode=full;umimin=100;ref=FCX-sexchecked
+[06:28:06] ==== 第一部分：单核参考 ====
+[06:28:07] 性别信号与记录不符或不清的单核样本（不进参考）：ADDS_128, ADDS_19
+[06:28:07] 读入单核对象
+[06:29:12] 核对通过：单核计数与元数据细胞顺序一致
+[06:29:12] 核对通过：单核细胞类型均在预设的 10 类内
+[06:29:12] 额叶细胞核 199189 个；排除异常样本后 193096 个，来自 47 个样本（对照 27，DSAD 20）
+[06:29:12] 参考细胞类型（抽样前）：
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+17021 89126 33562  4525 38057  6212  4593 
+[06:29:14] 参考细胞类型（抽样后）：
+ref_types
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[06:29:44] 参考已存盘：<DATA_DIR>/derived/04_rctd_reference.rds
+[06:29:44] 核对通过：参考包含预设的 7 类细胞
+[06:29:44] ==== 第二部分：逐样本 RCTD ====
+[06:29:45] 核对通过：02d 斑点元数据与 03 分层表条码顺序一致
+[06:29:45] 共 39 个样本；已完成 0，待运行 39
+[06:29:45] 读入 Visium 对象
+[06:30:06] 核对通过：Visium 计数、对象元数据与 02d 斑点元数据条码顺序一致
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 328
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 278
+get_de_genes: MG found DE genes: 518
+get_de_genes: ODC found DE genes: 459
+get_de_genes: OPC found DE genes: 269
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2087
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 548
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 525
+get_de_genes: MG found DE genes: 1026
+get_de_genes: ODC found DE genes: 746
+get_de_genes: OPC found DE genes: 465
+get_de_genes: VASC found DE genes: 683
+get_de_genes: total DE genes: 3385
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 506227.709058715
+Sigma value:  0.84
+Likelihood value: 502080.428882674
+Sigma value:  0.69
+Likelihood value: 499227.24171436
+Sigma value:  0.61
+Likelihood value: 498158.823307401
+Sigma value:  0.53
+Likelihood value: 497425.886926806
+Sigma value:  0.46
+Likelihood value: 497069.60394138
+Sigma value:  0.43
+Likelihood value: 497000.404844516
+Sigma value:  0.42
+Likelihood value: 496988.591000882
+Sigma value:  0.41
+[06:44:27] Oct_2021_1：输入 3283 个斑点，解卷积 3205 个，用时 14.3 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 279
+get_de_genes: MG found DE genes: 526
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 269
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2102
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 555
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 526
+get_de_genes: MG found DE genes: 1038
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 467
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3411
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 796027.901949519
+Sigma value:  0.84
+Likelihood value: 787468.7988894
+Sigma value:  0.69
+Likelihood value: 781181.297539211
+Sigma value:  0.61
+Likelihood value: 778610.077184285
+Sigma value:  0.53
+Likelihood value: 776627.323928099
+Sigma value:  0.45
+Likelihood value: 775259.907034146
+Sigma value:  0.38
+Likelihood value: 774585.381986585
+Sigma value:  0.34
+Likelihood value: 774423.7716824
+Sigma value:  0.32
+[06:59:41] Oct_2021_2：输入 2519 个斑点，解卷积 2516 个，用时 15.2 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 324
+get_de_genes: EX found DE genes: 338
+get_de_genes: INH found DE genes: 278
+get_de_genes: MG found DE genes: 521
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 266
+get_de_genes: VASC found DE genes: 349
+get_de_genes: total DE genes: 2075
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 541
+get_de_genes: EX found DE genes: 587
+get_de_genes: INH found DE genes: 522
+get_de_genes: MG found DE genes: 1031
+get_de_genes: ODC found DE genes: 746
+get_de_genes: OPC found DE genes: 463
+get_de_genes: VASC found DE genes: 675
+get_de_genes: total DE genes: 3363
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 674022.370258547
+Sigma value:  0.84
+Likelihood value: 667779.695258653
+Sigma value:  0.69
+Likelihood value: 663330.529571545
+Sigma value:  0.61
+Likelihood value: 661573.322874494
+Sigma value:  0.53
+Likelihood value: 660271.454959858
+Sigma value:  0.45
+Likelihood value: 659441.953257822
+Sigma value:  0.4
+Likelihood value: 659168.975151288
+Sigma value:  0.37
+Likelihood value: 659096.824514705
+Sigma value:  0.36
+[07:14:30] Oct_2021_3：输入 1550 个斑点，解卷积 1548 个，用时 14.8 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 336
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 282
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 272
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2113
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 563
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 533
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 752
+get_de_genes: OPC found DE genes: 472
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3438
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1148721.78958467
+Sigma value:  0.84
+Likelihood value: 1134030.00440507
+Sigma value:  0.69
+Likelihood value: 1123069.23971316
+Sigma value:  0.61
+Likelihood value: 1118547.58011071
+Sigma value:  0.53
+Likelihood value: 1115056.20156791
+Sigma value:  0.45
+Likelihood value: 1112668.09459383
+Sigma value:  0.37
+Likelihood value: 1111443.60367818
+Sigma value:  0.34
+Likelihood value: 1111294.45292167
+Sigma value:  0.33
+[07:31:04] Oct_2021_4：输入 3150 个斑点，解卷积 3147 个，用时 16.6 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 346
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2117
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 561
+get_de_genes: EX found DE genes: 602
+get_de_genes: INH found DE genes: 533
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3441
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1117967.40140186
+Sigma value:  0.84
+Likelihood value: 1101428.09236975
+Sigma value:  0.69
+Likelihood value: 1088447.03784409
+Sigma value:  0.61
+Likelihood value: 1082754.55455244
+Sigma value:  0.53
+Likelihood value: 1078051.7356661
+Sigma value:  0.45
+Likelihood value: 1074443.09353853
+Sigma value:  0.37
+Likelihood value: 1072038.25520901
+Sigma value:  0.3
+Likelihood value: 1071016.5648547
+Sigma value:  0.28
+[07:47:34] Oct_2021_5：输入 3851 个斑点，解卷积 3833 个，用时 16.5 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 282
+get_de_genes: MG found DE genes: 528
+get_de_genes: ODC found DE genes: 463
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2113
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 554
+get_de_genes: EX found DE genes: 600
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1044
+get_de_genes: ODC found DE genes: 751
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3432
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1198515.57804282
+Sigma value:  0.84
+Likelihood value: 1180638.09141451
+Sigma value:  0.69
+Likelihood value: 1166711.7020993
+Sigma value:  0.61
+Likelihood value: 1160688.46674886
+Sigma value:  0.53
+Likelihood value: 1155809.99406354
+Sigma value:  0.45
+Likelihood value: 1152214.68452735
+Sigma value:  0.37
+Likelihood value: 1150053.13566935
+Sigma value:  0.32
+Likelihood value: 1149507.24554488
+Sigma value:  0.31
+[08:02:36] Oct_2021_6：输入 2820 个斑点，解卷积 2675 个，用时 15 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2110
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 554
+get_de_genes: EX found DE genes: 599
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1045
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 470
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3426
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1045992.95871365
+Sigma value:  0.84
+Likelihood value: 1031492.55226276
+Sigma value:  0.69
+Likelihood value: 1020383.80221328
+Sigma value:  0.61
+Likelihood value: 1015677.73733658
+Sigma value:  0.53
+Likelihood value: 1011956.24601793
+Sigma value:  0.45
+Likelihood value: 1009327.73543958
+Sigma value:  0.37
+Likelihood value: 1007903.17158718
+Sigma value:  0.34
+Likelihood value: 1007703.00778842
+Sigma value:  0.33
+[08:17:57] Oct_2021_7：输入 2826 个斑点，解卷积 2736 个，用时 15.3 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 275
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2114
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 558
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 749
+get_de_genes: OPC found DE genes: 476
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3439
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1179832.19884174
+Sigma value:  0.84
+Likelihood value: 1162798.39173359
+Sigma value:  0.69
+Likelihood value: 1149493.52184582
+Sigma value:  0.61
+Likelihood value: 1143666.94194958
+Sigma value:  0.53
+Likelihood value: 1138839.69470913
+Sigma value:  0.45
+Likelihood value: 1135101.67439473
+Sigma value:  0.37
+Likelihood value: 1132548.36751573
+Sigma value:  0.29
+Likelihood value: 1131300.00855536
+Sigma value:  0.27
+[08:32:51] Oct_2021_8：输入 3342 个斑点，解卷积 3340 个，用时 14.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 345
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 528
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 275
+get_de_genes: VASC found DE genes: 352
+get_de_genes: total DE genes: 2113
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 560
+get_de_genes: EX found DE genes: 601
+get_de_genes: INH found DE genes: 530
+get_de_genes: MG found DE genes: 1040
+get_de_genes: ODC found DE genes: 747
+get_de_genes: OPC found DE genes: 474
+get_de_genes: VASC found DE genes: 685
+get_de_genes: total DE genes: 3427
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 799054.780679903
+Sigma value:  0.84
+Likelihood value: 790108.844902434
+Sigma value:  0.69
+Likelihood value: 783328.189789944
+Sigma value:  0.61
+Likelihood value: 780423.802222184
+Sigma value:  0.53
+Likelihood value: 778049.777029707
+Sigma value:  0.45
+Likelihood value: 776228.953434276
+Sigma value:  0.37
+Likelihood value: 774983.122835483
+Sigma value:  0.29
+Likelihood value: 774338.355214156
+Sigma value:  0.26
+[08:48:07] Nov_24_2021_VisiumHuman_1：输入 3518 个斑点，解卷积 3517 个，用时 15.2 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 341
+get_de_genes: INH found DE genes: 278
+get_de_genes: MG found DE genes: 523
+get_de_genes: ODC found DE genes: 457
+get_de_genes: OPC found DE genes: 267
+get_de_genes: VASC found DE genes: 350
+get_de_genes: total DE genes: 2087
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 553
+get_de_genes: EX found DE genes: 595
+get_de_genes: INH found DE genes: 524
+get_de_genes: MG found DE genes: 1035
+get_de_genes: ODC found DE genes: 742
+get_de_genes: OPC found DE genes: 462
+get_de_genes: VASC found DE genes: 685
+get_de_genes: total DE genes: 3393
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 675433.437584071
+Sigma value:  0.84
+Likelihood value: 668245.574216479
+Sigma value:  0.69
+Likelihood value: 662902.034148016
+Sigma value:  0.61
+Likelihood value: 660685.778003265
+Sigma value:  0.53
+Likelihood value: 658953.588541648
+Sigma value:  0.45
+Likelihood value: 657740.170195496
+Sigma value:  0.38
+Likelihood value: 657135.148508507
+Sigma value:  0.34
+Likelihood value: 656995.38314084
+Sigma value:  0.34
+[09:03:32] Nov_24_2021_VisiumHuman_10：输入 2582 个斑点，解卷积 2580 个，用时 15.4 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2112
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 558
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 531
+get_de_genes: MG found DE genes: 1043
+get_de_genes: ODC found DE genes: 749
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 687
+get_de_genes: total DE genes: 3427
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 858079.828774242
+Sigma value:  0.84
+Likelihood value: 849118.834996262
+Sigma value:  0.69
+Likelihood value: 842673.108543328
+Sigma value:  0.61
+Likelihood value: 840123.447119909
+Sigma value:  0.53
+Likelihood value: 838249.914373022
+Sigma value:  0.45
+Likelihood value: 837093.154825729
+Sigma value:  0.4
+Likelihood value: 836751.44559735
+Sigma value:  0.39
+Likelihood value: 836719.375148162
+Sigma value:  0.37
+[09:18:44] Nov_24_2021_VisiumHuman_11：输入 2621 个斑点，解卷积 2618 个，用时 15.2 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 330
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 527
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2101
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 552
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 528
+get_de_genes: MG found DE genes: 1040
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 471
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3418
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 749872.457685575
+Sigma value:  0.84
+Likelihood value: 742145.936681664
+Sigma value:  0.69
+Likelihood value: 736575.607073692
+Sigma value:  0.61
+Likelihood value: 734359.108588209
+Sigma value:  0.53
+Likelihood value: 732712.717362561
+Sigma value:  0.45
+Likelihood value: 731666.319957591
+Sigma value:  0.39
+Likelihood value: 731291.298031485
+Sigma value:  0.37
+Likelihood value: 731246.386070895
+Sigma value:  0.36
+[09:35:42] Nov_24_2021_VisiumHuman_12：输入 3124 个斑点，解卷积 3123 个，用时 17 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2113
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 602
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1046
+get_de_genes: ODC found DE genes: 749
+get_de_genes: OPC found DE genes: 471
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3436
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1245735.41140288
+Sigma value:  0.84
+Likelihood value: 1228126.69877786
+Sigma value:  0.69
+Likelihood value: 1214535.68236698
+Sigma value:  0.61
+Likelihood value: 1208683.34283016
+Sigma value:  0.53
+Likelihood value: 1203931.5855702
+Sigma value:  0.45
+Likelihood value: 1200373.70482983
+Sigma value:  0.37
+Likelihood value: 1198098.78842386
+Sigma value:  0.3
+Likelihood value: 1197234.97588739
+Sigma value:  0.29
+[09:52:37] Nov_24_2021_VisiumHuman_13：输入 2432 个斑点，解卷积 2430 个，用时 16.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 329
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 279
+get_de_genes: MG found DE genes: 525
+get_de_genes: ODC found DE genes: 463
+get_de_genes: OPC found DE genes: 269
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2098
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 549
+get_de_genes: EX found DE genes: 595
+get_de_genes: INH found DE genes: 527
+get_de_genes: MG found DE genes: 1035
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 464
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3404
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 707380.985186488
+Sigma value:  0.84
+Likelihood value: 700427.35825054
+Sigma value:  0.69
+Likelihood value: 695369.503668139
+Sigma value:  0.61
+Likelihood value: 693318.253086678
+Sigma value:  0.53
+Likelihood value: 691748.783515
+Sigma value:  0.45
+Likelihood value: 690683.114766252
+Sigma value:  0.38
+Likelihood value: 690181.203144348
+Sigma value:  0.35
+Likelihood value: 690093.478669616
+Sigma value:  0.34
+[10:09:31] Nov_24_2021_VisiumHuman_14：输入 2248 个斑点，解卷积 2242 个，用时 16.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 340
+get_de_genes: INH found DE genes: 279
+get_de_genes: MG found DE genes: 522
+get_de_genes: ODC found DE genes: 459
+get_de_genes: OPC found DE genes: 271
+get_de_genes: VASC found DE genes: 351
+get_de_genes: total DE genes: 2091
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 553
+get_de_genes: EX found DE genes: 594
+get_de_genes: INH found DE genes: 524
+get_de_genes: MG found DE genes: 1033
+get_de_genes: ODC found DE genes: 744
+get_de_genes: OPC found DE genes: 470
+get_de_genes: VASC found DE genes: 685
+get_de_genes: total DE genes: 3398
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 601361.213051602
+Sigma value:  0.84
+Likelihood value: 595319.984256373
+Sigma value:  0.69
+Likelihood value: 590862.073456017
+Sigma value:  0.61
+Likelihood value: 589031.22432752
+Sigma value:  0.53
+Likelihood value: 587623.095235495
+Sigma value:  0.45
+Likelihood value: 586678.154768065
+Sigma value:  0.39
+Likelihood value: 586305.788409037
+Sigma value:  0.37
+Likelihood value: 586251.87351172
+Sigma value:  0.36
+[21:36:38] Nov_24_2021_VisiumHuman_15：输入 2731 个斑点，解卷积 2697 个，用时 687.1 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 269
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2107
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 555
+get_de_genes: EX found DE genes: 596
+get_de_genes: INH found DE genes: 528
+get_de_genes: MG found DE genes: 1046
+get_de_genes: ODC found DE genes: 751
+get_de_genes: OPC found DE genes: 468
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3424
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 891332.755013705
+Sigma value:  0.84
+Likelihood value: 881997.750518937
+Sigma value:  0.69
+Likelihood value: 875275.287229036
+Sigma value:  0.61
+Likelihood value: 872600.926752115
+Sigma value:  0.53
+Likelihood value: 870609.744538511
+Sigma value:  0.45
+Likelihood value: 869331.773447303
+Sigma value:  0.39
+Likelihood value: 868855.099296393
+Sigma value:  0.37
+Likelihood value: 868789.406436429
+Sigma value:  0.36
+[21:51:21] Nov_24_2021_VisiumHuman_16：输入 2775 个斑点，解卷积 2774 个，用时 14.7 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 279
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 459
+get_de_genes: OPC found DE genes: 270
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2109
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 556
+get_de_genes: EX found DE genes: 601
+get_de_genes: INH found DE genes: 528
+get_de_genes: MG found DE genes: 1045
+get_de_genes: ODC found DE genes: 746
+get_de_genes: OPC found DE genes: 466
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3423
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 726642.62455313
+Sigma value:  0.84
+Likelihood value: 719393.160985302
+Sigma value:  0.69
+Likelihood value: 714064.68978949
+Sigma value:  0.61
+Likelihood value: 711870.144092385
+Sigma value:  0.53
+Likelihood value: 710157.240418916
+Sigma value:  0.45
+Likelihood value: 708948.11451402
+Sigma value:  0.37
+Likelihood value: 708266.747268047
+Sigma value:  0.33
+Likelihood value: 708133.636070676
+Sigma value:  0.32
+[22:06:22] Nov_24_2021_VisiumHuman_2：输入 4317 个斑点，解卷积 4313 个，用时 15 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 328
+get_de_genes: EX found DE genes: 338
+get_de_genes: INH found DE genes: 275
+get_de_genes: MG found DE genes: 522
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 266
+get_de_genes: VASC found DE genes: 351
+get_de_genes: total DE genes: 2079
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 545
+get_de_genes: EX found DE genes: 587
+get_de_genes: INH found DE genes: 515
+get_de_genes: MG found DE genes: 1030
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 459
+get_de_genes: VASC found DE genes: 682
+get_de_genes: total DE genes: 3368
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 620508.57347597
+Sigma value:  0.84
+Likelihood value: 614853.434356219
+Sigma value:  0.69
+Likelihood value: 610847.329985574
+Sigma value:  0.61
+Likelihood value: 609283.857324583
+Sigma value:  0.53
+Likelihood value: 608150.493906072
+Sigma value:  0.45
+Likelihood value: 607471.97943291
+Sigma value:  0.41
+Likelihood value: 607311.919147661
+Sigma value:  0.39
+Likelihood value: 607278.342279861
+Sigma value:  0.38
+[22:20:25] Nov_24_2021_VisiumHuman_3：输入 2573 个斑点，解卷积 2572 个，用时 14 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 331
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 527
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2107
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 551
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 530
+get_de_genes: MG found DE genes: 1042
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3421
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 709782.735067847
+Sigma value:  0.84
+Likelihood value: 702765.686959835
+Sigma value:  0.69
+Likelihood value: 697661.340022359
+Sigma value:  0.61
+Likelihood value: 695588.163998861
+Sigma value:  0.53
+Likelihood value: 693996.58980158
+Sigma value:  0.45
+Likelihood value: 692907.821880593
+Sigma value:  0.37
+Likelihood value: 692345.759543212
+Sigma value:  0.35
+Likelihood value: 692291.244240622
+Sigma value:  0.34
+[22:35:23] Nov_24_2021_VisiumHuman_4：输入 3127 个斑点，解卷积 3123 个，用时 14.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 330
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 524
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 270
+get_de_genes: VASC found DE genes: 351
+get_de_genes: total DE genes: 2095
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 552
+get_de_genes: EX found DE genes: 596
+get_de_genes: INH found DE genes: 528
+get_de_genes: MG found DE genes: 1035
+get_de_genes: ODC found DE genes: 747
+get_de_genes: OPC found DE genes: 468
+get_de_genes: VASC found DE genes: 685
+get_de_genes: total DE genes: 3402
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 723662.973872224
+Sigma value:  0.84
+Likelihood value: 716540.146132782
+Sigma value:  0.69
+Likelihood value: 711367.392575254
+Sigma value:  0.61
+Likelihood value: 709273.450002086
+Sigma value:  0.53
+Likelihood value: 707675.200932587
+Sigma value:  0.45
+Likelihood value: 706594.573651442
+Sigma value:  0.38
+Likelihood value: 706089.626712538
+Sigma value:  0.35
+Likelihood value: 706002.652281036
+Sigma value:  0.33
+[22:50:26] Nov_24_2021_VisiumHuman_5：输入 2561 个斑点，解卷积 2559 个，用时 15 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2109
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 594
+get_de_genes: INH found DE genes: 531
+get_de_genes: MG found DE genes: 1041
+get_de_genes: ODC found DE genes: 749
+get_de_genes: OPC found DE genes: 472
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3423
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 631150.490131364
+Sigma value:  0.84
+Likelihood value: 625366.784151092
+Sigma value:  0.69
+Likelihood value: 621156.422423015
+Sigma value:  0.61
+Likelihood value: 619440.313467196
+Sigma value:  0.53
+Likelihood value: 618117.051398277
+Sigma value:  0.45
+Likelihood value: 617205.259030194
+Sigma value:  0.37
+Likelihood value: 616721.359117777
+Sigma value:  0.34
+Likelihood value: 616653.511335706
+Sigma value:  0.33
+[23:04:51] Nov_24_2021_VisiumHuman_6：输入 3666 个斑点，解卷积 3653 个，用时 14.4 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 272
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2107
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 555
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1044
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 469
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3426
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 996057.699624787
+Sigma value:  0.84
+Likelihood value: 984036.181542185
+Sigma value:  0.69
+Likelihood value: 975043.615296687
+Sigma value:  0.61
+Likelihood value: 971300.932933485
+Sigma value:  0.53
+Likelihood value: 968369.987206924
+Sigma value:  0.45
+Likelihood value: 966307.451902909
+Sigma value:  0.37
+Likelihood value: 965170.615017164
+Sigma value:  0.34
+Likelihood value: 964996.255780961
+Sigma value:  0.32
+[23:19:31] Nov_24_2021_VisiumHuman_7：输入 2500 个斑点，解卷积 2498 个，用时 14.7 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 341
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 527
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 270
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2102
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 596
+get_de_genes: INH found DE genes: 531
+get_de_genes: MG found DE genes: 1040
+get_de_genes: ODC found DE genes: 747
+get_de_genes: OPC found DE genes: 469
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3419
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 985315.305996891
+Sigma value:  0.84
+Likelihood value: 972740.29426281
+Sigma value:  0.69
+Likelihood value: 963125.63112183
+Sigma value:  0.61
+Likelihood value: 959002.546340483
+Sigma value:  0.53
+Likelihood value: 955651.061729203
+Sigma value:  0.45
+Likelihood value: 953122.620365905
+Sigma value:  0.37
+Likelihood value: 951467.221112255
+Sigma value:  0.3
+Likelihood value: 950781.182098092
+Sigma value:  0.28
+[23:34:09] Nov_24_2021_VisiumHuman_8：输入 2975 个斑点，解卷积 2974 个，用时 14.6 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 463
+get_de_genes: OPC found DE genes: 275
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2116
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 533
+get_de_genes: MG found DE genes: 1046
+get_de_genes: ODC found DE genes: 753
+get_de_genes: OPC found DE genes: 476
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3438
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1024683.11097359
+Sigma value:  0.84
+Likelihood value: 1011480.28778325
+Sigma value:  0.69
+Likelihood value: 1001576.62984572
+Sigma value:  0.61
+Likelihood value: 997484.805934644
+Sigma value:  0.53
+Likelihood value: 994341.450236639
+Sigma value:  0.45
+Likelihood value: 992239.519933288
+Sigma value:  0.38
+Likelihood value: 991328.664403869
+Sigma value:  0.35
+Likelihood value: 991220.640206382
+Sigma value:  0.35
+[23:49:09] Nov_24_2021_VisiumHuman_9：输入 3667 个斑点，解卷积 3665 个，用时 15 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 339
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 463
+get_de_genes: OPC found DE genes: 271
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2103
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 556
+get_de_genes: EX found DE genes: 594
+get_de_genes: INH found DE genes: 525
+get_de_genes: MG found DE genes: 1042
+get_de_genes: ODC found DE genes: 752
+get_de_genes: OPC found DE genes: 472
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3421
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 881044.051245518
+Sigma value:  0.84
+Likelihood value: 870453.329557014
+Sigma value:  0.69
+Likelihood value: 862522.863846796
+Sigma value:  0.61
+Likelihood value: 859217.930582698
+Sigma value:  0.53
+Likelihood value: 856625.024279706
+Sigma value:  0.45
+Likelihood value: 854793.059005547
+Sigma value:  0.37
+Likelihood value: 853767.525611176
+Sigma value:  0.33
+Likelihood value: 853571.750920192
+Sigma value:  0.32
+[06:19:38] Dec_13_2021_Human1：输入 3459 个斑点，解卷积 3458 个，用时 390.5 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 275
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2114
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 561
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 533
+get_de_genes: MG found DE genes: 1045
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 474
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3435
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1174466.76688875
+Sigma value:  0.84
+Likelihood value: 1158425.04477198
+Sigma value:  0.69
+Likelihood value: 1146044.86415919
+Sigma value:  0.61
+Likelihood value: 1140692.11708305
+Sigma value:  0.53
+Likelihood value: 1136310.50428133
+Sigma value:  0.45
+Likelihood value: 1132970.00024116
+Sigma value:  0.37
+Likelihood value: 1130734.17710405
+Sigma value:  0.29
+Likelihood value: 1129668.66860202
+Sigma value:  0.27
+[06:34:36] Dec_13_2021_Human2：输入 2213 个斑点，解卷积 2211 个，用时 14.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 343
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 525
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 272
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2103
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 598
+get_de_genes: INH found DE genes: 530
+get_de_genes: MG found DE genes: 1037
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 471
+get_de_genes: VASC found DE genes: 688
+get_de_genes: total DE genes: 3418
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 809445.972264792
+Sigma value:  0.84
+Likelihood value: 800730.00292714
+Sigma value:  0.69
+Likelihood value: 794257.862502823
+Sigma value:  0.61
+Likelihood value: 791557.488596407
+Sigma value:  0.53
+Likelihood value: 789413.587378882
+Sigma value:  0.45
+Likelihood value: 787844.054333667
+Sigma value:  0.37
+Likelihood value: 786862.236683484
+Sigma value:  0.32
+Likelihood value: 786553.628954279
+Sigma value:  0.3
+[06:49:38] Dec_13_2021_Human3：输入 3423 个斑点，解卷积 3420 个，用时 15 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 272
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2112
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 560
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 531
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 752
+get_de_genes: OPC found DE genes: 472
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3437
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1416559.25136487
+Sigma value:  0.84
+Likelihood value: 1395160.84273375
+Sigma value:  0.69
+Likelihood value: 1378554.44476302
+Sigma value:  0.61
+Likelihood value: 1371401.61628074
+Sigma value:  0.53
+Likelihood value: 1365624.73541306
+Sigma value:  0.45
+Likelihood value: 1361365.79598788
+Sigma value:  0.37
+Likelihood value: 1358762.45872664
+Sigma value:  0.32
+Likelihood value: 1358039.28587451
+Sigma value:  0.3
+[07:06:15] Dec_13_2021_Human4：输入 2560 个斑点，解卷积 2560 个，用时 16.6 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 345
+get_de_genes: INH found DE genes: 282
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 275
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2116
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 558
+get_de_genes: EX found DE genes: 600
+get_de_genes: INH found DE genes: 534
+get_de_genes: MG found DE genes: 1043
+get_de_genes: ODC found DE genes: 748
+get_de_genes: OPC found DE genes: 477
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3431
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1109945.97156428
+Sigma value:  0.84
+Likelihood value: 1093637.30699699
+Sigma value:  0.69
+Likelihood value: 1080741.36804454
+Sigma value:  0.61
+Likelihood value: 1075016.13417758
+Sigma value:  0.53
+Likelihood value: 1070207.54456999
+Sigma value:  0.45
+Likelihood value: 1066405.51163414
+Sigma value:  0.37
+Likelihood value: 1063704.66697738
+Sigma value:  0.29
+Likelihood value: 1062219.9383877
+Sigma value:  0.26
+[07:23:13] Dec_13_2021_Human5：输入 2747 个斑点，解卷积 2746 个，用时 16.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 356
+get_de_genes: total DE genes: 2115
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 560
+get_de_genes: EX found DE genes: 603
+get_de_genes: INH found DE genes: 533
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 474
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3444
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1084929.50357505
+Sigma value:  0.84
+Likelihood value: 1070809.92166888
+Sigma value:  0.69
+Likelihood value: 1060079.27874614
+Sigma value:  0.61
+Likelihood value: 1055534.97677831
+Sigma value:  0.53
+Likelihood value: 1051910.7556102
+Sigma value:  0.45
+Likelihood value: 1049283.66305368
+Sigma value:  0.37
+Likelihood value: 1047732.88308097
+Sigma value:  0.32
+Likelihood value: 1047349.86191933
+Sigma value:  0.31
+[07:40:09] Dec_13_2021_Human6：输入 3473 个斑点，解卷积 3471 个，用时 16.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 332
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 352
+get_de_genes: total DE genes: 2108
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 556
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 530
+get_de_genes: MG found DE genes: 1047
+get_de_genes: ODC found DE genes: 752
+get_de_genes: OPC found DE genes: 471
+get_de_genes: VASC found DE genes: 687
+get_de_genes: total DE genes: 3429
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 782340.396461121
+Sigma value:  0.84
+Likelihood value: 774547.931676495
+Sigma value:  0.69
+Likelihood value: 769012.550221611
+Sigma value:  0.61
+Likelihood value: 766861.673967378
+Sigma value:  0.53
+Likelihood value: 765321.851859695
+Sigma value:  0.45
+Likelihood value: 764435.935402707
+Sigma value:  0.42
+Likelihood value: 764281.956541644
+Sigma value:  0.4
+Likelihood value: 764235.520323967
+Sigma value:  0.39
+[07:57:07] Dec_13_2021_Human7：输入 3543 个斑点，解卷积 3541 个，用时 16.9 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 331
+get_de_genes: EX found DE genes: 341
+get_de_genes: INH found DE genes: 279
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 460
+get_de_genes: OPC found DE genes: 269
+get_de_genes: VASC found DE genes: 353
+get_de_genes: total DE genes: 2102
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 551
+get_de_genes: EX found DE genes: 595
+get_de_genes: INH found DE genes: 526
+get_de_genes: MG found DE genes: 1048
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 467
+get_de_genes: VASC found DE genes: 686
+get_de_genes: total DE genes: 3417
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 716199.939381096
+Sigma value:  0.84
+Likelihood value: 709298.539424445
+Sigma value:  0.69
+Likelihood value: 704361.40838014
+Sigma value:  0.61
+Likelihood value: 702410.568971638
+Sigma value:  0.53
+Likelihood value: 700972.753710537
+Sigma value:  0.45
+Likelihood value: 700076.2956595
+Sigma value:  0.4
+Likelihood value: 699803.356203632
+Sigma value:  0.38
+Likelihood value: 699758.085003131
+Sigma value:  0.37
+[08:13:55] Dec_13_2021_Human8：输入 2826 个斑点，解卷积 2824 个，用时 16.8 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 344
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2112
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 561
+get_de_genes: EX found DE genes: 600
+get_de_genes: INH found DE genes: 532
+get_de_genes: MG found DE genes: 1040
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 690
+get_de_genes: total DE genes: 3432
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1342909.15478792
+Sigma value:  0.84
+Likelihood value: 1322306.91086804
+Sigma value:  0.69
+Likelihood value: 1306041.98676199
+Sigma value:  0.61
+Likelihood value: 1298858.53066277
+Sigma value:  0.53
+Likelihood value: 1292874.77696278
+Sigma value:  0.45
+Likelihood value: 1288221.79642214
+Sigma value:  0.37
+Likelihood value: 1285043.98874844
+Sigma value:  0.29
+Likelihood value: 1283528.5304016
+Sigma value:  0.27
+[08:30:42] Dec_20_2021_Human1：输入 2560 个斑点，解卷积 2560 个，用时 16.8 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 530
+get_de_genes: ODC found DE genes: 458
+get_de_genes: OPC found DE genes: 271
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2107
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 559
+get_de_genes: EX found DE genes: 599
+get_de_genes: INH found DE genes: 530
+get_de_genes: MG found DE genes: 1044
+get_de_genes: ODC found DE genes: 744
+get_de_genes: OPC found DE genes: 469
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3427
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1353868.38986611
+Sigma value:  0.84
+Likelihood value: 1333876.20163763
+Sigma value:  0.69
+Likelihood value: 1318308.40857642
+Sigma value:  0.61
+Likelihood value: 1311536.07914254
+Sigma value:  0.53
+Likelihood value: 1305975.680642
+Sigma value:  0.45
+Likelihood value: 1301732.8340814
+Sigma value:  0.37
+Likelihood value: 1298908.43618357
+Sigma value:  0.3
+Likelihood value: 1297691.21110038
+Sigma value:  0.28
+[08:47:22] Dec_20_2021_Human2：输入 2045 个斑点，解卷积 2045 个，用时 16.7 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 342
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 532
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 356
+get_de_genes: total DE genes: 2114
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 597
+get_de_genes: INH found DE genes: 531
+get_de_genes: MG found DE genes: 1049
+get_de_genes: ODC found DE genes: 751
+get_de_genes: OPC found DE genes: 474
+get_de_genes: VASC found DE genes: 690
+get_de_genes: total DE genes: 3434
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1006078.64917229
+Sigma value:  0.84
+Likelihood value: 993692.278426715
+Sigma value:  0.69
+Likelihood value: 984650.104108196
+Sigma value:  0.61
+Likelihood value: 981060.600166779
+Sigma value:  0.53
+Likelihood value: 978445.511625264
+Sigma value:  0.45
+Likelihood value: 976885.868460577
+Sigma value:  0.4
+Likelihood value: 976477.944000835
+Sigma value:  0.39
+Likelihood value: 976450.322817271
+Sigma value:  0.38
+[09:04:26] Dec_20_2021_Human3：输入 3069 个斑点，解卷积 3069 个，用时 17 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 338
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 462
+get_de_genes: OPC found DE genes: 270
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2102
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 559
+get_de_genes: EX found DE genes: 589
+get_de_genes: INH found DE genes: 524
+get_de_genes: MG found DE genes: 1041
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 467
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3410
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 634752.810731218
+Sigma value:  0.84
+Likelihood value: 628616.196604172
+Sigma value:  0.69
+Likelihood value: 624113.544971839
+Sigma value:  0.61
+Likelihood value: 622264.945474388
+Sigma value:  0.53
+Likelihood value: 620831.246996479
+Sigma value:  0.45
+Likelihood value: 619836.439414362
+Sigma value:  0.38
+Likelihood value: 619348.286041789
+Sigma value:  0.35
+Likelihood value: 619254.776416824
+Sigma value:  0.34
+[09:20:29] Dec_20_2021_Human4：输入 3099 个斑点，解卷积 3097 个，用时 16 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 334
+get_de_genes: EX found DE genes: 340
+get_de_genes: INH found DE genes: 281
+get_de_genes: MG found DE genes: 529
+get_de_genes: ODC found DE genes: 463
+get_de_genes: OPC found DE genes: 271
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2108
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 556
+get_de_genes: EX found DE genes: 595
+get_de_genes: INH found DE genes: 528
+get_de_genes: MG found DE genes: 1043
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 471
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3424
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1005090.8055755
+Sigma value:  0.84
+Likelihood value: 993090.700261393
+Sigma value:  0.69
+Likelihood value: 984286.86934413
+Sigma value:  0.61
+Likelihood value: 980746.429913213
+Sigma value:  0.53
+Likelihood value: 978112.419821001
+Sigma value:  0.45
+Likelihood value: 976463.018276313
+Sigma value:  0.4
+Likelihood value: 975965.681566772
+Sigma value:  0.38
+Likelihood value: 975886.477805757
+Sigma value:  0.37
+[09:34:26] Dec_20_2021_Human5：输入 2471 个斑点，解卷积 2470 个，用时 14 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 335
+get_de_genes: EX found DE genes: 345
+get_de_genes: INH found DE genes: 282
+get_de_genes: MG found DE genes: 532
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 274
+get_de_genes: VASC found DE genes: 355
+get_de_genes: total DE genes: 2117
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 561
+get_de_genes: EX found DE genes: 603
+get_de_genes: INH found DE genes: 535
+get_de_genes: MG found DE genes: 1048
+get_de_genes: ODC found DE genes: 750
+get_de_genes: OPC found DE genes: 473
+get_de_genes: VASC found DE genes: 691
+get_de_genes: total DE genes: 3444
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 1385720.03829132
+Sigma value:  0.84
+Likelihood value: 1365482.28967614
+Sigma value:  0.69
+Likelihood value: 1349813.13687717
+Sigma value:  0.61
+Likelihood value: 1343051.2581066
+Sigma value:  0.53
+Likelihood value: 1337554.80013929
+Sigma value:  0.45
+Likelihood value: 1333436.79401181
+Sigma value:  0.37
+Likelihood value: 1330802.22173776
+Sigma value:  0.3
+Likelihood value: 1329791.87435404
+Sigma value:  0.28
+[09:48:31] Dec_20_2021_Human7：输入 3334 个斑点，解卷积 3333 个，用时 14.1 分钟
+Begin: process_cell_type_info
+process_cell_type_info: number of cells in reference: 55330
+process_cell_type_info: number of genes in reference: 29889
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+10000 10000 10000  4525 10000  6212  4593 
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+[警告] sparse->dense coercion: allocating vector of size 2.2 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.4 GiB
+[警告] sparse->dense coercion: allocating vector of size 1.0 GiB
+End: process_cell_type_info
+create.RCTD: getting regression differentially expressed genes: 
+get_de_genes: ASC found DE genes: 333
+get_de_genes: EX found DE genes: 341
+get_de_genes: INH found DE genes: 280
+get_de_genes: MG found DE genes: 531
+get_de_genes: ODC found DE genes: 461
+get_de_genes: OPC found DE genes: 273
+get_de_genes: VASC found DE genes: 354
+get_de_genes: total DE genes: 2109
+create.RCTD: getting platform effect normalization differentially expressed genes: 
+get_de_genes: ASC found DE genes: 557
+get_de_genes: EX found DE genes: 596
+get_de_genes: INH found DE genes: 527
+get_de_genes: MG found DE genes: 1044
+get_de_genes: ODC found DE genes: 751
+get_de_genes: OPC found DE genes: 474
+get_de_genes: VASC found DE genes: 689
+get_de_genes: total DE genes: 3427
+fitBulk: decomposing bulk
+chooseSigma: using initial Q_mat with sigma =  1
+Likelihood value: 745857.740112672
+Sigma value:  0.84
+Likelihood value: 739142.430638214
+Sigma value:  0.69
+Likelihood value: 734748.548369353
+Sigma value:  0.61
+Likelihood value: 733284.911159265
+Sigma value:  0.54
+Likelihood value: 732564.247328949
+Sigma value:  0.51
+Likelihood value: 732425.376094709
+Sigma value:  0.5
+Likelihood value: 732402.552054444
+Sigma value:  0.49
+Likelihood value: 732391.699265805
+Sigma value:  0.49
+[10:03:13] Dec_20_2021_Human8：输入 3871 个斑点，解卷积 3842 个，用时 14.7 分钟
+[10:03:15] ==== 第三部分：汇总 ====
+[10:03:15] 核对通过：RCTD 结果的斑点条码唯一且都在斑点表中
+[10:03:15] 核对通过：每个斑点的 7 类权重之和为 1
+[10:03:15] 未做解卷积的斑点（总计数 < 100）：466 个（0.40%）
+[10:03:15] 主分析斑点中各类型为主导类型的比例：
+
+  ASC    EX   INH    MG   ODC   OPC  VASC 
+ 6.24 58.06  0.67  0.02 30.84  0.02  4.15 
+[10:03:15] 主导类型权重（max_weight）的分布：
+   0%   10%   25%   50%   75%   90%  100% 
+0.195 0.339 0.413 0.524 0.629 0.714 0.999 
+[10:03:17] 每斑点权重与主导类型：<DATA_DIR>/derived/04_rctd_spot_weights.rds
+[10:03:17] ==== 第四部分：核验 ====
+[10:03:17] 核对通过：02d 斑点表含原作者 SPOTlight 的 7 类比例
+[10:03:17] RCTD 与 SPOTlight 的一致性（Spearman）：斑点层 / 样本均值层
+               ASC    EX   INH    MG   ODC   OPC  VASC
+spot_level   0.733 0.891 0.502 0.527 0.873 0.413 0.625
+sample_level 0.799 0.946 0.570 0.692 0.960 0.633 0.714
+[10:03:17] 各粗分层的平均细胞类型权重（主分析斑点）：
+       ASC    EX   INH    MG   ODC   OPC  VASC
+L1   0.251 0.265 0.080 0.038 0.083 0.019 0.265
+L2-3 0.200 0.493 0.051 0.039 0.044 0.019 0.153
+L3-5 0.170 0.511 0.041 0.028 0.080 0.013 0.157
+L5-6 0.152 0.449 0.029 0.032 0.188 0.015 0.135
+WM   0.149 0.061 0.022 0.045 0.578 0.018 0.128
+[10:03:17] 核对通过：ODC 权重峰值在 WM（预期 WM）
+[10:03:17] 核对通过：EX 权重峰值在 L3-5（预期 L2-3/L3-5/L5-6）
+[10:03:17] 核对通过：ASC 权重峰值在 L1（预期 L1/WM）
+[10:03:17] ==== 第五部分：图 ====
+[10:03:19] 核对通过：图已写出：04a_rctd_vs_spotlight
+[10:03:20] 核对通过：图已写出：04b_composition_by_layer
+[10:03:28] 核对通过：图已写出：04c_dominant_type_maps
+[10:03:28] 04 号脚本完成

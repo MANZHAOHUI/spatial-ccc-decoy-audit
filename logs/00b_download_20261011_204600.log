@@ -1,0 +1,109 @@
+[20:46:00] 日志文件：<PROJ_DIR>/logs/00b_download_20261011_204600.log
+[20:46:00] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[20:46:00] aria2c：C:\aria2\aria2c.exe
+[20:46:00] ---- GSE233208 单核对象（Parse 平台，DSAD 与对照）
+[20:46:00]   来源：https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_Human_snRNA-Seq_ADDS_integrated.rds.gz
+[20:46:00]   清单记录大小：3.29 GB（3,529,564,878 字节）
+[20:46:02]   服务器当前大小与清单一致
+[20:46:02]   本地已有且字节数一致，跳过下载
+[20:46:02]   [通过] 3.29 GB，与清单记录的字节数一致
+[20:46:02] ---- GSE269906 Stereo-seq GSM8330060
+[20:46:02]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330060/suppl/GSM8330060_B02009F6.cellbin.gef
+[20:46:02]   清单记录大小：248.8 MB（260,837,098 字节）
+[20:46:03]   服务器当前大小与清单一致
+[20:46:03]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[20:49:07]   用时 3.1 分钟
+[20:49:07]   [通过] 248.8 MB，与清单记录的字节数一致
+[20:49:07] ---- GSE269906 Stereo-seq GSM8330061
+[20:49:07]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330061/suppl/GSM8330061_B02008D2.cellbin.gef
+[20:49:07]   清单记录大小：297.9 MB（312,343,982 字节）
+[20:49:08]   服务器当前大小与清单一致
+[20:49:08]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[20:52:55]   用时 3.8 分钟
+[20:52:55]   [通过] 297.9 MB，与清单记录的字节数一致
+[20:52:55] ---- GSE269906 Stereo-seq GSM8330062
+[20:52:55]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330062/suppl/GSM8330062_C02248B5.cellbin.gef
+[20:52:55]   清单记录大小：124.4 MB（130,461,374 字节）
+[20:52:56]   服务器当前大小与清单一致
+[20:52:56]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[20:54:33]   用时 1.6 分钟
+[20:54:33]   [通过] 124.4 MB，与清单记录的字节数一致
+[20:54:33] ---- GSE269906 Stereo-seq GSM8330063
+[20:54:33]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330063/suppl/GSM8330063_A02092E1.cellbin.gef
+[20:54:33]   清单记录大小：119.5 MB（125,318,354 字节）
+[20:54:34]   服务器当前大小与清单一致
+[20:54:34]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[20:55:59]   用时 1.4 分钟
+[20:55:59]   [通过] 119.5 MB，与清单记录的字节数一致
+[20:55:59] ---- GSE269906 Stereo-seq GSM8330064
+[20:55:59]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330064/suppl/GSM8330064_B02008C6.cellbin.gef
+[20:55:59]   清单记录大小：83.3 MB（87,300,572 字节）
+[20:56:00]   服务器当前大小与清单一致
+[20:56:00]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[20:57:08]   用时 1.1 分钟
+[20:57:08]   [通过] 83.3 MB，与清单记录的字节数一致
+[20:57:08] ---- GSE269906 Stereo-seq GSM8330065
+[20:57:08]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330065/suppl/GSM8330065_B01806B6.cellbin.gef
+[20:57:08]   清单记录大小：345.5 MB（362,307,770 字节）
+[20:57:09]   服务器当前大小与清单一致
+[20:57:09]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:01:26]   用时 4.3 分钟
+[21:01:26]   [通过] 345.5 MB，与清单记录的字节数一致
+[21:01:26] ---- GSE269906 Stereo-seq GSM8330066
+[21:01:26]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330066/suppl/GSM8330066_D02175A4.cellbin.gef
+[21:01:26]   清单记录大小：297.3 MB（311,773,512 字节）
+[21:01:27]   服务器当前大小与清单一致
+[21:01:27]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:05:25]   用时 4 分钟
+[21:05:25]   [通过] 297.3 MB，与清单记录的字节数一致
+[21:05:25] ---- GSE269906 Stereo-seq GSM8330067
+[21:05:25]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330067/suppl/GSM8330067_B01809C2.cellbin.gef
+[21:05:25]   清单记录大小：242.7 MB（254,508,278 字节）
+[21:05:26]   服务器当前大小与清单一致
+[21:05:26]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:08:26]   用时 3 分钟
+[21:08:26]   [通过] 242.7 MB，与清单记录的字节数一致
+[21:08:26] ---- GSE269906 Stereo-seq GSM8330068
+[21:08:26]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330068/suppl/GSM8330068_B01809A4.cellbin.gef
+[21:08:26]   清单记录大小：282.5 MB（296,217,370 字节）
+[21:08:27]   服务器当前大小与清单一致
+[21:08:27]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:12:28]   用时 4 分钟
+[21:12:28]   [通过] 282.5 MB，与清单记录的字节数一致
+[21:12:28] ---- GSE269906 Stereo-seq GSM8330069
+[21:12:28]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330069/suppl/GSM8330069_B01809A3.cellbin.gef
+[21:12:28]   清单记录大小：243.1 MB（254,865,958 字节）
+[21:12:29]   服务器当前大小与清单一致
+[21:12:29]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:15:20]   用时 2.8 分钟
+[21:15:20]   [通过] 243.1 MB，与清单记录的字节数一致
+[21:15:20] ---- GSE269906 Stereo-seq GSM8330070
+[21:15:20]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330070/suppl/GSM8330070_D02175A6.cellbin.gef
+[21:15:20]   清单记录大小：431.9 MB（452,843,514 字节）
+[21:15:21]   服务器当前大小与清单一致
+[21:15:21]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:21:50]   用时 6.5 分钟
+[21:21:50]   [通过] 431.9 MB，与清单记录的字节数一致
+[21:21:50] ---- GSE269906 Stereo-seq GSM8330071
+[21:21:50]   来源：https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330071/suppl/GSM8330071_B01806B5.cellbin.gef
+[21:21:50]   清单记录大小：195.7 MB（205,210,264 字节）
+[21:21:51]   服务器当前大小与清单一致
+[21:21:51]   aria2c 自身日志：<PROJ_DIR>/logs/00b_download_20261011_204600_aria2c.log
+[21:24:06]   用时 2.2 分钟
+[21:24:06]   [通过] 195.7 MB，与清单记录的字节数一致
+[21:24:06] ==== 汇总 ====
+                                         label  remote_bytes   local_bytes         status
+ GSE233208 单核对象（Parse 平台，DSAD 与对照） 3,529,564,878 3,529,564,878 完成并核验通过
+               GSE269906 Stereo-seq GSM8330060   260,837,098   260,837,098 完成并核验通过
+               GSE269906 Stereo-seq GSM8330061   312,343,982   312,343,982 完成并核验通过
+               GSE269906 Stereo-seq GSM8330062   130,461,374   130,461,374 完成并核验通过
+               GSE269906 Stereo-seq GSM8330063   125,318,354   125,318,354 完成并核验通过
+               GSE269906 Stereo-seq GSM8330064    87,300,572    87,300,572 完成并核验通过
+               GSE269906 Stereo-seq GSM8330065   362,307,770   362,307,770 完成并核验通过
+               GSE269906 Stereo-seq GSM8330066   311,773,512   311,773,512 完成并核验通过
+               GSE269906 Stereo-seq GSM8330067   254,508,278   254,508,278 完成并核验通过
+               GSE269906 Stereo-seq GSM8330068   296,217,370   296,217,370 完成并核验通过
+               GSE269906 Stereo-seq GSM8330069   254,865,958   254,865,958 完成并核验通过
+               GSE269906 Stereo-seq GSM8330070   452,843,514   452,843,514 完成并核验通过
+               GSE269906 Stereo-seq GSM8330071   205,210,264   205,210,264 完成并核验通过
+[21:24:06] 核验通过 13 / 13 个文件

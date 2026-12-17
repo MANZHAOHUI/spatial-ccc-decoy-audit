@@ -1,0 +1,12 @@
+[08:05:05] Log file: <PROJ_DIR>/logs/26_export_decoys_20261217_080505.log
+[08:05:05] R version: R version 4.5.3 (2026-03-11)
+[08:05:05] Check passed: 180 signalling edges
+[08:05:05] Check passed: homophilic edges of 09b are those of 09
+[08:05:05] Check passed: 40 decoys per edge, 7200 rows in all
+[08:05:05] Decoy types (inference): homophilic_matched = 720; matched = 3240; swap_ligand = 1620; swap_receptor = 1620
+[08:05:05] Check passed: 6 decoys per edge, 1080 rows in all
+[08:05:05] Decoy types (audit): homophilic = 108; matched = 324; swap_ligand = 324; swap_receptor = 324
+[08:05:05] Check passed: audit pairs (real + decoy) comprise 1,090 distinct gene pairs, as in the log of script 23 (found 1090)
+[08:05:05] Written: <PROJ_DIR>/results/09_decoy_knockoff/26_decoys_knockoff_AD.csv
+[08:05:05] Written: <PROJ_DIR>/results/09_decoy_knockoff/26_decoys_audit_AD.csv
+[08:05:05] Done.

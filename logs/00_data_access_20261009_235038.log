@@ -1,0 +1,158 @@
+[23:50:38] 日志文件：<PROJ_DIR>/logs/00_data_access_20261009_235038.log
+[23:50:38] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[23:50:38] ---- [主队列] GSE233208 补充文件
+[23:50:38]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/
+[23:50:39]     响应状态：200
+[23:50:40]     清单共 15 项：
+[23:50:40]       GSE233208_5XFAD_8samples.csv.gz 2023-05-23 09:20 559
+[23:50:40]       GSE233208_5XFAD_seurat_processed_annotated.rds.gz 2023-05-23 09:23 3.9G
+[23:50:40]       GSE233208_AD-DS_Cases.csv.gz 2023-05-23 09:23 2.0K
+[23:50:40]       GSE233208_Human_snRNA-Seq_ADDS_integrated.rds.gz 2023-05-23 09:25 3.3G
+[23:50:40]       GSE233208_Human_visium_ADDS_seurat_processed.rds.gz 2023-05-23 09:26 1.4G
+[23:50:40]       GSE233208_pilot_samples.csv.gz 2023-05-23 09:26 110
+[23:50:40]       GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz 2023-05-23 09:26 790
+[23:50:40]       GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz 2023-05-23 09:26 803
+[23:50:40]       GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz 2023-05-23 09:26 522
+[23:50:40]       GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz 2023-05-23 09:26 1.1K
+[23:50:40]       GSE233208_visium_human_11-24-21_sample_meta.csv.gz 2023-05-23 09:26 804
+[23:50:40]       GSE233208_visium_human_12-13-21_sample_meta.csv.gz 2023-05-23 09:26 535
+[23:50:40]       GSE233208_visium_human_12-20-21_sample_meta.csv.gz 2023-05-23 09:26 537
+[23:50:40]       GSE233208_visium_human_Oct_2021.csv.gz 2023-05-23 09:26 520
+[23:50:40]       HHS Vulnerability Disclosure
+[23:50:40] ---- [衰老参照] GSE53890 前额叶衰老（Lu 2014）
+[23:50:40]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE53nnn/GSE53890/matrix/
+[23:50:41]     响应状态：200
+[23:50:42]     清单共 2 项：
+[23:50:42]       GSE53890_series_matrix.txt.gz 2026-09-16 03:16 12M
+[23:50:42]       HHS Vulnerability Disclosure
+[23:50:42] ---- [衰老参照] GSE11882 四脑区衰老（Berchtold 2008）
+[23:50:42]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11882/matrix/
+[23:50:48]     响应状态：200
+[23:50:48]     清单共 2 项：
+[23:50:48]       GSE11882_series_matrix.txt.gz 2026-10-06 08:49 39M
+[23:50:48]       HHS Vulnerability Disclosure
+[23:50:48] ---- [独立单核队列] GSE157827 前额叶单核（Lau 2020）
+[23:50:48]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157827/suppl/
+[23:50:49]     响应状态：200
+[23:50:50]     清单共 3 项：
+[23:50:50]       GSE157827_RAW.tar 2024-02-01 11:30 1.2G
+[23:50:50]       filelist.txt 2024-02-01 11:30 4.2K
+[23:50:50]       HHS Vulnerability Disclosure
+[23:50:50] ---- [独立单核队列] SEA-AD 前额叶单核（AWS 开放）
+[23:50:50]     https://sea-ad-single-cell-profiling.s3.us-west-2.amazonaws.com/?list-type=2&prefix=PFC/RNAseq/&delimiter=/
+[23:50:51]     响应状态：200
+[23:50:53]     清单共 5 项：
+[23:50:53]       PFC/RNAseq/Changelog.html  0.00 GB
+[23:50:53]       PFC/RNAseq/SEAAD_DFC_RNAseq_all-nuclei.2026-06-22.h5ad  35.77 GB
+[23:50:53]       PFC/RNAseq/SEAAD_DFC_RNAseq_all-nuclei_metadata.2026-06-22.csv  1.63 GB
+[23:50:53]       PFC/RNAseq/SEAAD_DFC_RNAseq_final-nuclei.2026-06-22.h5ad  35.88 GB
+[23:50:53]       PFC/RNAseq/SEAAD_DFC_RNAseq_final-nuclei_metadata.2026-06-22.csv  1.24 GB
+[23:50:53] ---- [单细胞分辨率空间验证] GSE269906 前额叶 Stereo-seq（Gong 2025）系列目录
+[23:50:53]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE269nnn/GSE269906/suppl/
+[23:50:53]     响应状态：200
+[23:50:54]     清单共 3 项：
+[23:50:54]       GSE269906_RAW.tar 2024-11-12 01:01 14G
+[23:50:54]       filelist.txt 2024-11-12 01:01 1.8K
+[23:50:54]       HHS Vulnerability Disclosure
+[23:50:54] ---- [单细胞分辨率空间验证] GSE269906 单样本目录（GSM8330060，按样本只下 cellbin.gef）
+[23:50:54]     https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8330nnn/GSM8330060/suppl/
+[23:50:55]     响应状态：200
+[23:50:56]     清单共 3 项：
+[23:50:56]       GSM8330060_B02009F6.cellbin.gef 2024-06-14 10:33 249M
+[23:50:56]       GSM8330060_B02009F6.tissue.gef 2024-06-14 10:33 871M
+[23:50:56]       HHS Vulnerability Disclosure
+[23:50:56] ---- [DSAD 独立队列] GSE284141 额叶单核 DSAD/EOAD/对照（Farrell 2025）
+[23:50:56]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284141/suppl/
+[23:50:59]     响应状态：200
+[23:51:01]     清单共 5 项：
+[23:51:01]       GSE284141_Farrell_barcodes.tsv.gz 2024-11-29 04:57 878K
+[23:51:01]       GSE284141_Farrell_features.tsv.gz 2024-11-29 04:57 326K
+[23:51:01]       GSE284141_Farrell_matrix.mtx.gz 2024-11-29 05:10 1.0G
+[23:51:01]       GSE284141_Farrell_seurat_object.rds.gz 2024-12-12 10:46 2.8G
+[23:51:01]       HHS Vulnerability Disclosure
+[23:51:01] ---- [临床关联队列] GSE84422 多脑区（Mount Sinai）
+[23:51:01]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE84nnn/GSE84422/matrix/
+[23:51:02]     响应状态：200
+[23:51:02]     清单共 4 项：
+[23:51:02]       GSE84422-GPL570_series_matrix.txt.gz 2026-09-15 02:43 24M
+[23:51:02]       GSE84422-GPL96_series_matrix.txt.gz 2026-09-15 02:44 87M
+[23:51:02]       GSE84422-GPL97_series_matrix.txt.gz 2026-09-15 02:46 88M
+[23:51:02]       HHS Vulnerability Disclosure
+[23:51:02] ---- [临床关联队列] GSE33000 前额叶
+[23:51:02]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33000/matrix/
+[23:51:03]     响应状态：200
+[警告] URL 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33000/matrix/': Timeout of 60 seconds was reached
+[23:52:03]     读取清单失败：cannot open the connection to 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33000/matrix/'
+[23:52:03] ---- [临床关联队列] GSE106241 颞下回（含 Braak）
+[23:52:03]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE106nnn/GSE106241/matrix/
+[23:52:04]     响应状态：200
+[23:52:05]     清单共 2 项：
+[23:52:05]       GSE106241_series_matrix.txt.gz 2026-09-12 01:24 4.9M
+[23:52:05]       HHS Vulnerability Disclosure
+[23:52:05] ---- [真实扰动] GSE178317 小胶质 CRISPRi（Dräger）
+[23:52:05]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE178nnn/GSE178317/suppl/
+[23:52:06]     响应状态：200
+[23:52:07]     清单共 4 项：
+[23:52:07]       GSE178317_RAW.tar 2021-06-19 17:52 963M
+[23:52:07]       GSE178317_iTF_Microglia_RNAseq_abundance.csv.gz 2021-06-16 11:38 1.6M
+[23:52:07]       filelist.txt 2021-06-19 17:52 1.7K
+[23:52:07]       HHS Vulnerability Disclosure
+[23:52:07] ---- [真实扰动] GSE182308 星形胶质 CRISPRi（Leng）
+[23:52:07]     https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182308/suppl/
+[23:52:07]     响应状态：200
+[23:52:08]     清单共 3 项：
+[23:52:08]       GSE182308_RAW.tar 2021-08-24 15:38 485M
+[23:52:08]       filelist.txt 2021-08-24 15:38 838
+[23:52:08]       HHS Vulnerability Disclosure
+[23:52:08] ---- [遗传层] GWAS Catalog GCST90027158（Bellenguez 2022）
+[23:52:08]     https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90027001-GCST90028000/GCST90027158/
+[23:52:10]     响应状态：200
+[23:52:11]     清单共 5 项：
+[23:52:11]       GCST90027158_buildGRCh38.tsv.gz 2025-02-09 19:03 720M &nbsp;
+[23:52:11]       GCST90027158_buildGRCh38.tsv.gz-meta.yaml 2025-02-09 19:03 1.2K &nbsp;
+[23:52:11]       README.txt 2025-02-09 19:03 526 &nbsp;
+[23:52:11]       harmonised/ 2025-02-09 19:03 - &nbsp;
+[23:52:11]       md5sum.txt 2025-02-09 19:03 140 &nbsp;
+[23:52:11] ---- [遗传层] GhostKnockoff（CRAN）
+[23:52:11]     https://cran.r-project.org/package=GhostKnockoff
+[23:52:13]     响应状态：200
+[23:52:13] ---- [遗传层] Pan-UKB 欧洲人群 LD 文件（Zenodo 10433663）
+[23:52:13]     https://zenodo.org/records/10433663
+[23:52:15]     响应状态：200
+[23:52:15] ==== 汇总 ====
+             category                                                       name status
+               主队列                                         GSE233208 补充文件    200
+             衰老参照                             GSE53890 前额叶衰老（Lu 2014）    200
+             衰老参照                      GSE11882 四脑区衰老（Berchtold 2008）    200
+         独立单核队列                           GSE157827 前额叶单核（Lau 2020）    200
+         独立单核队列                              SEA-AD 前额叶单核（AWS 开放）    200
+ 单细胞分辨率空间验证           GSE269906 前额叶 Stereo-seq（Gong 2025）系列目录    200
+ 单细胞分辨率空间验证 GSE269906 单样本目录（GSM8330060，按样本只下 cellbin.gef）    200
+        DSAD 独立队列          GSE284141 额叶单核 DSAD/EOAD/对照（Farrell 2025）    200
+         临床关联队列                             GSE84422 多脑区（Mount Sinai）    200
+         临床关联队列                                            GSE33000 前额叶    200
+         临床关联队列                               GSE106241 颞下回（含 Braak）    200
+             真实扰动                         GSE178317 小胶质 CRISPRi（Dräger）    200
+             真实扰动                         GSE182308 星形胶质 CRISPRi（Leng）    200
+               遗传层               GWAS Catalog GCST90027158（Bellenguez 2022）    200
+               遗传层                                      GhostKnockoff（CRAN）    200
+               遗传层                Pan-UKB 欧洲人群 LD 文件（Zenodo 10433663）    200
+ n_items                verdict
+      15                 可访问
+       2                 可访问
+       2                 可访问
+       3                 可访问
+       5                 可访问
+       3                 可访问
+       3                 可访问
+       5                 可访问
+       4                 可访问
+      NA 响应正常但清单读取失败
+       2                 可访问
+       4                 可访问
+       3                 可访问
+       5                 可访问
+      NA                 可访问
+      NA                 可访问
+[23:52:15] 汇总表：<PROJ_DIR>/results/00_data_access/00_data_access_summary.csv
+[23:52:15] 可访问 15 / 16 项

@@ -1,0 +1,36 @@
+2026-10-11 20:46:04.191335 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:46:05.359154 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 20:49:07.200458 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330060_B02009F6.cellbin.gef
+2026-10-11 20:49:08.307484 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:49:09.467680 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 20:52:55.277085 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330061_B02008D2.cellbin.gef
+2026-10-11 20:52:56.771836 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:52:57.949115 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 20:54:33.032552 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330062_C02248B5.cellbin.gef
+2026-10-11 20:54:34.239579 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:54:35.510797 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 20:55:59.516334 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330063_A02092E1.cellbin.gef
+2026-10-11 20:56:00.603033 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:56:01.763643 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 20:57:08.499100 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330064_B02008C6.cellbin.gef
+2026-10-11 20:57:09.580052 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 20:57:10.744168 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:01:26.264249 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330065_B01806B6.cellbin.gef
+2026-10-11 21:01:27.894840 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:01:29.194746 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:05:25.565182 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330066_D02175A4.cellbin.gef
+2026-10-11 21:05:26.689051 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:05:27.867128 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:08:26.234895 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330067_B01809C2.cellbin.gef
+2026-10-11 21:08:27.541827 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:08:28.745860 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:12:28.217744 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330068_B01809A4.cellbin.gef
+2026-10-11 21:12:29.612151 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:12:30.847123 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:15:19.963223 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330069_B01809A3.cellbin.gef
+2026-10-11 21:15:21.243867 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:15:23.273540 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:21:49.953207 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330070_D02175A6.cellbin.gef
+2026-10-11 21:21:51.313404 [NOTICE] [Context.cc:310] Downloading 1 item(s)
+2026-10-11 21:21:52.517555 [NOTICE] [SingleFileAllocationIterator.cc:75] Allocating disk space. Use --file-allocation=none to disable it. See --file-allocation option in man page for more details.
+2026-10-11 21:24:06.001082 [NOTICE] [RequestGroup.cc:1214] Download complete: <DATA_DIR>/stereoseq_GSE269906/GSM8330071_B01806B5.cellbin.gef

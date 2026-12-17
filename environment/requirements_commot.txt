@@ -1,0 +1,19 @@
+# Python environment used by scripts/23_commot_worker.py (Python 3.12.13).
+# scripts/23_commot_decoy_audit.R creates this environment automatically.
+# COMMOT is installed with --no-deps; its declared dependency karateclub is not
+# installed (it requires an older numpy and is used only by a function not called here).
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+anndata==0.10.9
+scanpy==1.10.4
+pot==0.9.4
+scikit-learn==1.4.2
+networkx==3.2.1
+plotly==5.24.1
+python-igraph==0.11.8
+leidenalg==0.10.2
+libpysal==4.10
+matplotlib==3.8.4
+h5py==3.11.0
+commot==0.0.3

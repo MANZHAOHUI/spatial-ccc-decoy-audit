@@ -1,0 +1,13 @@
+"dataset","type","k","n","p"
+"AD cortex","Expression-
+matched genes",10,26,0.326939582824707
+"stMLnet tutorial data","Expression-
+matched genes",11,17,0.332305908203125
+"AD cortex","Ligand
+swapped",18,26,0.075518697500229
+"stMLnet tutorial data","Ligand
+swapped",7,17,0.629058837890625
+"AD cortex","Receptor
+swapped",14,26,0.845018982887268
+"stMLnet tutorial data","Receptor
+swapped",7,17,0.629058837890625

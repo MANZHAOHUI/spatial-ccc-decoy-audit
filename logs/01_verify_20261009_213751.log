@@ -1,0 +1,45 @@
+[21:37:51] 日志文件：<PROJ_DIR>/logs/01_verify_20261009_213751.log
+[21:37:51] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[21:37:51] 病例信息表：本地已存在且校验通过（2095 B），跳过下载
+[21:37:51] Visium 主队列对象：本地已存在且校验通过（1.41 GB），跳过下载
+[21:37:51] 开始读入 Visium 对象，约需数分钟且占用较大内存
+[21:37:51] 解一层 gzip 后的前两字节：1f 8b
+[21:37:51] 检测到双层 gzip，再解一层后读入
+[21:38:20] 读入完成。对象类：Seurat
+[21:38:20] 对象体积：7.7 Gb
+[21:38:20] 对象斑点总数：115451
+[21:38:20] meta.data 共 40 列
+[21:38:20] 列名：orig.ident, nCount_Spatial, nFeature_Spatial, SampleID, Case.Year, Case.Num, Diagnosis, Sex, Age, CaptureArea, Slide, Sectioning, LibraryDay1, LibraryDay2, INDEX, seqbatch, Sample, Spatial_snn_res.1, seurat_clusters, log_nCount_Spatial, bs.q15, row, col, imagerow, imagecol, bs.q7, bs.q5, bs.q6, bs.q8, bs.q9, bs.q10, annotation, combined_id, ASC_deconv, EX_deconv, INH_deconv, MG_deconv, ODC_deconv, OPC_deconv, VASC_deconv
+[21:38:20] 坐标列缺失值个数：row=0，col=0，imagerow=0，imagecol=0
+[21:38:20] row 取值范围：100 至 1077
+[21:38:20] col 取值范围：150 至 727
+[21:38:20] imagerow 取值范围：137 至 17151
+[21:38:20] imagecol 取值范围：1561 至 16811
+[21:38:20] 带坐标的样本数：39（预期 39）
+[21:38:20] 每样本斑点数：最小 1550，中位 2826，最大 4317，合计 115451
+[21:38:20] 同一样本内阵列位置重复的斑点数：0
+                           Sample row col imagerow imagecol
+AAACAAGTATCTCCCA-1_1_1 Oct_2021_1 150 252     6811    13743
+AAACAATCTACTAGCA-1_1_1 Oct_2021_1 103 193    16541     6814
+AAACAGAGCGACTCCT-1_1_1 Oct_2021_1 114 244    14237    12841
+[21:38:20] 偏移拆解：行偏移 10 档（100,200,300,400,500,600,700,800,900,1000），列偏移 4 档（150,300,450,600）
+[21:38:20] 偏移拆解：一个样本对应多组偏移的样本数 0；两个样本共用同一组偏移的情况 0
+[21:38:20] 拆解后原始阵列坐标：row 0 至 77，col 0 至 127（标准为 0-77、0-127）
+[21:38:20] 行号与列号之和为奇数的斑点数：0（Visium 六边形排布下应为 0）
+[21:38:20] images 槽条目数：39，类为 VisiumV1
+[21:38:21] 图像对象对照：对上的斑点 115451 / 115451；图像中找不到对应元数据的斑点 0；跨样本混杂的图像 0
+[21:38:21] 图像对象对照：原始阵列坐标不一致的斑点 0；像素坐标最大差值 0
+[21:38:21] --- Diagnosis 按斑点计数 ---
+
+     AD   AD_DS Control earlyAD 
+  21767   23879   45967   23838 
+[21:38:21] --- seqbatch 按斑点计数 ---
+
+Dec_13_2021 Dec_20_2021 Nov_24_2021    Oct_2021 
+      24244       20449       47417       23341 
+[21:38:21] --- 样本-诊断对应（GEO 原始元数据，已知有误，02 号脚本修正）---
+[21:38:21] 样本-诊断组合数：39（若大于样本数，说明有样本被标了多个诊断）
+
+     AD   AD_DS Control earlyAD 
+      8       8      15       8 
+[21:38:21] 坐标核验通过。可以进入 02 号脚本（元数据修正与质控）。

@@ -1,0 +1,15 @@
+manuscript_figure,figure_files,script,files_written_by_the_script,source_data
+Fig. 1,figures/Fig1.png|.pdf,scripts/18_main_figures.R,results/18_main_figures/fig_design.png|.pdf,(schematic)
+Fig. 2,figures/Fig2.png|.pdf,scripts/15_figures_audit.R,results/15_figures/fig_mechanism.png|.pdf,results/15_figures/fig_mechanism_data.csv; results/14_kernel/14_kernel_per_edge.csv
+Fig. 3,figures/Fig3.png|.pdf,scripts/15_figures_audit.R,results/15_figures/fig_consequence.png|.pdf,results/15_figures/fig_consequence_signtests.csv; results/15_figures/fig_consequence_winrates.csv; results/10_stmlnet_audit/; results/12_demo_audit/
+Fig. 4,figures/Fig4.png|.pdf,scripts/15_figures_audit.R,results/15_figures/fig_power.png|.pdf,results/15_figures/fig_power_data.csv; results/13_power/13_power_summary.csv
+Fig. 5,figures/Fig5.png|.pdf,scripts/18_main_figures.R,results/18_main_figures/fig_knockoff.png|.pdf,results/18_main_figures/fig_knockoff_data.csv; results/09_decoy_knockoff/09b_edges_*.csv
+Fig. 6,figures/Fig6.png|.pdf,scripts/20_fig_generality.R,results/20_fig_generality/fig_generality.png|.pdf,results/20_fig_generality/fig_generality_[a-h]_data.csv; results/16_stereoseq/; results/17_cellchat/; results/23_commot/
+Fig. S1,figures/FigS1.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS2_samples.png|.pdf,results/19_supp_figures/figS2a_data.csv; results/19_supp_figures/figS2b_data.csv
+Fig. S2,figures/FigS2.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS3_deconvolution.png|.pdf,results/19_supp_figures/figS3a_data.csv; results/19_supp_figures/figS3b_data.csv
+Fig. S3,figures/FigS3.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS4_niche.png|.pdf,results/19_supp_figures/figS4a_data.csv; results/19_supp_figures/figS4b_data.csv
+Fig. S4,figures/FigS4.png|.pdf,scripts/21_visium_diffusion_replacement.R,results/21_visium_diffusion/figS7_forest_baselines.png|.pdf,results/21_visium_diffusion/21_*.csv
+Fig. S5,figures/FigS5.png|.pdf,scripts/22_kernel_range.R,results/22_kernel_range/figS6_kernel_range.png|.pdf,results/22_kernel_range/22_kernel_range_*.csv
+Fig. S6,figures/FigS6.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS1_rank.png|.pdf,results/19_supp_figures/figS1_rank_data.csv
+Fig. S7,figures/FigS7.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS5_detection.png|.pdf,results/19_supp_figures/figS5_detection_data.csv
+Fig. S8,figures/FigS8.png|.pdf,scripts/25_knockoff_power.R,results/25_knockoff_power/figS8_knockoff_power.png|.pdf,results/25_knockoff_power/25_knockoff_power_*.csv

@@ -1,0 +1,63 @@
+"dataset","receivers","kernel","metric","n","median","q25","q75","frac_gt_0.95"
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_swap_receptor",324,0.0520968641773919,0.0311375691329093,0.0808674280137881,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_swap_ligand",324,0.995519600332988,0.98352165795293,0.99936174316388,0.851851851851852
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_matched",321,0.0448966235495496,0.026614529344194,0.0886419764526975,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_homophilic",108,0.0677591705957468,0.0514887629472039,0.0863156249452784,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_activity_vs_receptor",180,0.995880111975546,0.984504414983584,0.998909649511528,0.927777777777778
+"AD cortex (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","cv_ligand_supply",180,0.584617201849234,0.498441673716552,0.737552797012321,0.0722222222222222
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_swap_receptor",324,0.113527534679883,0.0621023366946739,0.177608124873865,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_swap_ligand",322,0.668260872262777,0.481771825946007,0.795246459644608,0.0124223602484472
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_matched",321,0.0657791905407804,0.0324115299753829,0.130703380402188,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_homophilic",108,0.103701394243825,0.082677772357312,0.12688903192394,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_activity_vs_receptor",180,0.695047407685433,0.503028141372072,0.787711353874709,0
+"AD cortex (Visium)","all receiving spots, pooled across sections","diffusion_K0","cv_ligand_supply",180,2.75544845901475,2.15424213330347,4.12336656166903,1
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_swap_receptor",1534,0.0586714186349377,0.0065904684170744,0.114959519921949,0
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_swap_ligand",1533,0.996886801675725,0.986557468012051,0.999274681268388,0.908675799086758
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_real_vs_matched",1535,0.0955874069538415,0.0367692850016209,0.199650558490994,0
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","rho_activity_vs_receptor",767,0.979623527335304,0.913071372563673,0.995743470524531,0.636245110821382
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","stMLnet_1/d","cv_ligand_supply",767,0.293388315042162,0.186669750381042,0.323953117190669,0.00130378096479791
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_swap_receptor",1534,0.190313655857763,0.0932506926591093,0.356044543328091,0.00325945241199478
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_swap_ligand",1533,0.912769597844833,0.793122698810002,0.971396478713911,0.352902804957599
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_real_vs_matched",1535,0.255640602653576,0.0997576979377024,0.477116706882675,0.00716612377850163
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","diffusion_K0","rho_activity_vs_receptor",767,0.696865964411765,0.510720785440969,0.920332229119585,0.182529335071708
+"stMLnet tutorial data (Visium)","all receiving spots, pooled across sections","diffusion_K0","cv_ligand_supply",767,1.28516219751123,0.946091367601822,1.90392869249317,0.730117340286832
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_activity_real_vs_homophilic",17,-0.0635637218101208,-0.0854273705740828,-0.0524592326321244,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_supply_real_vs_homophilic",18,0.792993691812308,0.762839581379277,0.860817200653886,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_activity_real_vs_matched",159,-0.0601577424359508,-0.0916659168474871,-0.0370973870930757,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_supply_real_vs_matched",160,0.755174631096481,0.632893762766692,0.863220467505655,0.125
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_activity_real_vs_swap_ligand",162,0.845277883880825,0.794395637328264,0.905439312615809,0.0987654320987654
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_supply_real_vs_swap_ligand",162,0.737179400651919,0.622998685781901,0.852211111098647,0.0679012345679012
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_activity_real_vs_swap_receptor",162,-0.0376993042865989,-0.0690708107124696,0.000188388878782061,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_supply_real_vs_swap_receptor",162,1,1,1,1
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","rho_activity_vs_receptor",179,0.68876098580892,0.636219001477239,0.736310891799184,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","stMLnet_1/d","cv_ligand_supply",180,0.322082235451015,0.286995140151884,0.398699483117861,0.0166666666666667
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_activity_real_vs_homophilic",17,0.129139550274288,0.114220256103324,0.159507185075905,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_supply_real_vs_homophilic",18,0.555273885702911,0.499883320875611,0.613929011278858,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_activity_real_vs_matched",155,0.122873532864832,0.0554144750964204,0.18418574871413,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_supply_real_vs_matched",159,0.461390918958014,0.294478290059249,0.645772474537358,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_activity_real_vs_swap_ligand",162,0.442467158625632,0.324532363934695,0.573253898063209,0.00617283950617284
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_supply_real_vs_swap_ligand",162,0.412428383606414,0.283174137731829,0.56069617020612,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_activity_real_vs_swap_receptor",156,0.33220362650481,0.222938215712526,0.491315836029369,0.0256410256410256
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_supply_real_vs_swap_receptor",162,1,1,1,1
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","rho_activity_vs_receptor",179,0.031153694918835,-0.0644599193268547,0.103843393355173,0
+"AD cortex (Visium)","receptor-positive receiving spots, per section","diffusion_K0","cv_ligand_supply",180,2.69267504609293,2.09418516611822,4.30670123639254,1
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_activity_real_vs_homophilic",16,-0.0551517409913174,-0.0828578358171344,-0.0374095715353047,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_supply_real_vs_homophilic",18,0.481347254087426,0.293038376710396,0.66234743757558,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_activity_real_vs_matched",132,-0.02647207417006,-0.0688011651582349,-0.000871868124510225,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_supply_real_vs_matched",162,0.504254728267457,0.333711944574262,0.671660072166295,0.0123456790123457
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_activity_real_vs_swap_ligand",144,0.605462056029007,0.467116952479199,0.810162811545016,0.0138888888888889
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_supply_real_vs_swap_ligand",162,0.538685899039371,0.368760816026732,0.700442797691743,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_activity_real_vs_swap_receptor",136,-0.0368040503199271,-0.0804139639088549,-0.0130800424823564,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_supply_real_vs_swap_receptor",162,1,1,1,1
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","rho_activity_vs_receptor",160,0.516805658110006,0.390904886204615,0.592433778747638,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","stMLnet_1/d","cv_ligand_supply",180,0.329691515342891,0.227208519074103,0.569763225586272,0.05
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_activity_real_vs_homophilic",15,-0.00461417991022543,-0.052661340530037,0.028151194755808,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_supply_real_vs_homophilic",18,0.129171874344548,0.0290301066489776,0.162896344547105,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_activity_real_vs_matched",120,0.00907019762164218,-0.0279312829424647,0.0397345011529167,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_supply_real_vs_matched",162,0.125960948315806,0.0493235527523583,0.196840843844959,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_activity_real_vs_swap_ligand",144,0.136013320495445,0.0489195217142102,0.24572791327937,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_supply_real_vs_swap_ligand",162,0.142835229665827,0.0770424947548789,0.224541715148102,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_activity_real_vs_swap_receptor",127,0.156382670588302,0.0421834226166819,0.233846382321469,0.0078740157480315
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_supply_real_vs_swap_receptor",162,1,1,1,1
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","rho_activity_vs_receptor",160,0.000307489617601961,-0.0523262347114918,0.0475328399668645,0
+"Prefrontal cortex (Stereo-seq)","receptor-positive receiving cells, per section","diffusion_K0","cv_ligand_supply",180,3.22709344881739,1.67515643332201,6.48270347233047,0.95

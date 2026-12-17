@@ -1,0 +1,118 @@
+# spatial-ccc-decoy-audit
+
+Decoy-calibrated audit of spatial ligand–receptor inference: code, result tables, figures and run logs for the article
+**"Decoy calibration shows that three spatial cell–cell communication methods do not distinguish documented ligand–receptor pairs from decoys."**
+
+The study builds decoys for every edge of a multilayer signalling network (swapped ligand, swapped receptor, expression-matched non-interacting genes, and homophilic self-pair decoys) and tests whether spatial communication methods prefer the real pair. It audits stMLnet on 37 Visium sections of human prefrontal cortex (GSE233208) and on stMLnet's own tutorial data, traces the result to the untruncated 1/d kernel, rebuilds the inference with a diffusion kernel and decoy-calibrated false discovery control (multiple-knockoff filter), and repeats the audit at cellular resolution (Stereo-seq, GSE269906) and with CellChat v2 and COMMOT.
+
+This repository contains the scripts that produced every number and figure in the article, the result tables and figure files they wrote, the supplementary tables, and the complete log of each run.
+
+## Contents
+
+```
+spatial-ccc-decoy-audit/
+├── README.md
+├── LICENSE                        MIT
+├── CITATION.cff                   how to cite this repository
+├── spatial-ccc-decoy-audit.Rproj  open this in RStudio; it sets the working directory to this folder
+├── FIGURE_MAP.csv                 article figure -> file in figures/ -> script -> source data
+├── TABLE_MAP.csv                  supplementary table -> file in tables/ -> source result tables
+├── environment/
+│   └── requirements_commot.txt    Python packages for the COMMOT step
+├── scripts/                       00–27, run in numerical order (R; one Python worker for 23)
+├── results/                       result tables (csv) and figures (png, 600 dpi; pdf) as written by the scripts
+├── figures/                       the article's figures under their article numbers (Fig1–Fig6, FigS1–FigS8; png and pdf)
+├── tables/                        supplementary Tables S1–S17 (one csv each) and Additional_file_2_Tables_S1-S17.xlsx
+└── logs/                          one complete log per script run
+```
+
+`figures/` holds copies of the figure files in `results/`, renamed to the article's numbering; `FIGURE_MAP.csv` lists the correspondence. `tables/` is written by `scripts/27_supplementary_tables.R` from the result tables; it checks the counts quoted in the article and stops on any mismatch.
+
+## Input data (all public, no registration required)
+
+| Data | Source |
+|---|---|
+| Visium, spot metadata and single-nucleus RNA-seq, human prefrontal cortex | GEO GSE233208 (Miyoshi et al., Nat Genet 2024) |
+| Stereo-seq, human prefrontal cortex (cellbin) | GEO GSE269906 (Gong et al., Nat Commun 2025) |
+| stMLnet tutorial data (`ex_inputs.rda`) | Zenodo record 10901775 |
+| stMLnet source and priors | github.com/SunXQlab/stMLnet, commit bfffc8f |
+| CellChatDB v2 and CellChat | github.com/jinworks/CellChat, commit 75253cd |
+| CollecTRI | Zenodo record 8192729 |
+
+`00b_download_data.R`, `01_download_and_verify_coords.R`, `06_environment_priors.R` and `11_stmlnet_demo_download.R` download these files and check their integrity.
+
+## Requirements
+
+- R 4.4.1 (Windows 11 was used for scripts 00–25). Packages and versions recorded in the logs: Matrix 1.7.5, ranger 0.18.0, spacexr 2.2.1 (GitHub dmcable/spacexr), SeuratObject 5.4.0, hdf5r 1.3.16, ggplot2 4.0.3, CellChat 2.2.0.9001 (commit 75253cd). Other CRAN/Bioconductor packages used: Seurat, dplyr, tibble, patchwork, scales, jsonlite, foreach, caret, future, presto, remotes, BiocManager. `06_environment_priors.R` installs what is missing. Script 27 additionally needs `writexl`.
+- Python 3.12.13 for COMMOT 0.0.3 (`environment/requirements_commot.txt`). `23_commot_decoy_audit.R` creates an isolated environment from an existing Anaconda installation and installs these exact versions.
+
+## How to run
+
+1. Open `spatial-ccc-decoy-audit.Rproj` in RStudio.
+2. Optionally set environment variables (for example in `~/.Renviron`):
+   - `ADSTML_PROJ_DIR`: this folder (default: the working directory set by the .Rproj file);
+   - `ADSTML_DATA_DIR`: where raw downloads and intermediate `.rds` files are written (default: `data/` inside this folder);
+   - `ADSTML_CONDA_ROOT`: Anaconda installation used by script 23 (default: `%USERPROFILE%/anaconda3`).
+3. Source the scripts in numerical order (`00b`, `01`, `02`, `02b`, `02c`, `02d`, `03` … `27`). Each script checks that its inputs exist, stops with a message if a check fails, and writes a log to `logs/`. The scripts that draw figures compare the plotted values with the analysis results and stop on any mismatch.
+
+The COMMOT step (23) is the longest, about 9.5 hours with 8 worker processes; it skips sections already completed if restarted.
+
+## Scripts
+
+| Script | Purpose | Main outputs |
+|---|---|---|
+| 00_data_access_check.R | Checks that each public data source is reachable without registration (directory listings only) | log |
+| 00b_download_data.R | Downloads the public input files with byte-level integrity checks | data |
+| 01_download_and_verify_coords.R | Downloads the GSE233208 Visium object and verifies the spatial coordinates | data, log |
+| 02_metadata_correction_qc.R | Corrects sample metadata against the study's Supplementary Table 1; recovers array coordinates; per-donor QC | results/02_metadata_qc |
+| 02b_sample_identity_check.R | Checks recorded sex (XIST, Y-linked genes) and trisomy 21 against expression | results/02b_identity |
+| 02c_snrna_inspect.R | Inspects the single-nucleus object; exports per-sample summaries | results/02c_snrna |
+| 02d_sample_decisions.R | Applies pre-specified rules to fix sample labels and inclusion (37 sections) | results/02d_decisions |
+| 03_layer_validation.R | Validates and merges the authors' layer annotations into five layers | results/03_layers |
+| 04_rctd_deconvolution.R | RCTD deconvolution into seven cell types | results/04_rctd |
+| 05_niche_labels.R | Niche labels used as stMLnet cell groups | results/05_niches |
+| 06_environment_priors.R | Installs packages; downloads and checks CellChatDB v2, stMLnet priors and CollecTRI | log |
+| 07_candidates_network.R | Candidate ligands, receptors and targets from snRNA; multilayer networks with stMLnet's module | results/07_network |
+| 08_analysis_input.R | Assembles the analysis input | data |
+| 09_decoy_knockoff.R | Builds 40 decoys per edge; decoy-calibrated inference with a diffusion kernel and the multiple-knockoff filter | results/09_decoy_knockoff |
+| 09b_homophilic_decoys.R | Homophilic self-pair decoys for edges whose ligand and receptor are one gene; final inference tables | results/09_decoy_knockoff (09b_*) |
+| 10_stmlnet_native_audit.R | stMLnet activity and random forests (authors' formulas, commit bfffc8f); replacement audit on AD cortex | results/10_stmlnet_audit |
+| 11_stmlnet_demo_download.R | Downloads the stMLnet tutorial data and the authors' source files | data, log |
+| 12_stmlnet_demo_audit.R | Replacement audit on the tutorial data with the authors' code | results/12_demo_audit |
+| 13_power_spikein.R | Spike-in power analysis of the replacement audit | results/13_power |
+| 14_kernel_ligand_identity.R | Ligand identity under the 1/d and diffusion kernels | results/14_kernel |
+| 15_figures_audit.R | Figs 2–4 | results/15_figures |
+| 16_stereoseq_cell_resolution.R | Stereo-seq mechanism and replacement audit | results/16_stereoseq |
+| 17_cellchat_decoy_audit.R | CellChat v2 (spatial mode) with decoys added to its database | results/17_cellchat |
+| 18_main_figures.R | Figs 1 and 5 | results/18_main_figures |
+| 19_supp_figures.R | Figs S1–S3, S6 and S7 | results/19_supp_figures |
+| 20_fig_generality.R | Fig. 6 | results/20_fig_generality |
+| 21_visium_diffusion_replacement.R | Replacement audit with the diffusion kernel; composition and depth baselines; Fig. S4 | results/21_visium_diffusion |
+| 22_kernel_range.R | Kernel range sensitivity; Fig. S5 | results/22_kernel_range |
+| 23_commot_decoy_audit.R, 23_commot_worker.py | COMMOT with each real and decoy pair run separately; label-permutation tests | results/23_commot |
+| 24_visium_cell_matched_metrics.R | Visium mechanism metrics on receptor-positive spots, defined as for Stereo-seq | results/24_visium_cell_matched |
+| 25_knockoff_power.R | Power of the decoy-calibrated inference by spike-in; Fig. S8 | results/25_knockoff_power |
+| 26_export_decoy_tables.R | Exports the decoy pairs built by 09 and 09b as two tables (40 per edge for the inference, 6 per edge for the audits) | results/09_decoy_knockoff (26_*) |
+| 27_supplementary_tables.R | Assembles supplementary Tables S1–S17 from the result tables, with checks against the counts in the article | tables, TABLE_MAP.csv |
+
+In `results/`, figure files keep the names under which the scripts wrote them (for example `figS7_forest_baselines` is Fig. S4 of the article); `figures/` and `FIGURE_MAP.csv` give the article's numbering.
+
+## Decoys
+
+The decoys are built by `09_decoy_knockoff.R` (40 per edge: receptor-swapped, ligand-swapped and expression-matched pairs) and `09b_homophilic_decoys.R` (homophilic self-pair decoys) with fixed seeds. Scripts 10, 13, 14, 16, 17 and 21–24 take six decoys per edge from these sets with one shared selection function (`decoy_for()`, identical in every script). `26_export_decoy_tables.R` writes them out: `results/09_decoy_knockoff/26_decoys_knockoff_AD.csv` (7,200 rows) and `26_decoys_audit_AD.csv` (1,080 rows), also given as Tables S6 and S4. Decoys for the stMLnet tutorial data are listed in `results/12_demo_audit/12_decoy_table.csv` (Table S5).
+
+## Notes
+
+- Scripts 00–25 are the versions that produced the results. For this repository their comments were translated into English and the hard-coded project and data paths at the top of each script were changed to read the environment variables above; the code itself is otherwise unchanged. Messages that these scripts write to the logs remain in Chinese, as in the original runs, so the logs in `logs/` match the code.
+- Scripts 26 and 27 only export and assemble tables from the outputs of the earlier scripts; they were run with R 4.5.3 on Linux, and their logs are in English.
+- A few result tables written by scripts 00, 02d, 06 and 07 contain notes in Chinese; the supplementary tables in `tables/` are in English throughout.
+- In the logs, local paths are replaced by placeholders (`<PROJ_DIR>`, `<DATA_DIR>`, `<HOME>`); nothing else was edited.
+- Random seeds are set in the scripts.
+
+## How to cite
+
+Please cite the article and the archived release of this repository (see `CITATION.cff`; the DOI of the release is shown on the repository page).
+
+## Licence
+
+MIT (see `LICENSE`). The input data remain under the terms of their original sources.

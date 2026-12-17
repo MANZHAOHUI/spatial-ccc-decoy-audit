@@ -1,0 +1,16 @@
+"dataset","kernel","decoy_type","n_targets","delta_r2_median","frac_targets_real_higher","n_cell_type_pairs","pairs_real_higher","sign_test_p"
+"AD cortex (Visium)","stMLnet_1/d","swap_receptor",1288,0.0033972952799505,0.522515527950311,26,14,0.845018982887268
+"AD cortex (Visium)","stMLnet_1/d","swap_ligand",1288,0.00148973052403215,0.534937888198758,26,18,0.075518697500229
+"AD cortex (Visium)","stMLnet_1/d","matched",1288,-0.00348838876736207,0.46195652173913,26,10,0.326939582824707
+"AD cortex (Visium)","diffusion_K0","swap_receptor",1288,0.00554274966307997,0.581521739130435,26,16,0.326939582824707
+"AD cortex (Visium)","diffusion_K0","swap_ligand",1288,-0.000339469683862115,0.489906832298137,26,13,1
+"AD cortex (Visium)","diffusion_K0","matched",1288,-0.00341494308825704,0.427018633540373,26,9,0.168637543916702
+"stMLnet tutorial data (Visium)","stMLnet_1/d","swap_receptor",282,0.0125703017880348,0.574468085106383,17,7,0.629058837890625
+"stMLnet tutorial data (Visium)","stMLnet_1/d","swap_ligand",282,-0.000203975939972345,0.485815602836879,17,7,0.629058837890625
+"stMLnet tutorial data (Visium)","stMLnet_1/d","matched",282,0.00361403864328508,0.535460992907801,17,11,0.332305908203125
+"Prefrontal cortex (Stereo-seq)","stMLnet_1/d","swap_ligand",253,-1.99691211011377e-07,0.482213438735178,26,13,1
+"Prefrontal cortex (Stereo-seq)","stMLnet_1/d","swap_receptor",253,0.0153537239073445,0.66798418972332,26,21,0.00249391794204712
+"Prefrontal cortex (Stereo-seq)","stMLnet_1/d","matched",249,0.00617438956695238,0.578313253012048,26,15,0.557197093963623
+"Prefrontal cortex (Stereo-seq)","diffusion_K0","swap_ligand",217,0,0.497695852534562,26,14,0.845018982887268
+"Prefrontal cortex (Stereo-seq)","diffusion_K0","swap_receptor",219,0.0109829870559339,0.671232876712329,26,21,0.00249391794204712
+"Prefrontal cortex (Stereo-seq)","diffusion_K0","matched",214,0.00196942783453244,0.570093457943925,25,16,0.229522943496704

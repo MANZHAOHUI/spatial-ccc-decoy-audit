@@ -1,0 +1,199 @@
+[00:15:46] 日志文件：<PROJ_DIR>/logs/12_demo_audit_20261013_001546.log
+[00:15:46] R 版本：R version 4.4.1 (2024-06-14 ucrt)
+[00:15:46] 随机森林并行核数：6
+Registered S3 method overwritten by 'pROC':
+  method   from            
+  plot.roc spatstat.explore
+[00:15:48] 安装：doSNOW
+- Querying repositories for available source packages ... Done!
+The following package(s) will be installed:
+- doSNOW [1.0.20]
+These packages will be installed into "<R_LIBRARY_PROJECT>/renv/library/windows/R-4.4/x86_64-w64-mingw32".
+
+# Downloading packages -------------------------------------------------------
+[?25l
+  (0/1) Downloading: doSNOW                                                                                                                    
+                                                                                                                                               
+[32m✔[0m doSNOW 1.0.20                            [30 kB in 2.1s]
+
+                                                                                                                                               
+Successfully downloaded 1 package in 2.6 seconds.
+
+# Installing packages --------------------------------------------------------
+
+                                                                                                                                               
+[32m✔[0m doSNOW 1.0.20                            [installed binary]
+Successfully installed 1 package in 0.33 seconds.
+[?25h[00:16:00]   Matrix 1.7.5
+[00:16:00]   dplyr 1.2.1
+[00:16:00]   tibble 3.3.1
+[00:16:00]   stringr 1.6.0
+[00:16:00]   ranger 0.18.0
+[00:16:00]   caret 7.0.1
+[00:16:00]   e1071 1.7.17
+[00:16:00]   foreach 1.5.2
+[00:16:00]   snow 0.4.4
+[00:16:00]   doSNOW 1.0.20
+[00:16:00]   doParallel 1.0.17
+[警告] package ‘caret’ was built under R version 4.4.3
+[警告] package ‘lattice’ was built under R version 4.4.3
+[警告] package ‘foreach’ was built under R version 4.4.3
+[00:16:00] ==== 第一部分：文件与作者代码 ====
+[00:16:00] 核对通过：ex_inputs.rda 的 MD5 为 c6244cbba23407b8fd3c897fc72479ac
+[00:16:00] 核对通过：stMLnet_ex_databases.rda 的 MD5 为 e20d6e92951f18dea1aeedd3272a5502
+[00:16:00] 核对通过：stMLnet_create_multilayer_network.R 的 MD5 为 a6d75b8c794087afc4d706b9f8618236
+[00:16:00] 核对通过：stMLnet_calculate_signal_activity.R 的 MD5 为 d427514e3bab5a715d0bd41bea9c14ac
+[00:16:00] 核对通过：stMLnet_calculate_signal_importance.R 的 MD5 为 07539fc3c7f6952d4ba740e0a172c597
+[00:16:00] 核对通过：作者函数全部载入
+[00:16:07] 核对通过：annoMat 与 exprMat 的斑点顺序一致
+[00:16:07] 核对通过：locaMat 与 exprMat 的斑点数一致
+[00:16:07] 示范数据：11767 个基因 x 3419 个斑点，7 类：Bcell 192，Endothelial 72，Epithelial 401，Macrophage 304，Malignant 1793，Stroma 387，Tcell 270
+[00:16:07] 数据库（按作者默认处理后）：配体-受体 3659，受体-TF 17450，TF-靶基因 373501
+[00:16:07] ==== 第二部分：多层网络（runMLnet） ====
+[00:18:17] 有配体-受体边的类型对：18 对
+[00:18:17] ==== 第三部分：诱饵 ====
+[00:18:17] 表达匹配诱饵的基因池（非配体-受体基因，排除线粒体、核糖体与名称含下划线的基因）：10806 个
+[00:18:23] 真实配对 767 条（17 个类型对）；诱饵 4602 个
+[00:18:23]   每条真实配对的诱饵数：换受体 中位数 2，换配体 中位数 2，匹配 中位数 2
+[00:18:23] 核对通过：每条真实配对恰有 6 个诱饵
+[00:18:23] 核对通过：同一类型对内特征名不重复
+[00:18:23] 核对通过：诱饵均不是数据库中的配体-受体对
+[00:18:23] 核对通过：诱饵基因都在表达矩阵中
+[00:18:23] ==== 第四部分：活性与随机森林（作者函数，替换设计）====
+[00:18:44] 活性计算完成：17 个类型对 × 7 组
+[00:18:44] 运算单元（类型对 × 组）共 119 个，已完成 0 个，待运行 119 个
+[00:18:44] 启动 6 个子进程；每个子进程独立载入作者的随机森林源文件（MD5 已核验）
+[09:41:55]   Stroma-Bcell 第 0 组：13 个靶基因模型，用时 17.5 分钟
+[09:41:55]   Stroma-Bcell 第 1 组：13 个靶基因模型，用时 18.8 分钟
+[09:41:55]   Stroma-Bcell 第 2 组：13 个靶基因模型，用时 19.5 分钟
+[09:41:55]   Stroma-Bcell 第 3 组：13 个靶基因模型，用时 18.2 分钟
+[09:41:55]   Stroma-Bcell 第 4 组：13 个靶基因模型，用时 18.5 分钟
+[09:41:55]   Stroma-Bcell 第 5 组：13 个靶基因模型，用时 25.4 分钟
+[09:41:55]   Stroma-Bcell 第 6 组：13 个靶基因模型，用时 25.7 分钟
+[09:41:55]   Malignant-Tcell 第 0 组：22 个靶基因模型，用时 17.1 分钟
+[09:41:55]   Malignant-Tcell 第 1 组：22 个靶基因模型，用时 18.5 分钟
+[09:41:55]   Malignant-Tcell 第 2 组：22 个靶基因模型，用时 18.4 分钟
+[09:41:55]   Malignant-Tcell 第 3 组：22 个靶基因模型，用时 18.2 分钟
+[09:41:55]   Malignant-Tcell 第 4 组：22 个靶基因模型，用时 18.1 分钟
+[09:41:55]   Malignant-Tcell 第 5 组：22 个靶基因模型，用时 22.4 分钟
+[09:41:55]   Malignant-Tcell 第 6 组：22 个靶基因模型，用时 22.2 分钟
+[09:41:55]   Endothelial-Malignant 第 0 组：34 个靶基因模型，用时 190.2 分钟
+[09:41:55]   Endothelial-Malignant 第 1 组：34 个靶基因模型，用时 179.3 分钟
+[09:41:55]   Endothelial-Malignant 第 2 组：34 个靶基因模型，用时 181.5 分钟
+[09:41:55]   Endothelial-Malignant 第 3 组：34 个靶基因模型，用时 201.8 分钟
+[09:41:55]   Endothelial-Malignant 第 4 组：34 个靶基因模型，用时 217.9 分钟
+[09:41:55]   Endothelial-Malignant 第 5 组：34 个靶基因模型，用时 241.1 分钟
+[09:41:55]   Endothelial-Malignant 第 6 组：34 个靶基因模型，用时 277.6 分钟
+[09:41:55]   Macrophage-Stroma 第 0 组：16 个靶基因模型，用时 48.6 分钟
+[09:41:55]   Macrophage-Stroma 第 1 组：16 个靶基因模型，用时 47.2 分钟
+[09:41:55]   Macrophage-Stroma 第 2 组：16 个靶基因模型，用时 39.6 分钟
+[09:41:55]   Macrophage-Stroma 第 3 组：16 个靶基因模型，用时 30.3 分钟
+[09:41:55]   Macrophage-Stroma 第 4 组：16 个靶基因模型，用时 30.4 分钟
+[09:41:55]   Macrophage-Stroma 第 5 组：16 个靶基因模型，用时 78.4 分钟
+[09:41:55]   Macrophage-Stroma 第 6 组：16 个靶基因模型，用时 79.6 分钟
+[09:41:55]   Malignant-Macrophage 第 0 组：14 个靶基因模型，用时 61.2 分钟
+[09:41:55]   Malignant-Macrophage 第 1 组：14 个靶基因模型，用时 62.1 分钟
+[09:41:55]   Malignant-Macrophage 第 2 组：14 个靶基因模型，用时 63.1 分钟
+[09:41:55]   Malignant-Macrophage 第 3 组：14 个靶基因模型，用时 19.9 分钟
+[09:41:55]   Malignant-Macrophage 第 4 组：14 个靶基因模型，用时 19.8 分钟
+[09:41:55]   Malignant-Macrophage 第 5 组：14 个靶基因模型，用时 24.9 分钟
+[09:41:55]   Malignant-Macrophage 第 6 组：14 个靶基因模型，用时 24.9 分钟
+[09:41:55]   Tcell-Macrophage 第 0 组：20 个靶基因模型，用时 14.6 分钟
+[09:41:55]   Tcell-Macrophage 第 1 组：20 个靶基因模型，用时 14.6 分钟
+[09:41:55]   Tcell-Macrophage 第 2 组：20 个靶基因模型，用时 15.1 分钟
+[09:41:55]   Tcell-Macrophage 第 3 组：20 个靶基因模型，用时 15.2 分钟
+[09:41:55]   Tcell-Macrophage 第 4 组：20 个靶基因模型，用时 15.4 分钟
+[09:41:55]   Tcell-Macrophage 第 5 组：20 个靶基因模型，用时 16.8 分钟
+[09:41:55]   Tcell-Macrophage 第 6 组：20 个靶基因模型，用时 16.5 分钟
+[09:41:55]   Macrophage-Tcell 第 0 组：14 个靶基因模型，用时 10.8 分钟
+[09:41:55]   Macrophage-Tcell 第 1 组：14 个靶基因模型，用时 11.6 分钟
+[09:41:55]   Macrophage-Tcell 第 2 组：14 个靶基因模型，用时 11.2 分钟
+[09:41:55]   Macrophage-Tcell 第 3 组：14 个靶基因模型，用时 10.8 分钟
+[09:41:55]   Macrophage-Tcell 第 4 组：14 个靶基因模型，用时 10.8 分钟
+[09:41:55]   Macrophage-Tcell 第 5 组：14 个靶基因模型，用时 13.3 分钟
+[09:41:55]   Macrophage-Tcell 第 6 组：14 个靶基因模型，用时 12.9 分钟
+[09:41:55]   Epithelial-Malignant 第 0 组：30 个靶基因模型，用时 68.4 分钟
+[09:41:55]   Epithelial-Malignant 第 1 组：30 个靶基因模型，用时 65.7 分钟
+[09:41:55]   Epithelial-Malignant 第 2 组：30 个靶基因模型，用时 62.3 分钟
+[09:41:55]   Epithelial-Malignant 第 3 组：30 个靶基因模型，用时 70.7 分钟
+[09:41:55]   Epithelial-Malignant 第 4 组：30 个靶基因模型，用时 72.2 分钟
+[09:41:55]   Epithelial-Malignant 第 5 组：30 个靶基因模型，用时 73.3 分钟
+[09:41:55]   Epithelial-Malignant 第 6 组：30 个靶基因模型，用时 72.6 分钟
+[09:41:55]   Epithelial-Stroma 第 0 组：44 个靶基因模型，用时 11.6 分钟
+[09:41:55]   Epithelial-Stroma 第 1 组：44 个靶基因模型，用时 10.4 分钟
+[09:41:55]   Epithelial-Stroma 第 2 组：44 个靶基因模型，用时 10.6 分钟
+[09:41:55]   Epithelial-Stroma 第 3 组：44 个靶基因模型，用时 12.3 分钟
+[09:41:55]   Epithelial-Stroma 第 4 组：44 个靶基因模型，用时 12 分钟
+[09:41:55]   Epithelial-Stroma 第 5 组：44 个靶基因模型，用时 13.2 分钟
+[09:41:55]   Epithelial-Stroma 第 6 组：44 个靶基因模型，用时 13 分钟
+[09:41:55]   Malignant-Bcell 第 0 组：10 个靶基因模型，用时 4.3 分钟
+[09:41:55]   Malignant-Bcell 第 1 组：10 个靶基因模型，用时 4.8 分钟
+[09:41:55]   Malignant-Bcell 第 2 组：10 个靶基因模型，用时 4.7 分钟
+[09:41:55]   Malignant-Bcell 第 3 组：10 个靶基因模型，用时 4.3 分钟
+[09:41:55]   Malignant-Bcell 第 4 组：10 个靶基因模型，用时 4.3 分钟
+[09:41:55]   Malignant-Bcell 第 5 组：10 个靶基因模型，用时 5 分钟
+[09:41:55]   Malignant-Bcell 第 6 组：10 个靶基因模型，用时 4.9 分钟
+[09:41:55]   Endothelial-Epithelial 第 0 组：35 个靶基因模型，用时 13 分钟
+[09:41:55]   Endothelial-Epithelial 第 1 组：35 个靶基因模型，用时 12.6 分钟
+[09:41:55]   Endothelial-Epithelial 第 2 组：35 个靶基因模型，用时 12.1 分钟
+[09:41:55]   Endothelial-Epithelial 第 3 组：35 个靶基因模型，用时 13.6 分钟
+[09:41:55]   Endothelial-Epithelial 第 4 组：35 个靶基因模型，用时 12.7 分钟
+[09:41:55]   Endothelial-Epithelial 第 5 组：35 个靶基因模型，用时 14.3 分钟
+[09:41:55]   Endothelial-Epithelial 第 6 组：35 个靶基因模型，用时 14.3 分钟
+[09:41:55]   Tcell-Malignant 第 0 组：13 个靶基因模型，用时 10.4 分钟
+[09:41:55]   Tcell-Malignant 第 1 组：13 个靶基因模型，用时 8.2 分钟
+[09:41:55]   Tcell-Malignant 第 2 组：13 个靶基因模型，用时 10.6 分钟
+[09:41:55]   Tcell-Malignant 第 3 组：13 个靶基因模型，用时 10.7 分钟
+[09:41:55]   Tcell-Malignant 第 4 组：13 个靶基因模型，用时 10.7 分钟
+[09:41:55]   Tcell-Malignant 第 5 组：13 个靶基因模型，用时 9.9 分钟
+[09:41:55]   Tcell-Malignant 第 6 组：13 个靶基因模型，用时 9.3 分钟
+[09:41:55]   Bcell-Tcell 第 0 组：6 个靶基因模型，用时 0.9 分钟
+[09:41:55]   Bcell-Tcell 第 1 组：6 个靶基因模型，用时 1.2 分钟
+[09:41:55]   Bcell-Tcell 第 2 组：6 个靶基因模型，用时 1 分钟
+[09:41:55]   Bcell-Tcell 第 3 组：6 个靶基因模型，用时 0.9 分钟
+[09:41:55]   Bcell-Tcell 第 4 组：6 个靶基因模型，用时 1 分钟
+[09:41:55]   Bcell-Tcell 第 5 组：6 个靶基因模型，用时 1.1 分钟
+[09:41:55]   Bcell-Tcell 第 6 组：6 个靶基因模型，用时 1 分钟
+[09:41:55]   Epithelial-Macrophage 第 0 组：7 个靶基因模型，用时 0.8 分钟
+[09:41:55]   Epithelial-Macrophage 第 1 组：7 个靶基因模型，用时 0.8 分钟
+[09:41:55]   Epithelial-Macrophage 第 2 组：7 个靶基因模型，用时 0.7 分钟
+[09:41:55]   Epithelial-Macrophage 第 3 组：7 个靶基因模型，用时 0.9 分钟
+[09:41:55]   Epithelial-Macrophage 第 4 组：7 个靶基因模型，用时 0.8 分钟
+[09:41:55]   Epithelial-Macrophage 第 5 组：7 个靶基因模型，用时 0.9 分钟
+[09:41:55]   Epithelial-Macrophage 第 6 组：7 个靶基因模型，用时 0.9 分钟
+[09:41:55]   Bcell-Macrophage 第 0 组：2 个靶基因模型，用时 0.3 分钟
+[09:41:55]   Bcell-Macrophage 第 1 组：2 个靶基因模型，用时 0.4 分钟
+[09:41:55]   Bcell-Macrophage 第 2 组：2 个靶基因模型，用时 0.4 分钟
+[09:41:55]   Bcell-Macrophage 第 3 组：2 个靶基因模型，用时 0.3 分钟
+[09:41:55]   Bcell-Macrophage 第 4 组：2 个靶基因模型，用时 0.3 分钟
+[09:41:55]   Bcell-Macrophage 第 5 组：2 个靶基因模型，用时 0.3 分钟
+[09:41:55]   Bcell-Macrophage 第 6 组：2 个靶基因模型，用时 0.3 分钟
+[09:41:55]   Tcell-Stroma 第 0 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 0 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 1 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 1 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 2 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 2 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 3 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 3 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 4 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 4 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 5 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 5 组：1 个靶基因模型，用时 0 分钟
+[09:41:55]   Tcell-Stroma 第 6 组：1 个靶基因模型，用时 0.1 分钟
+[09:41:55]   Tcell-Endothelial 第 6 组：1 个靶基因模型，用时 0 分钟
+[09:41:55] 随机森林部分总用时 562.8 分钟
+[09:41:55] ==== 第五部分：汇总 ====
+[09:41:57] 核对通过：有可汇总的随机森林结果
+[09:41:57] 靶基因模型：282 个（真实组）；作者函数报错而跳过的模型 0 个
+[09:41:57] 诱饵组中诱饵类型与该组名义类型一致的比例 1（换受体/换配体候选不足时以匹配基因对补足）
+[09:41:57] 模型层面（282 个靶基因模型）：真实组袋外 R² 中位数 0.225
+[09:41:57]   对换受体诱饵组：诱饵组 R² 中位数 0.211；真实组更高的模型占 0.574；ΔR² 中位数 0.0126；类型对层面真实组更高 7 / 17，符号检验 p = 0.629
+[09:41:57]   对换配体诱饵组：诱饵组 R² 中位数 0.218；真实组更高的模型占 0.486；ΔR² 中位数 -0.000204；类型对层面真实组更高 7 / 17，符号检验 p = 0.629
+[09:41:57]   对表达匹配诱饵组：诱饵组 R² 中位数 0.223；真实组更高的模型占 0.535；ΔR² 中位数 0.00361；类型对层面真实组更高 11 / 17，符号检验 p = 0.332
+[09:42:08] 特征层面：真实配对的平均重要性在自身与诱饵中排第一的 54 / 767 条（无特异性时期望约 109.6 条；二项检验 p = 6.2e-10）
+[09:42:08]   真实配对胜过换受体诱饵的平均比例 0.529（0.5 为无差别）；多数胜出的配对 275 / 505，符号检验 p = 0.0501
+[09:42:08]   真实配对胜过换配体诱饵的平均比例 0.506（0.5 为无差别）；多数胜出的配对 256 / 503，符号检验 p = 0.721
+[09:42:08]   真实配对胜过表达匹配诱饵的平均比例 0.502（0.5 为无差别）；多数胜出的配对 250 / 497，符号检验 p = 0.929
+[09:42:09] 结果已保存：<DATA_DIR>/derived/12_demo_audit.rds
+[09:42:09] 12 号脚本完成

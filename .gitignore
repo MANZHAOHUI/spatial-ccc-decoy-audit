@@ -1,0 +1,14 @@
+# raw downloads and intermediate files (ADSTML_DATA_DIR defaults to data/)
+data/
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+# Python
+__pycache__/
+*.pyc
+# operating system
+.DS_Store
+Thumbs.db
+desktop.ini
