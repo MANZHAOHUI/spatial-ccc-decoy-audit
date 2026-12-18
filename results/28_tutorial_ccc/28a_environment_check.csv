@@ -1,0 +1,8 @@
+"method","section","quantity","n_compared","max_abs_difference"
+"CellChat v2","Oct_2021_2","probability",1260,6.93889390390723e-18
+"COMMOT","Oct_2021_2","score",84,7.6232965252887e-20
+"COMMOT","Oct_2021_2","pval",84,0
+"COMMOT","Oct_2021_2","rho_vs_real",84,4.9960036108132e-16
+"COMMOT","Oct_2021_2","rho_receptor",84,4.9960036108132e-16
+"COMMOT","Oct_2021_2","n_recv_signal",84,0
+"CellChat v2","Oct_2021_2","pval",1260,0

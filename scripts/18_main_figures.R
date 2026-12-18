@@ -133,7 +133,7 @@ pD <- ggplot() + coord_cartesian(xlim = c(0, 100), ylim = c(0, 62), expand = FAL
   box(30, 10, 18, 11, "Consequence\nreplacement forests\nR² real vs decoy\n(Fig. 3)", fill = "#FFFFFF", col = NAVY) +
   box(50, 10, 18, 11, "Positive control\nspike-in effects\n0–20% of variance\n(Fig. 4)", fill = "#FFFFFF", col = NAVY) +
   box(70, 10, 18, 11, "Downstream specificity\ndecoy knockoff, FDR 0.1\nlate AD vs DSAD\n(Fig. 5)", fill = "#FFFFFF", col = NAVY) +
-  box(90, 10, 18, 11, "Generality\ncell resolution;\nCellChat v2, COMMOT\n(Fig. 6)", fill = "#FFFFFF", col = NAVY) +
+  box(90, 10, 18, 11, "Generality\ncell resolution;\nCellChat v2, COMMOT\n(Figs 6, 7)", fill = "#FFFFFF", col = NAVY) +
   annotate("segment", x = 10, xend = 70, y = 19, yend = 19, linewidth = 0.35, colour = "#333333") +
   annotate("segment", x = c(14, 40, 66), xend = c(14, 40, 66), y = 22.5, yend = 19, linewidth = 0.35, colour = "#333333") +
   arrow_(10, 19, 10, 15.5) + arrow_(30, 19, 30, 15.5) + arrow_(50, 19, 50, 15.5) + arrow_(70, 19, 70, 15.5) +

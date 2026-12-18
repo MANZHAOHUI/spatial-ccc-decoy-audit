@@ -1,9 +1,9 @@
 # spatial-ccc-decoy-audit
 
 Decoy-calibrated audit of spatial ligand–receptor inference: code, result tables, figures and run logs for the article
-**"Decoy calibration shows that three spatial cell–cell communication methods do not distinguish documented ligand–receptor pairs from decoys."**
+**"Decoy calibration shows that three spatial cell–cell communication methods do not distinguish documented ligand–receptor pairs from swapped decoys."**
 
-The study builds decoys for every edge of a multilayer signalling network (swapped ligand, swapped receptor, expression-matched non-interacting genes, and homophilic self-pair decoys) and tests whether spatial communication methods prefer the real pair. It audits stMLnet on 37 Visium sections of human prefrontal cortex (GSE233208) and on stMLnet's own tutorial data, traces the result to the untruncated 1/d kernel, rebuilds the inference with a diffusion kernel and decoy-calibrated false discovery control (multiple-knockoff filter), and repeats the audit at cellular resolution (Stereo-seq, GSE269906) and with CellChat v2 and COMMOT.
+The study builds decoys for every edge of a multilayer signalling network (swapped ligand, swapped receptor, expression-matched non-interacting genes, and homophilic self-pair decoys) and tests whether spatial communication methods prefer the real pair. It audits stMLnet on 37 Visium sections of human prefrontal cortex (GSE233208) and on stMLnet's own tutorial data, traces the result to the untruncated 1/d kernel, rebuilds the inference with a diffusion kernel and decoy-calibrated false discovery control (multiple-knockoff filter), and repeats the audit at cellular resolution (Stereo-seq, GSE269906) and with CellChat v2 and COMMOT on both Visium datasets, including the significance calls and the top of each method's ranking.
 
 This repository contains the scripts that produced every number and figure in the article, the result tables and figure files they wrote, the supplementary tables, and the complete log of each run.
 
@@ -19,14 +19,14 @@ spatial-ccc-decoy-audit/
 ├── TABLE_MAP.csv                  supplementary table -> file in tables/ -> source result tables
 ├── environment/
 │   └── requirements_commot.txt    Python packages for the COMMOT step
-├── scripts/                       00–27, run in numerical order (R; one Python worker for 23)
+├── scripts/                       00–31, run in numerical order (R; Python workers for 23 and 28)
 ├── results/                       result tables (csv) and figures (png, 600 dpi; pdf) as written by the scripts
-├── figures/                       the article's figures under their article numbers (Fig1–Fig6, FigS1–FigS8; png and pdf)
-├── tables/                        supplementary Tables S1–S17 (one csv each) and Additional_file_2_Tables_S1-S17.xlsx
+├── figures/                       the article's figures under their article numbers (Fig1–Fig7, FigS1–FigS8; png and pdf)
+├── tables/                        supplementary Tables S1–S21 (one csv each) and Additional_file_2_Tables_S1-S21.xlsx
 └── logs/                          one complete log per script run
 ```
 
-`figures/` holds copies of the figure files in `results/`, renamed to the article's numbering; `FIGURE_MAP.csv` lists the correspondence. `tables/` is written by `scripts/27_supplementary_tables.R` from the result tables; it checks the counts quoted in the article and stops on any mismatch.
+`figures/` holds copies of the figure files in `results/`, renamed to the article's numbering; `FIGURE_MAP.csv` lists the correspondence. `tables/` is written by `scripts/31_supplementary_tables.R` from the result tables; it checks the counts quoted in the article and stops on any mismatch.
 
 ## Input data (all public, no registration required)
 
@@ -43,8 +43,8 @@ spatial-ccc-decoy-audit/
 
 ## Requirements
 
-- R 4.4.1 (Windows 11 was used for scripts 00–25). Packages and versions recorded in the logs: Matrix 1.7.5, ranger 0.18.0, spacexr 2.2.1 (GitHub dmcable/spacexr), SeuratObject 5.4.0, hdf5r 1.3.16, ggplot2 4.0.3, CellChat 2.2.0.9001 (commit 75253cd). Other CRAN/Bioconductor packages used: Seurat, dplyr, tibble, patchwork, scales, jsonlite, foreach, caret, future, presto, remotes, BiocManager. `06_environment_priors.R` installs what is missing. Script 27 additionally needs `writexl`.
-- Python 3.12.13 for COMMOT 0.0.3 (`environment/requirements_commot.txt`). `23_commot_decoy_audit.R` creates an isolated environment from an existing Anaconda installation and installs these exact versions.
+- R 4.4.1 (Windows 11 was used for scripts 00–25; scripts 26–31 were run with R 4.5.3 on Linux, with CellChat 2.2.0.9001 at the same commit, NMF 0.28, presto 1.1.0, ComplexHeatmap 2.26.1, ggplot2 4.0.5, patchwork 1.3.2 and writexl 2.0.1). Packages and versions recorded in the logs: Matrix 1.7.5, ranger 0.18.0, spacexr 2.2.1 (GitHub dmcable/spacexr), SeuratObject 5.4.0, hdf5r 1.3.16, ggplot2 4.0.3, CellChat 2.2.0.9001 (commit 75253cd). Other CRAN/Bioconductor packages used: Seurat, dplyr, tibble, patchwork, scales, jsonlite, foreach, caret, future, presto, remotes, BiocManager. `06_environment_priors.R` installs what is missing. Script 31 additionally needs `writexl`.
+- Python 3.12.13 for COMMOT 0.0.3 (`environment/requirements_commot.txt`). `23_commot_decoy_audit.R` creates an isolated environment from an existing Anaconda installation and installs these exact versions. Script 28 uses the same environment (or the interpreter named by `ADSTML_PYTHON`); it was run with Python 3.12.16 and the same COMMOT, POT, scanpy, anndata, numpy and pandas versions.
 
 ## How to run
 
@@ -52,10 +52,12 @@ spatial-ccc-decoy-audit/
 2. Optionally set environment variables (for example in `~/.Renviron`):
    - `ADSTML_PROJ_DIR`: this folder (default: the working directory set by the .Rproj file);
    - `ADSTML_DATA_DIR`: where raw downloads and intermediate `.rds` files are written (default: `data/` inside this folder);
-   - `ADSTML_CONDA_ROOT`: Anaconda installation used by script 23 (default: `%USERPROFILE%/anaconda3`).
-3. Source the scripts in numerical order (`00b`, `01`, `02`, `02b`, `02c`, `02d`, `03` … `27`). Each script checks that its inputs exist, stops with a message if a check fails, and writes a log to `logs/`. The scripts that draw figures compare the plotted values with the analysis results and stop on any mismatch.
+   - `ADSTML_CONDA_ROOT`: Anaconda installation used by script 23 (default: `%USERPROFILE%/anaconda3`);
+   - `ADSTML_PYTHON`: Python interpreter for scripts 28 and 28a (default: the environment created by script 23);
+   - `ADSTML_WORKERS`: number of COMMOT processes in script 28.
+3. Source the scripts in numerical order (`00b`, `01`, `02`, `02b`, `02c`, `02d`, `03` … `26`, `28`, `28a`, `29`, `30`, `31`). Each script checks that its inputs exist, stops with a message if a check fails, and writes a log to `logs/`. The scripts that draw figures compare the plotted values with the analysis results and stop on any mismatch.
 
-The COMMOT step (23) is the longest, about 9.5 hours with 8 worker processes; it skips sections already completed if restarted.
+The COMMOT step (23) is the longest, about 9.5 hours with 8 worker processes; it skips sections already completed if restarted. Script 28 (CellChat v2 and COMMOT on the tutorial section) took 4.3 hours with 2 processes, almost all of it COMMOT.
 
 ## Scripts
 
@@ -93,7 +95,11 @@ The COMMOT step (23) is the longest, about 9.5 hours with 8 worker processes; it
 | 24_visium_cell_matched_metrics.R | Visium mechanism metrics on receptor-positive spots, defined as for Stereo-seq | results/24_visium_cell_matched |
 | 25_knockoff_power.R | Power of the decoy-calibrated inference by spike-in; Fig. S8 | results/25_knockoff_power |
 | 26_export_decoy_tables.R | Exports the decoy pairs built by 09 and 09b as two tables (40 per edge for the inference, 6 per edge for the audits) | results/09_decoy_knockoff (26_*) |
-| 27_supplementary_tables.R | Assembles supplementary Tables S1–S17 from the result tables, with checks against the counts in the article | tables, TABLE_MAP.csv |
+| 28_tutorial_cellchat_commot.R, 28_commot_worker_prenormalized.py | CellChat v2 and COMMOT on the stMLnet tutorial section, with the authors' labels and the decoys of script 12 | results/28_tutorial_ccc |
+| 28a_environment_check.R | Re-runs CellChat v2 and COMMOT on one AD cortex section in the environment of script 28 and compares with scripts 17 and 23 | results/28_tutorial_ccc (28a_*) |
+| 29_call_level_summaries.R | Significance calls with cell-type pairs as units, the top of each method's ranking, the decoy-calibrated inference with a detection floor, gene diversity | results/29_call_level |
+| 30_fig_calls.R | Fig. 7 | results/30_fig_calls |
+| 31_supplementary_tables.R | Assembles supplementary Tables S1–S21 from the result tables, with checks against the counts in the article | tables, TABLE_MAP.csv |
 
 In `results/`, figure files keep the names under which the scripts wrote them (for example `figS7_forest_baselines` is Fig. S4 of the article); `figures/` and `FIGURE_MAP.csv` give the article's numbering.
 
@@ -104,7 +110,9 @@ The decoys are built by `09_decoy_knockoff.R` (40 per edge: receptor-swapped, li
 ## Notes
 
 - Scripts 00–25 are the versions that produced the results. For this repository their comments were translated into English and the hard-coded project and data paths at the top of each script were changed to read the environment variables above; the code itself is otherwise unchanged. Messages that these scripts write to the logs remain in Chinese, as in the original runs, so the logs in `logs/` match the code.
-- Scripts 26 and 27 only export and assemble tables from the outputs of the earlier scripts; they were run with R 4.5.3 on Linux, and their logs are in English.
+- Script 28 was run twice: the first run computed COMMOT; the second recomputed CellChat v2 after its cached result had been removed (values identical to the first run) and reused the COMMOT output. Both logs are kept.
+- Script 18 was run again with R 4.5.3 on Linux after the label of the generality box in Fig. 1 was changed to cite Fig. 7; its data table is unchanged, and both logs are kept.
+- Scripts 26–31 were run with R 4.5.3 on Linux, and their logs are in English. Scripts 26, 29 and 31 export, summarise and assemble the outputs of earlier scripts; 28 runs CellChat v2 and COMMOT on the tutorial section, and 28a confirms that this environment reproduces the CellChat v2 and COMMOT results of scripts 17 and 23 on one cortex section.
 - A few result tables written by scripts 00, 02d, 06 and 07 contain notes in Chinese; the supplementary tables in `tables/` are in English throughout.
 - In the logs, local paths are replaced by placeholders (`<PROJ_DIR>`, `<DATA_DIR>`, `<HOME>`); nothing else was edited.
 - Random seeds are set in the scripts.

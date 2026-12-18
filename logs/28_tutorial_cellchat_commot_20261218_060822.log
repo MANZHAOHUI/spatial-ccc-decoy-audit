@@ -1,0 +1,53 @@
+[06:08:22] Log file: <PROJ_DIR>/logs/28_tutorial_cellchat_commot_20261218_060822.log
+[06:08:22] R version: R version 4.5.3 (2026-03-11)
+[06:08:22]   Matrix 1.7.5
+[06:08:26]   CellChat 2.2.0.9001
+[06:08:26]   FNN 1.1.4.1
+[06:08:26] CellChat source commit: (not recorded; installed from a clone of commit 75253cd)
+[06:08:26] Check passed: installed CellChat is the pinned commit
+[06:08:26] Check passed: CellChat version 2.2.0.9001
+[06:08:26] Check passed: ex_inputs.rda matches the checksum published on Zenodo
+[06:08:26] Check passed: CellChatDB.human.rda matches the checksum of script 06
+[06:08:26] ==== Part 1: data, edges and decoys ====
+[06:08:34] Check passed: expression, labels and coordinates are in the same spot order
+[06:08:34] Check passed: after conversion the median distance to the nearest and to the sixth-nearest spot is 100 um
+[06:08:34] Spots with all six nearest neighbours at 100 um: 0.745
+[06:08:34] Section: 11767 genes x 3419 spots; labels: Bcell 192, Endothelial 72, Epithelial 401, Macrophage 304, Malignant 1793, Stroma 387, Tcell 270
+[06:08:34] Check passed: decoy table of script 12: 767 real pairs and 4,602 decoys
+[06:08:34] Check passed: each edge has set 0 (real) and sets 1-6 (decoys)
+[06:08:34] Homophilic real edges left out: 6 (Macrophage|CADM1|CADM1|Stroma, Stroma|CD99|CD99|Bcell, Malignant|CDH1|CDH1|Macrophage, Endothelial|CDH5|CDH5|Malignant, Endothelial|ESAM|ESAM|Malignant, Malignant|CDH1|CDH1|Tcell)
+[06:08:34] Check passed: 761 non-homophilic edges remain
+[06:08:34] Check passed: all 2635 ligand, receptor and decoy genes are in the expression matrix
+[06:08:34] Edges 761 (17 cell-type pairs); rows 5327; distinct gene pairs 4990
+[06:08:34] ==== Part 2: CellChat v2 ====
+[06:08:35] Real edges listed in CellChatDB with the same ligand and receptor gene: 138 of 761; annotations used: Cell-Cell Contact 41, ECM-Receptor 51, Secreted Signaling 669
+[06:08:35] Check passed: interaction names are unique
+[06:14:35] CellChat finished in 6 minutes
+[06:14:35] Check passed: CellChat returned a value for every tested pair (5327 of 5327)
+[06:14:35] CellChat: prob = 0 in 0.036 of tests; significant: matched 0.5719, real 0.8108, swap_ligand 0.7909, swap_receptor 0.8062
+[06:14:35] ==== Part 3: COMMOT ====
+[06:14:54] Check passed: gene-pair identifiers are unique
+[06:14:56] [python] [06:14:56] Python 3.12.16; commot 0.0.3; POT 0.9.4; scanpy 1.10.4; anndata 0.10.9; numpy 1.26.4; pandas 2.1.4
+[06:14:56] [python] [06:14:56] stMLnet_tutorial: already done with these settings, skipped
+[06:14:56] Check passed: COMMOT worker finished without error
+[06:14:56] COMMOT step took 0 hours
+[06:14:56] Check passed: COMMOT returned one row per edge and pair set, with p values in [0, 1]
+[06:14:56] COMMOT: score = 0 in 0.002 of tests; significant: matched 0.369, real 0.5742, swap_ligand 0.5273, swap_receptor 0.5841
+[06:14:56] ==== Part 4: summaries ====
+[06:14:57]   CellChat vs swap_ligand: mean win rate 0.581; cell-type pairs real higher 5, decoy higher 2, tied 10 (of 17), sign test p = 0.453; significant 0.8108 (real) vs 0.7909
+[06:14:57]   CellChat vs swap_receptor: mean win rate 0.587; cell-type pairs real higher 6, decoy higher 1, tied 10 (of 17), sign test p = 0.125; significant 0.8108 (real) vs 0.8062
+[06:14:57]   CellChat vs matched: mean win rate 0.388; cell-type pairs real higher 1, decoy higher 5, tied 11 (of 17), sign test p = 0.219; significant 0.8108 (real) vs 0.5719
+[06:14:57]   COMMOT vs swap_ligand: mean win rate 0.569; cell-type pairs real higher 4, decoy higher 1, tied 12 (of 17), sign test p = 0.375; significant 0.5742 (real) vs 0.5273
+[06:14:57]   COMMOT vs swap_receptor: mean win rate 0.518; cell-type pairs real higher 4, decoy higher 1, tied 12 (of 17), sign test p = 0.375; significant 0.5742 (real) vs 0.5841
+[06:14:57]   COMMOT vs matched: mean win rate 0.638; cell-type pairs real higher 8, decoy higher 1, tied 8 (of 17), sign test p = 0.0391; significant 0.5742 (real) vs 0.369
+[06:14:57]   COMMOT mechanism rho_real_vs_swap_ligand: median 0.727 [0.571, 0.86] (n = 1517)
+[06:14:57]   COMMOT mechanism rho_real_vs_swap_receptor: median 0.338 [0.201, 0.499] (n = 1518)
+[06:14:57]   COMMOT mechanism rho_real_vs_matched: median 0.299 [0.149, 0.509] (n = 1519)
+[06:14:57]   COMMOT mechanism rho_received_vs_receptor: median 0.438 [0.26, 0.661] (n = 759)
+[06:14:58] Check passed: expression level and specificity computed for every pair
+[06:14:58]   matched: median level ligand 0.622, receptor 0.485; median specificity ligand 1.181, receptor 1.05
+[06:14:58]   real: median level ligand 0.624, receptor 0.476; median specificity ligand 1.725, receptor 1.26
+[06:14:58]   swap_ligand: median level ligand 0.444, receptor 0.476; median specificity ligand 1.757, receptor 1.26
+[06:14:58]   swap_receptor: median level ligand 0.624, receptor 0.325; median specificity ligand 1.725, receptor 1.271
+[06:14:58] Result tables written to <PROJ_DIR>/results/28_tutorial_ccc
+[06:14:58] Done.

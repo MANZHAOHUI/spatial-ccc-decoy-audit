@@ -1,0 +1,4 @@
+"feature_set","n_edges","n_distinct_genes","n_distinct_ligand_side","n_distinct_receptor_side"
+"real pairs",162,65,35,30
+"first ligand-swapped decoys",162,120,93,30
+"first expression-matched decoys",162,292,153,144

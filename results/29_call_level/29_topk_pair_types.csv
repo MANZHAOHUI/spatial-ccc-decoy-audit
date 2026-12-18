@@ -1,0 +1,55 @@
+"method","dataset","k","dtype","share_of_top","share_of_all_tests"
+"CellChat v2","AD cortex",10,"homophilic",0.0405405405405405,0.0857142857142857
+"CellChat v2","AD cortex",10,"matched",0.162162162162162,0.257142857142857
+"CellChat v2","AD cortex",10,"real",0.0108108108108108,0.142857142857143
+"CellChat v2","AD cortex",10,"swap_ligand",0.22972972972973,0.257142857142857
+"CellChat v2","AD cortex",10,"swap_receptor",0.556756756756757,0.257142857142857
+"CellChat v2","AD cortex",20,"homophilic",0.0648648648648649,0.0857142857142857
+"CellChat v2","AD cortex",20,"matched",0.167567567567568,0.257142857142857
+"CellChat v2","AD cortex",20,"real",0.05,0.142857142857143
+"CellChat v2","AD cortex",20,"swap_ligand",0.243243243243243,0.257142857142857
+"CellChat v2","AD cortex",20,"swap_receptor",0.474324324324324,0.257142857142857
+"CellChat v2","AD cortex",50,"homophilic",0.110810810810811,0.0857142857142857
+"CellChat v2","AD cortex",50,"matched",0.208108108108108,0.257142857142857
+"CellChat v2","AD cortex",50,"real",0.10972972972973,0.142857142857143
+"CellChat v2","AD cortex",50,"swap_ligand",0.191891891891892,0.257142857142857
+"CellChat v2","AD cortex",50,"swap_receptor",0.379459459459459,0.257142857142857
+"COMMOT","AD cortex",10,"homophilic",0,0.0857142857142857
+"COMMOT","AD cortex",10,"matched",0.235135135135135,0.257142857142857
+"COMMOT","AD cortex",10,"real",0.110810810810811,0.142857142857143
+"COMMOT","AD cortex",10,"swap_ligand",0.218918918918919,0.257142857142857
+"COMMOT","AD cortex",10,"swap_receptor",0.435135135135135,0.257142857142857
+"COMMOT","AD cortex",20,"homophilic",0,0.0857142857142857
+"COMMOT","AD cortex",20,"matched",0.254054054054054,0.257142857142857
+"COMMOT","AD cortex",20,"real",0.122972972972973,0.142857142857143
+"COMMOT","AD cortex",20,"swap_ligand",0.262162162162162,0.257142857142857
+"COMMOT","AD cortex",20,"swap_receptor",0.360810810810811,0.257142857142857
+"COMMOT","AD cortex",50,"homophilic",0,0.0857142857142857
+"COMMOT","AD cortex",50,"matched",0.276216216216216,0.257142857142857
+"COMMOT","AD cortex",50,"real",0.147567567567568,0.142857142857143
+"COMMOT","AD cortex",50,"swap_ligand",0.262162162162162,0.257142857142857
+"COMMOT","AD cortex",50,"swap_receptor",0.314054054054054,0.257142857142857
+"CellChat v2","Breast cancer tutorial",10,"matched",0.3,0.285902008635254
+"CellChat v2","Breast cancer tutorial",10,"real",0.1,0.142857142857143
+"CellChat v2","Breast cancer tutorial",10,"swap_ligand",0.4,0.285526562793317
+"CellChat v2","Breast cancer tutorial",10,"swap_receptor",0.2,0.285714285714286
+"CellChat v2","Breast cancer tutorial",20,"matched",0.3,0.285902008635254
+"CellChat v2","Breast cancer tutorial",20,"real",0.15,0.142857142857143
+"CellChat v2","Breast cancer tutorial",20,"swap_ligand",0.4,0.285526562793317
+"CellChat v2","Breast cancer tutorial",20,"swap_receptor",0.15,0.285714285714286
+"CellChat v2","Breast cancer tutorial",50,"matched",0.28,0.285902008635254
+"CellChat v2","Breast cancer tutorial",50,"real",0.22,0.142857142857143
+"CellChat v2","Breast cancer tutorial",50,"swap_ligand",0.32,0.285526562793317
+"CellChat v2","Breast cancer tutorial",50,"swap_receptor",0.18,0.285714285714286
+"COMMOT","Breast cancer tutorial",10,"matched",0.1,0.285902008635254
+"COMMOT","Breast cancer tutorial",10,"real",0.4,0.142857142857143
+"COMMOT","Breast cancer tutorial",10,"swap_ligand",0.4,0.285526562793317
+"COMMOT","Breast cancer tutorial",10,"swap_receptor",0.1,0.285714285714286
+"COMMOT","Breast cancer tutorial",20,"matched",0.05,0.285902008635254
+"COMMOT","Breast cancer tutorial",20,"real",0.55,0.142857142857143
+"COMMOT","Breast cancer tutorial",20,"swap_ligand",0.2,0.285526562793317
+"COMMOT","Breast cancer tutorial",20,"swap_receptor",0.2,0.285714285714286
+"COMMOT","Breast cancer tutorial",50,"matched",0.14,0.285902008635254
+"COMMOT","Breast cancer tutorial",50,"real",0.3,0.142857142857143
+"COMMOT","Breast cancer tutorial",50,"swap_ligand",0.38,0.285526562793317
+"COMMOT","Breast cancer tutorial",50,"swap_receptor",0.18,0.285714285714286

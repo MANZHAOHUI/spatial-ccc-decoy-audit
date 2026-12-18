@@ -1,0 +1,41 @@
+[06:21:46] Log file: <PROJ_DIR>/logs/30_fig_calls_20261218_062146.log
+[06:21:46] R version: R version 4.5.3 (2026-03-11)
+[06:21:46]   ggplot2 4.0.5
+[06:21:46]   patchwork 1.3.2
+[06:21:47] Check passed: top-k summaries for both datasets
+[06:21:47] Check passed: real pairs are one in seven of the tests of every section in both datasets
+[06:21:47] Check passed: AD cortex, CellChat v2, top 10: plotted mean equals Table S19 (0.011)
+[06:21:47] Check passed: AD cortex, COMMOT, top 10: plotted mean equals Table S19 (0.111)
+[06:21:47] Check passed: AD cortex, CellChat v2, top 20: plotted mean equals Table S19 (0.05)
+[06:21:47] Check passed: AD cortex, COMMOT, top 20: plotted mean equals Table S19 (0.123)
+[06:21:47] Check passed: AD cortex, CellChat v2, top 50: plotted mean equals Table S19 (0.11)
+[06:21:47] Check passed: AD cortex, COMMOT, top 50: plotted mean equals Table S19 (0.148)
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, top 10: plotted mean equals Table S19 (0.1)
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, top 10: plotted mean equals Table S19 (0.4)
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, top 20: plotted mean equals Table S19 (0.15)
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, top 20: plotted mean equals Table S19 (0.55)
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, top 50: plotted mean equals Table S19 (0.22)
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, top 50: plotted mean equals Table S19 (0.3)
+[06:21:47] Check passed: panel c: pair-type shares of the top 10 sum to one for each method
+[06:21:47] Check passed: AD cortex, CellChat v2, swap_receptor: plotted cell-type pairs (13 higher, 10 lower) equal Table S18
+[06:21:47] Check passed: AD cortex, CellChat v2, swap_ligand: plotted cell-type pairs (13 higher, 13 lower) equal Table S18
+[06:21:47] Check passed: AD cortex, CellChat v2, matched: plotted cell-type pairs (18 higher, 8 lower) equal Table S18
+[06:21:47] Check passed: AD cortex, COMMOT, swap_receptor: plotted cell-type pairs (9 higher, 17 lower) equal Table S18
+[06:21:47] Check passed: AD cortex, COMMOT, swap_ligand: plotted cell-type pairs (8 higher, 18 lower) equal Table S18
+[06:21:47] Check passed: AD cortex, COMMOT, matched: plotted cell-type pairs (13 higher, 12 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, swap_receptor: plotted cell-type pairs (8 higher, 6 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, swap_ligand: plotted cell-type pairs (7 higher, 4 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, CellChat v2, matched: plotted cell-type pairs (14 higher, 1 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, swap_receptor: plotted cell-type pairs (6 higher, 8 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, swap_ligand: plotted cell-type pairs (6 higher, 7 lower) equal Table S18
+[06:21:47] Check passed: Breast cancer tutorial, COMMOT, matched: plotted cell-type pairs (13 higher, 3 lower) equal Table S18
+[06:21:47] Check passed: panel d, CellChat v2, swap_ligand: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, CellChat v2, swap_receptor: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, CellChat v2, matched: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, CellChat v2, real: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, COMMOT, swap_ligand: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, COMMOT, swap_receptor: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, COMMOT, matched: call rate equals the script 28 summary
+[06:21:47] Check passed: panel d, COMMOT, real: call rate equals the script 28 summary
+[06:21:50] Saved fig_calls.png / .pdf (180 x 175 mm, 600 dpi)
+[06:21:50] Done.

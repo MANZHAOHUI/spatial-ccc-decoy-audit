@@ -1,0 +1,11 @@
+"method","dataset","k","dtype","share_of_top","share_of_all_tests"
+"CellChat v2","AD cortex",10,"homophilic",0.0405405405405405,0.0857142857142857
+"CellChat v2","AD cortex",10,"matched",0.162162162162162,0.257142857142857
+"CellChat v2","AD cortex",10,"real",0.0108108108108108,0.142857142857143
+"CellChat v2","AD cortex",10,"swap_ligand",0.22972972972973,0.257142857142857
+"CellChat v2","AD cortex",10,"swap_receptor",0.556756756756757,0.257142857142857
+"COMMOT","AD cortex",10,"homophilic",0,0.0857142857142857
+"COMMOT","AD cortex",10,"matched",0.235135135135135,0.257142857142857
+"COMMOT","AD cortex",10,"real",0.110810810810811,0.142857142857143
+"COMMOT","AD cortex",10,"swap_ligand",0.218918918918919,0.257142857142857
+"COMMOT","AD cortex",10,"swap_receptor",0.435135135135135,0.257142857142857

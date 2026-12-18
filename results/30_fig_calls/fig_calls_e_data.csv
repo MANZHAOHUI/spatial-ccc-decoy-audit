@@ -1,0 +1,137 @@
+"method","dataset","decoys","cell_type_pair","n_edges","real_minus_decoy_call_rate"
+"CellChat v2","Breast cancer tutorial","all decoys","Bcell-Macrophage",4,0.25
+"CellChat v2","Breast cancer tutorial","all decoys","Bcell-Tcell",5,0.133333333333333
+"CellChat v2","Breast cancer tutorial","all decoys","Endothelial-Epithelial",11,0.181818181818182
+"CellChat v2","Breast cancer tutorial","all decoys","Endothelial-Malignant",68,0.139705882352941
+"CellChat v2","Breast cancer tutorial","all decoys","Epithelial-Macrophage",2,0.0833333333333333
+"CellChat v2","Breast cancer tutorial","all decoys","Epithelial-Malignant",15,0.0222222222222222
+"CellChat v2","Breast cancer tutorial","all decoys","Epithelial-Stroma",14,-0.119047619047619
+"CellChat v2","Breast cancer tutorial","all decoys","Macrophage-Stroma",79,0.10126582278481
+"CellChat v2","Breast cancer tutorial","all decoys","Macrophage-Tcell",58,0.014367816091954
+"CellChat v2","Breast cancer tutorial","all decoys","Malignant-Bcell",39,0.123931623931624
+"CellChat v2","Breast cancer tutorial","all decoys","Malignant-Macrophage",125,0.0946666666666667
+"CellChat v2","Breast cancer tutorial","all decoys","Malignant-Tcell",75,0.02
+"CellChat v2","Breast cancer tutorial","all decoys","Stroma-Bcell",209,0.117224880382775
+"CellChat v2","Breast cancer tutorial","all decoys","Tcell-Endothelial",2,0.416666666666667
+"CellChat v2","Breast cancer tutorial","all decoys","Tcell-Macrophage",50,0.0533333333333333
+"CellChat v2","Breast cancer tutorial","all decoys","Tcell-Malignant",3,0
+"CellChat v2","Breast cancer tutorial","all decoys","Tcell-Stroma",2,-0.0833333333333333
+"CellChat v2","Breast cancer tutorial","swap_receptor","Bcell-Macrophage",4,0.25
+"CellChat v2","Breast cancer tutorial","swap_receptor","Bcell-Tcell",5,0
+"CellChat v2","Breast cancer tutorial","swap_receptor","Endothelial-Epithelial",11,0.0454545454545455
+"CellChat v2","Breast cancer tutorial","swap_receptor","Endothelial-Malignant",68,-0.110294117647059
+"CellChat v2","Breast cancer tutorial","swap_receptor","Epithelial-Macrophage",2,0.25
+"CellChat v2","Breast cancer tutorial","swap_receptor","Epithelial-Malignant",15,0
+"CellChat v2","Breast cancer tutorial","swap_receptor","Epithelial-Stroma",14,-0.178571428571429
+"CellChat v2","Breast cancer tutorial","swap_receptor","Macrophage-Stroma",79,0.0189873417721519
+"CellChat v2","Breast cancer tutorial","swap_receptor","Macrophage-Tcell",58,-0.0948275862068965
+"CellChat v2","Breast cancer tutorial","swap_receptor","Malignant-Bcell",39,0.141025641025641
+"CellChat v2","Breast cancer tutorial","swap_receptor","Malignant-Macrophage",125,0.076
+"CellChat v2","Breast cancer tutorial","swap_receptor","Malignant-Tcell",75,-0.0466666666666667
+"CellChat v2","Breast cancer tutorial","swap_receptor","Stroma-Bcell",209,0.0191387559808612
+"CellChat v2","Breast cancer tutorial","swap_receptor","Tcell-Endothelial",2,0.75
+"CellChat v2","Breast cancer tutorial","swap_receptor","Tcell-Macrophage",50,-0.02
+"CellChat v2","Breast cancer tutorial","swap_receptor","Tcell-Malignant",3,0
+"CellChat v2","Breast cancer tutorial","swap_receptor","Tcell-Stroma",2,-0.25
+"CellChat v2","Breast cancer tutorial","swap_ligand","Bcell-Macrophage",4,0.125
+"CellChat v2","Breast cancer tutorial","swap_ligand","Bcell-Tcell",5,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Endothelial-Epithelial",11,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Endothelial-Malignant",68,-0.0147058823529412
+"CellChat v2","Breast cancer tutorial","swap_ligand","Epithelial-Macrophage",2,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Epithelial-Malignant",15,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Epithelial-Stroma",14,-0.107142857142857
+"CellChat v2","Breast cancer tutorial","swap_ligand","Macrophage-Stroma",79,0.0189873417721519
+"CellChat v2","Breast cancer tutorial","swap_ligand","Macrophage-Tcell",58,0.0603448275862069
+"CellChat v2","Breast cancer tutorial","swap_ligand","Malignant-Bcell",39,0.0769230769230769
+"CellChat v2","Breast cancer tutorial","swap_ligand","Malignant-Macrophage",125,0.032
+"CellChat v2","Breast cancer tutorial","swap_ligand","Malignant-Tcell",75,-0.00666666666666667
+"CellChat v2","Breast cancer tutorial","swap_ligand","Stroma-Bcell",209,0.0263157894736842
+"CellChat v2","Breast cancer tutorial","swap_ligand","Tcell-Endothelial",2,0.25
+"CellChat v2","Breast cancer tutorial","swap_ligand","Tcell-Macrophage",50,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Tcell-Malignant",3,0
+"CellChat v2","Breast cancer tutorial","swap_ligand","Tcell-Stroma",2,-0.25
+"CellChat v2","Breast cancer tutorial","matched","Bcell-Macrophage",4,0.375
+"CellChat v2","Breast cancer tutorial","matched","Bcell-Tcell",5,0.4
+"CellChat v2","Breast cancer tutorial","matched","Endothelial-Epithelial",11,0.5
+"CellChat v2","Breast cancer tutorial","matched","Endothelial-Malignant",68,0.544117647058823
+"CellChat v2","Breast cancer tutorial","matched","Epithelial-Macrophage",2,0
+"CellChat v2","Breast cancer tutorial","matched","Epithelial-Malignant",15,0.0666666666666667
+"CellChat v2","Breast cancer tutorial","matched","Epithelial-Stroma",14,-0.0714285714285714
+"CellChat v2","Breast cancer tutorial","matched","Macrophage-Stroma",79,0.265822784810127
+"CellChat v2","Breast cancer tutorial","matched","Macrophage-Tcell",58,0.0775862068965517
+"CellChat v2","Breast cancer tutorial","matched","Malignant-Bcell",39,0.153846153846154
+"CellChat v2","Breast cancer tutorial","matched","Malignant-Macrophage",125,0.176
+"CellChat v2","Breast cancer tutorial","matched","Malignant-Tcell",75,0.113333333333333
+"CellChat v2","Breast cancer tutorial","matched","Stroma-Bcell",209,0.304625199362041
+"CellChat v2","Breast cancer tutorial","matched","Tcell-Endothelial",2,0.25
+"CellChat v2","Breast cancer tutorial","matched","Tcell-Macrophage",50,0.18
+"CellChat v2","Breast cancer tutorial","matched","Tcell-Malignant",3,0
+"CellChat v2","Breast cancer tutorial","matched","Tcell-Stroma",2,0.25
+"COMMOT","Breast cancer tutorial","all decoys","Bcell-Macrophage",4,0
+"COMMOT","Breast cancer tutorial","all decoys","Bcell-Tcell",5,0.166666666666667
+"COMMOT","Breast cancer tutorial","all decoys","Endothelial-Epithelial",11,0.242424242424242
+"COMMOT","Breast cancer tutorial","all decoys","Endothelial-Malignant",68,0.115196078431373
+"COMMOT","Breast cancer tutorial","all decoys","Epithelial-Macrophage",2,-0.166666666666667
+"COMMOT","Breast cancer tutorial","all decoys","Epithelial-Malignant",15,7.39413834944309e-18
+"COMMOT","Breast cancer tutorial","all decoys","Epithelial-Stroma",14,-0.0833333333333333
+"COMMOT","Breast cancer tutorial","all decoys","Macrophage-Stroma",79,0.137130801687764
+"COMMOT","Breast cancer tutorial","all decoys","Macrophage-Tcell",58,-0.0517241379310345
+"COMMOT","Breast cancer tutorial","all decoys","Malignant-Bcell",39,0.0982905982905983
+"COMMOT","Breast cancer tutorial","all decoys","Malignant-Macrophage",125,0.0293333333333334
+"COMMOT","Breast cancer tutorial","all decoys","Malignant-Tcell",75,0.0444444444444445
+"COMMOT","Breast cancer tutorial","all decoys","Stroma-Bcell",209,0.14274322169059
+"COMMOT","Breast cancer tutorial","all decoys","Tcell-Endothelial",2,-0.333333333333333
+"COMMOT","Breast cancer tutorial","all decoys","Tcell-Macrophage",50,0.0733333333333333
+"COMMOT","Breast cancer tutorial","all decoys","Tcell-Malignant",3,0.111111111111111
+"COMMOT","Breast cancer tutorial","all decoys","Tcell-Stroma",2,-0.0833333333333333
+"COMMOT","Breast cancer tutorial","swap_receptor","Bcell-Macrophage",4,-0.125
+"COMMOT","Breast cancer tutorial","swap_receptor","Bcell-Tcell",5,0.1
+"COMMOT","Breast cancer tutorial","swap_receptor","Endothelial-Epithelial",11,0.318181818181818
+"COMMOT","Breast cancer tutorial","swap_receptor","Endothelial-Malignant",68,0.00735294117647059
+"COMMOT","Breast cancer tutorial","swap_receptor","Epithelial-Macrophage",2,-0.25
+"COMMOT","Breast cancer tutorial","swap_receptor","Epithelial-Malignant",15,-0.0333333333333333
+"COMMOT","Breast cancer tutorial","swap_receptor","Epithelial-Stroma",14,-0.178571428571429
+"COMMOT","Breast cancer tutorial","swap_receptor","Macrophage-Stroma",79,0.0759493670886076
+"COMMOT","Breast cancer tutorial","swap_receptor","Macrophage-Tcell",58,-0.155172413793103
+"COMMOT","Breast cancer tutorial","swap_receptor","Malignant-Bcell",39,0
+"COMMOT","Breast cancer tutorial","swap_receptor","Malignant-Macrophage",125,-0.056
+"COMMOT","Breast cancer tutorial","swap_receptor","Malignant-Tcell",75,-0.0333333333333333
+"COMMOT","Breast cancer tutorial","swap_receptor","Stroma-Bcell",209,0.0119617224880383
+"COMMOT","Breast cancer tutorial","swap_receptor","Tcell-Endothelial",2,-0.25
+"COMMOT","Breast cancer tutorial","swap_receptor","Tcell-Macrophage",50,0.05
+"COMMOT","Breast cancer tutorial","swap_receptor","Tcell-Malignant",3,0
+"COMMOT","Breast cancer tutorial","swap_receptor","Tcell-Stroma",2,0
+"COMMOT","Breast cancer tutorial","swap_ligand","Bcell-Macrophage",4,-0.125
+"COMMOT","Breast cancer tutorial","swap_ligand","Bcell-Tcell",5,0.1
+"COMMOT","Breast cancer tutorial","swap_ligand","Endothelial-Epithelial",11,0.0454545454545455
+"COMMOT","Breast cancer tutorial","swap_ligand","Endothelial-Malignant",68,-0.00735294117647059
+"COMMOT","Breast cancer tutorial","swap_ligand","Epithelial-Macrophage",2,0
+"COMMOT","Breast cancer tutorial","swap_ligand","Epithelial-Malignant",15,0
+"COMMOT","Breast cancer tutorial","swap_ligand","Epithelial-Stroma",14,-0.0357142857142857
+"COMMOT","Breast cancer tutorial","swap_ligand","Macrophage-Stroma",79,-0.00632911392405063
+"COMMOT","Breast cancer tutorial","swap_ligand","Macrophage-Tcell",58,-0.0775862068965517
+"COMMOT","Breast cancer tutorial","swap_ligand","Malignant-Bcell",39,0.0769230769230769
+"COMMOT","Breast cancer tutorial","swap_ligand","Malignant-Macrophage",125,0
+"COMMOT","Breast cancer tutorial","swap_ligand","Malignant-Tcell",75,0.0466666666666667
+"COMMOT","Breast cancer tutorial","swap_ligand","Stroma-Bcell",209,0.165071770334928
+"COMMOT","Breast cancer tutorial","swap_ligand","Tcell-Endothelial",2,-0.25
+"COMMOT","Breast cancer tutorial","swap_ligand","Tcell-Macrophage",50,0.03
+"COMMOT","Breast cancer tutorial","swap_ligand","Tcell-Malignant",3,0
+"COMMOT","Breast cancer tutorial","swap_ligand","Tcell-Stroma",2,-0.25
+"COMMOT","Breast cancer tutorial","matched","Bcell-Macrophage",4,0.25
+"COMMOT","Breast cancer tutorial","matched","Bcell-Tcell",5,0.3
+"COMMOT","Breast cancer tutorial","matched","Endothelial-Epithelial",11,0.363636363636364
+"COMMOT","Breast cancer tutorial","matched","Endothelial-Malignant",68,0.345588235294118
+"COMMOT","Breast cancer tutorial","matched","Epithelial-Macrophage",2,-0.25
+"COMMOT","Breast cancer tutorial","matched","Epithelial-Malignant",15,0.0333333333333333
+"COMMOT","Breast cancer tutorial","matched","Epithelial-Stroma",14,-0.0357142857142857
+"COMMOT","Breast cancer tutorial","matched","Macrophage-Stroma",79,0.341772151898734
+"COMMOT","Breast cancer tutorial","matched","Macrophage-Tcell",58,0.0775862068965517
+"COMMOT","Breast cancer tutorial","matched","Malignant-Bcell",39,0.217948717948718
+"COMMOT","Breast cancer tutorial","matched","Malignant-Macrophage",125,0.144
+"COMMOT","Breast cancer tutorial","matched","Malignant-Tcell",75,0.12
+"COMMOT","Breast cancer tutorial","matched","Stroma-Bcell",209,0.251993620414673
+"COMMOT","Breast cancer tutorial","matched","Tcell-Endothelial",2,-0.5
+"COMMOT","Breast cancer tutorial","matched","Tcell-Macrophage",50,0.14
+"COMMOT","Breast cancer tutorial","matched","Tcell-Malignant",3,0.333333333333333
+"COMMOT","Breast cancer tutorial","matched","Tcell-Stroma",2,0

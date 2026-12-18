@@ -1,0 +1,31 @@
+"dataset","method","scope","k","n_sections","share_real","expected_share","n_cell_type_pairs_top","sections_below_expected","sections_above_expected","sign_p"
+"AD cortex","CellChat v2","all tests",10,37,0.0108108108108108,0.142857142857143,6.08108108108108,37,0,1.45519152283669e-11
+"AD cortex","CellChat v2","all tests",20,37,0.05,0.142857142857143,9.21621621621622,35,2,1.02445483207703e-08
+"AD cortex","CellChat v2","all tests",50,37,0.10972972972973,0.142857142857143,12.6486486486486,33,4,1.08439417090267e-06
+"AD cortex","CellChat v2","significant tests",10,37,0.0594594594594595,0.142857142857143,5.59459459459459,31,6,4.12575900554657e-05
+"AD cortex","CellChat v2","significant tests",20,37,0.0971685971685972,0.142857142857143,8.13513513513514,28,9,0.00256320799235255
+"AD cortex","CellChat v2","significant tests",50,33,0.155044563279857,0.142857142857143,10.8787878787879,17,16,1
+"AD cortex","COMMOT","all tests",10,37,0.110810810810811,0.142857142857143,5.7027027027027,26,11,0.0200738519197331
+"AD cortex","COMMOT","all tests",20,37,0.122972972972973,0.142857142857143,8.56756756756757,20,17,0.742829358729068
+"AD cortex","COMMOT","all tests",50,37,0.147567567567568,0.142857142857143,13.2972972972973,20,17,0.742829358729068
+"AD cortex","COMMOT","significant tests",10,37,0.145945945945946,0.142857142857143,5.89189189189189,18,19,1
+"AD cortex","COMMOT","significant tests",20,37,0.162162162162162,0.142857142857143,9.13513513513514,12,25,0.0470310274395161
+"AD cortex","COMMOT","significant tests",50,17,0.145882352941176,0.142857142857143,12.7058823529412,9,8,1
+"Breast cancer tutorial","CellChat v2","all tests",10,1,0.1,0.142857142857143,3,1,0,
+"Breast cancer tutorial","CellChat v2","all tests",20,1,0.15,0.142857142857143,5,0,1,
+"Breast cancer tutorial","CellChat v2","all tests",50,1,0.22,0.142857142857143,6,0,1,
+"Breast cancer tutorial","CellChat v2","significant tests",10,1,0.1,0.142857142857143,3,1,0,
+"Breast cancer tutorial","CellChat v2","significant tests",20,1,0.2,0.142857142857143,5,0,1,
+"Breast cancer tutorial","CellChat v2","significant tests",50,1,0.24,0.142857142857143,7,0,1,
+"Breast cancer tutorial","COMMOT","all tests",10,1,0.4,0.142857142857143,1,0,1,
+"Breast cancer tutorial","COMMOT","all tests",20,1,0.55,0.142857142857143,1,0,1,
+"Breast cancer tutorial","COMMOT","all tests",50,1,0.3,0.142857142857143,1,0,1,
+"Breast cancer tutorial","COMMOT","significant tests",10,1,0.4,0.142857142857143,1,0,1,
+"Breast cancer tutorial","COMMOT","significant tests",20,1,0.55,0.142857142857143,1,0,1,
+"Breast cancer tutorial","COMMOT","significant tests",50,1,0.3,0.142857142857143,1,0,1,
+"AD cortex","CellChat v2","all tests, homophilic edges excluded",10,,0.0108108108108108,0.142857142857143,,,,
+"AD cortex","COMMOT","all tests, homophilic edges excluded",10,,0.110810810810811,0.142857142857143,,,,
+"AD cortex","CellChat v2","all tests, homophilic edges excluded",20,,0.0608108108108108,0.142857142857143,,,,
+"AD cortex","COMMOT","all tests, homophilic edges excluded",20,,0.122972972972973,0.142857142857143,,,,
+"AD cortex","CellChat v2","all tests, homophilic edges excluded",50,,0.132515406162465,0.142857142857143,,,,
+"AD cortex","COMMOT","all tests, homophilic edges excluded",50,,0.147567567567568,0.142857142857143,,,,

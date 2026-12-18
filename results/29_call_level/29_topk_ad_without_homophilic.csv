@@ -1,0 +1,7 @@
+"method","k","share_real","expected_share","dataset","scope"
+"CellChat v2",10,0.0108108108108108,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"
+"COMMOT",10,0.110810810810811,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"
+"CellChat v2",20,0.0608108108108108,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"
+"COMMOT",20,0.122972972972973,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"
+"CellChat v2",50,0.132515406162465,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"
+"COMMOT",50,0.147567567567568,0.142857142857143,"AD cortex","all tests, homophilic edges excluded"

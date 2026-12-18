@@ -1,0 +1,7 @@
+"method","dataset","scope","section","k","n_top","n_real","share_real","expected_share","n_cell_type_pairs_top"
+"CellChat v2","Breast cancer tutorial","all tests","stMLnet_tutorial",10,10,1,0.1,0.142857142857143,3
+"CellChat v2","Breast cancer tutorial","all tests","stMLnet_tutorial",20,20,3,0.15,0.142857142857143,5
+"CellChat v2","Breast cancer tutorial","all tests","stMLnet_tutorial",50,50,11,0.22,0.142857142857143,6
+"COMMOT","Breast cancer tutorial","all tests","stMLnet_tutorial",10,10,4,0.4,0.142857142857143,1
+"COMMOT","Breast cancer tutorial","all tests","stMLnet_tutorial",20,20,11,0.55,0.142857142857143,1
+"COMMOT","Breast cancer tutorial","all tests","stMLnet_tutorial",50,50,15,0.3,0.142857142857143,1

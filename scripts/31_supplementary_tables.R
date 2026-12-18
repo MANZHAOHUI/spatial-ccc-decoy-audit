@@ -1,12 +1,12 @@
 # =============================================================================
-# 27_supplementary_tables.R
+# 31_supplementary_tables.R
 # Project: multilayer spatial signalling networks in the Alzheimer's disease cortical microenvironment
-# Purpose: assemble the supplementary tables of the article (Additional file 2, Tables S1-S17) from the
-#          result tables written by scripts 02-26. No new analysis is done: every value is copied from a
+# Purpose: assemble the supplementary tables of the article (Additional file 2, Tables S1-S21) from the
+#          result tables written by scripts 02-29. No new analysis is done: every value is copied from a
 #          result table, and the script stops if a count stated in the article is not reproduced.
-# Input:  PROJ_DIR/results/ (csv files of scripts 02, 02d, 07, 09b, 12-14, 16, 17, 21-26).
-# Output: PROJ_DIR/tables/Table_S01 ... Table_S17 (csv, one per table),
-#         PROJ_DIR/tables/Additional_file_2_Tables_S1-S17.xlsx (one sheet per table plus a contents sheet),
+# Input:  PROJ_DIR/results/ (csv files of scripts 02, 02d, 07, 09b, 12-14, 16, 17, 19, 21-26, 28 and 29; run after 28-30).
+# Output: PROJ_DIR/tables/Table_S01 ... Table_S21 (csv, one per table),
+#         PROJ_DIR/tables/Additional_file_2_Tables_S1-S21.xlsx (one sheet per table plus a contents sheet),
 #         PROJ_DIR/TABLE_MAP.csv (table -> source files); log.
 # Environment: R 4.2 or later with the package writexl. Run the whole script with the Source button.
 # =============================================================================
@@ -16,7 +16,7 @@ PROJ_DIR <- Sys.getenv("ADSTML_PROJ_DIR", unset = getwd())   # repository root (
 RES_DIR  <- file.path(PROJ_DIR, "results")
 OUT_DIR  <- file.path(PROJ_DIR, "tables")
 LOG_DIR  <- file.path(PROJ_DIR, "logs")
-XLSX_FILE <- file.path(OUT_DIR, "Additional_file_2_Tables_S1-S17.xlsx")
+XLSX_FILE <- file.path(OUT_DIR, "Additional_file_2_Tables_S1-S21.xlsx")
 MAP_FILE  <- file.path(PROJ_DIR, "TABLE_MAP.csv")
 
 if (!requireNamespace("writexl", quietly = TRUE)) {
@@ -35,7 +35,7 @@ for (d in c(OUT_DIR, LOG_DIR)) {
 }
 
 # ---- Log --------------------------------------------------------------------
-LOG_FILE <- file.path(LOG_DIR, format(Sys.time(), "27_supplementary_tables_%Y%m%d_%H%M%S.log"))
+LOG_FILE <- file.path(LOG_DIR, format(Sys.time(), "31_supplementary_tables_%Y%m%d_%H%M%S.log"))
 LOG_CON <- file(LOG_FILE, open = "a", encoding = "UTF-8")
 log_msg <- function(...) {
   txt <- paste0(format(Sys.time(), "[%H:%M:%S] "), paste0(..., collapse = ""), "\n")
@@ -151,15 +151,24 @@ add_table("S7", "Stereo-seq sections of GSE269906: quality control and cell-type
 # ---- Table S8: software -----------------------------------------------------------
 sw <- data.frame(
   software = c("R", "Matrix", "ranger", "spacexr (RCTD)", "SeuratObject", "hdf5r", "ggplot2", "CellChat", "stMLnet",
+               "Python", "COMMOT", "POT", "scanpy", "anndata", "numpy", "pandas",
+               "R", "Matrix", "CellChat", "NMF", "presto", "ComplexHeatmap", "ggplot2", "patchwork", "writexl",
                "Python", "COMMOT", "POT", "scanpy", "anndata", "numpy", "pandas"),
   version = c("4.4.1", "1.7.5", "0.18.0", "2.2.1", "5.4.0", "1.3.16", "4.0.3", "2.2.0.9001 (commit 75253cd)", "commit bfffc8f",
-              "3.12.13", "0.0.3", "0.9.4", "1.10.4", "0.10.9", "1.26.4", "2.1.4"),
-  used_for = c("all analyses except COMMOT", "sparse matrices", "random forests", "deconvolution", "reading the Visium and single-nucleus objects",
+              "3.12.13", "0.0.3", "0.9.4", "1.10.4", "0.10.9", "1.26.4", "2.1.4",
+              "4.5.3", "1.7.5", "2.2.0.9001 (commit 75253cd)", "0.28", "1.1.0", "2.26.1", "4.0.5", "1.3.2", "2.0.1",
+              "3.12.16", "0.0.3", "0.9.4", "1.10.4", "0.10.9", "1.26.4", "2.1.4"),
+  platform = c(rep("Windows 11 (scripts 00-25)", 16), rep("Linux (scripts 26-31)", 16)),
+  used_for = c("all analyses of scripts 00-25 except COMMOT", "sparse matrices", "random forests", "deconvolution", "reading the Visium and single-nucleus objects",
                "reading Stereo-seq cell-bin files", "figures", "ligand-receptor database (CellChatDB v2) and CellChat v2 audit",
                "network module, activity and importance functions", "COMMOT", "COMMOT audit", "optimal transport (COMMOT dependency)",
+               "COMMOT dependency", "COMMOT dependency", "COMMOT dependency", "COMMOT dependency",
+               "tables, tutorial CellChat v2 run, call-level summaries, Fig. 7", "sparse matrices", "CellChat v2 on the tutorial section and environment check",
+               "CellChat dependency", "CellChat dependency", "CellChat dependency", "Fig. 7", "Fig. 7", "Additional file 2",
+               "COMMOT", "COMMOT on the tutorial section and environment check", "optimal transport (COMMOT dependency)",
                "COMMOT dependency", "COMMOT dependency", "COMMOT dependency", "COMMOT dependency"),
   stringsAsFactors = FALSE)
-add_table("S8", "Software versions", "Versions recorded in the run logs. Operating system: Windows 11.", sw, "logs/")
+add_table("S8", "Software versions", "Versions recorded in the run logs. Scripts 26-31 were run with the same CellChat commit and the same COMMOT, POT, scanpy, anndata, numpy and pandas versions as scripts 17 and 23; script 28a checks that this environment reproduces their results on one section.", sw, "logs/")
 
 # ---- Table S9: ligand identity under the two kernels --------------------------------
 k14 <- rd("14_kernel", "14_kernel_summary.csv")
@@ -235,13 +244,31 @@ sel   <- tapply(inf$selected, inf$sections, sum)[units]
 check(identical(as.integer(first), c(5L, 8L, 4L, 4L, 4L)), "real pair ranks first for 5, 8, 4, 4 and 4 edges (pooled, control, early AD, late-stage AD, DSAD)")
 check(identical(as.integer(sel), c(1L, 1L, 0L, 0L, 0L)), "one edge selected in the pooled sections and in controls, none in a disease group")
 check(sum(inf$sections == "early AD") == 174, "174 edges scored in early AD")
+det <- rd("19_supp_figures", "figS5_detection_data.csv")
+inf$det_ligand <- det$det_ligand[match(inf$edge, det$edge)]
+inf$det_receptor <- det$det_receptor[match(inf$edge, det$edge)]
+check(!anyNA(inf$det_ligand) && !anyNA(inf$det_receptor), "Visium detection rates found for every edge")
+fl <- rd("29_call_level", "29_knockoff_detection_floor_edges.csv")
+fl$sections <- units[fl$unit]
+for (f in c(0.01, 0.02, 0.05)) {
+  g <- fl[fl$detection_floor == f, ]
+  v <- g$selected[match(paste(inf$sections, inf$edge), paste(g$sections, g$edge))]
+  inf[[paste0("sel_floor_", f)]] <- ifelse(is.na(v), NA, v)
+}
+g0 <- fl[fl$detection_floor == 0, ]
+check(identical(g0$selected[match(paste(inf$sections, inf$edge), paste(g0$sections, g0$edge))], as.logical(inf$selected)),
+      "script 29 reproduces the selections of script 09 for every edge and unit")
+check(sum(inf$sel_floor_0.01, na.rm = TRUE) == 0 && sum(inf$sel_floor_0.02, na.rm = TRUE) == 0 && sum(inf$sel_floor_0.05, na.rm = TRUE) == 0,
+      "no edge selected in any unit with a detection floor of 1%, 2% or 5%")
 t14 <- data.frame(sections = inf$sections, edge = inf$edge, sender = inf$sender, ligand = inf$ligand, receptor = inf$receptor, receiver = inf$receiver,
                   class = inf$class, n_downstream_targets = inf$n_tg, score_real = inf$real, score_decoy_median = inf$decoy_median,
                   score_decoy_max = inf$decoy_max, p_empirical = inf$p_emp, real_ranks_first = inf$kappa == 0, tau = inf$tau,
-                  selected_fdr_0.1 = inf$selected, stringsAsFactors = FALSE)
+                  selected_fdr_0.1 = inf$selected, visium_detection_ligand = inf$det_ligand, visium_detection_receptor = inf$det_receptor,
+                  selected_floor_1pct = inf$sel_floor_0.01, selected_floor_2pct = inf$sel_floor_0.02, selected_floor_5pct = inf$sel_floor_0.05,
+                  stringsAsFactors = FALSE)
 add_table("S14", "Decoy-calibrated inference with a diffusion kernel: every edge in the pooled sections and in each diagnostic group",
-          "score: mean squared t statistic of the supply-by-receptor interaction over the edge's downstream targets, for the real pair and for its 40 decoys. p_empirical: (1 + decoys scoring at least the real pair)/41. tau: highest score minus the median. selected_fdr_0.1: selected by the multiple-knockoff filter at q = 0.1.",
-          t14, "results/09_decoy_knockoff/09b_edges_all.csv, 09b_edges_Control.csv, 09b_edges_earlyAD.csv, 09b_edges_AD.csv, 09b_edges_AD_DS.csv")
+          "score: mean squared t statistic of the supply-by-receptor interaction over the edge's downstream targets, for the real pair and for its 40 decoys. p_empirical: (1 + decoys scoring at least the real pair)/41. tau: highest score minus the median. selected_fdr_0.1: selected by the multiple-knockoff filter at q = 0.1. visium_detection_*: fraction of the 108,322 spots of the 37 sections in which the ligand or receptor is detected. selected_floor_*: selected when the filter is applied only to the edges whose ligand and receptor are both detected in at least 1%, 2% or 5% of spots (empty: edge below the floor).",
+          t14, "results/09_decoy_knockoff/09b_edges_all.csv, 09b_edges_Control.csv, 09b_edges_earlyAD.csv, 09b_edges_AD.csv, 09b_edges_AD_DS.csv; results/19_supp_figures/figS5_detection_data.csv; results/29_call_level/29_knockoff_detection_floor_edges.csv")
 
 # ---- Table S15: power of the decoy-calibrated inference ----------------------------------------------
 kp <- rd("25_knockoff_power", "25_knockoff_power_summary.csv")
@@ -252,41 +279,77 @@ add_table("S15", "Power of the decoy-calibrated inference by signal injection",
           kp, "results/25_knockoff_power/25_knockoff_power_summary.csv")
 
 # ---- Tables S16-S17: CellChat v2 and COMMOT -----------------------------------------------------------
-cs <- rd("17_cellchat", "17_cellchat_summary.csv"); cs <- cbind(method = "CellChat v2 (spatial mode)", cs, stringsAsFactors = FALSE)
-ms <- rd("23_commot", "23_commot_summary.csv");     ms <- cbind(method = "COMMOT", ms, stringsAsFactors = FALSE)
-t16 <- rbind(cs, ms)
+AD_LAB <- "AD cortex (37 Visium sections)"; TU_LAB <- "Breast cancer tutorial (1 Visium section)"
+cs <- rd("17_cellchat", "17_cellchat_summary.csv"); cs <- cbind(dataset = AD_LAB, method = "CellChat v2 (spatial mode)", cs, stringsAsFactors = FALSE)
+ms <- rd("23_commot", "23_commot_summary.csv");     ms <- cbind(dataset = AD_LAB, method = "COMMOT", ms, stringsAsFactors = FALSE)
+ct <- rd("28_tutorial_ccc", "28_cellchat_summary.csv"); ct <- cbind(dataset = TU_LAB, method = "CellChat v2 (spatial mode)", ct, stringsAsFactors = FALSE)
+mt <- rd("28_tutorial_ccc", "28_commot_summary.csv");   mt <- cbind(dataset = TU_LAB, method = "COMMOT", mt, stringsAsFactors = FALSE)
+t16 <- rbind(cs, ms, ct, mt)
 check(round(cs$sig_rate_real[1], 3) == 0.144 && round(ms$sig_rate_real[1], 3) == 0.050, "significant calls for real pairs: 14.4% (CellChat v2) and 5.0% (COMMOT)")
-names(t16) <- c("method", "decoy_type", "n_edges", "win_rate_mean", "n_cell_type_pairs", "pairs_real_higher", "pairs_decoy_higher", "pairs_tied",
+names(t16) <- c("dataset", "method", "decoy_type", "n_edges", "win_rate_mean", "n_cell_type_pairs", "pairs_real_higher", "pairs_decoy_higher", "pairs_tied",
                 "sign_test_p", "call_rate_real", "call_rate_decoy")
-add_table("S16", "CellChat v2 and COMMOT: real pairs against each decoy type",
-          "win_rate_mean: mean over edges of the fraction of decoys whose mean communication probability (CellChat v2) or score (COMMOT) was exceeded by the real pair's, ties counted as half. call_rate: fraction of section-by-pair tests called significant.",
-          t16, "results/17_cellchat/17_cellchat_summary.csv; results/23_commot/23_commot_summary.csv")
-ce <- rd("17_cellchat", "17_cellchat_per_edge.csv"); ce <- cbind(method = "CellChat v2 (spatial mode)", ce, stringsAsFactors = FALSE)
-me <- rd("23_commot", "23_commot_per_edge.csv");     me <- cbind(method = "COMMOT", me, stringsAsFactors = FALSE)
+add_table("S16", "CellChat v2 and COMMOT: real pairs against each decoy type in the AD cortex and in the breast cancer tutorial section",
+          "win_rate_mean: mean over edges of the fraction of decoys whose mean communication probability (CellChat v2) or score (COMMOT) was exceeded by the real pair's, ties counted as half. call_rate: fraction of section-by-pair tests called significant. pairs_*: cell-type pairs whose median win rate minus 0.5 is above, below or equal to zero; sign_test_p: two-sided sign test over cell-type pairs.",
+          t16, "results/17_cellchat/17_cellchat_summary.csv; results/23_commot/23_commot_summary.csv; results/28_tutorial_ccc/28_cellchat_summary.csv, 28_commot_summary.csv")
+ce <- rd("17_cellchat", "17_cellchat_per_edge.csv"); ce <- cbind(dataset = AD_LAB, method = "CellChat v2 (spatial mode)", ce, stringsAsFactors = FALSE)
+me <- rd("23_commot", "23_commot_per_edge.csv");     me <- cbind(dataset = AD_LAB, method = "COMMOT", me, stringsAsFactors = FALSE)
 for (d in list(ce, me)) {
   check(sum(d$sig_real > d$sig_decoy) %in% c(61, 65) && sum(d$sig_real < d$sig_decoy) %in% c(91, 95),
         paste0(d$method[1], ": edges in which the real pair is called more / less often than its decoys = ",
                sum(d$sig_real > d$sig_decoy), " / ", sum(d$sig_real < d$sig_decoy)))
 }
-t17 <- rbind(ce, me)
-names(t17) <- c("method", "edge", "cell_type_pair", "mean_score_real", "n_decoys", "call_rate_real", "call_rate_decoys",
+te <- rbind(cbind(dataset = TU_LAB, method = "CellChat v2 (spatial mode)", rd("28_tutorial_ccc", "28_cellchat_per_edge.csv"), stringsAsFactors = FALSE),
+            cbind(dataset = TU_LAB, method = "COMMOT", rd("28_tutorial_ccc", "28_commot_per_edge.csv"), stringsAsFactors = FALSE))
+te$win_homophilic <- NA_real_
+check(nrow(te) == 2 * 761, "tutorial: 761 edges for each method")
+t17 <- rbind(ce, me, te[, names(ce)])
+names(t17) <- c("dataset", "method", "edge", "cell_type_pair", "mean_score_real", "n_decoys", "call_rate_real", "call_rate_decoys",
                 "win_vs_swap_ligand", "win_vs_swap_receptor", "win_vs_matched", "win_vs_homophilic")
-add_table("S17", "CellChat v2 and COMMOT: every edge",
-          "mean_score_real: mean communication probability (CellChat v2) or score (COMMOT) of the real pair across the 37 sections. call_rate_real: fraction of sections in which the real pair is called significant; call_rate_decoys: mean of that fraction over its decoys. win_vs_*: fraction of decoys of the stated type whose mean score the real pair exceeds (ties 0.5).",
-          t17, "results/17_cellchat/17_cellchat_per_edge.csv; results/23_commot/23_commot_per_edge.csv")
+add_table("S17", "CellChat v2 and COMMOT: every edge in the AD cortex and in the breast cancer tutorial section",
+          "mean_score_real: mean communication probability (CellChat v2) or score (COMMOT) of the real pair across sections (37 in the AD cortex, one in the tutorial). call_rate_real: fraction of sections in which the real pair is called significant; call_rate_decoys: mean of that fraction over its decoys. win_vs_*: fraction of decoys of the stated type whose mean score the real pair exceeds (ties 0.5).",
+          t17, "results/17_cellchat/17_cellchat_per_edge.csv; results/23_commot/23_commot_per_edge.csv; results/28_tutorial_ccc/28_cellchat_per_edge.csv, 28_commot_per_edge.csv")
 
-check(length(TAB) == 17 && identical(names(TAB), paste0("S", 1:17)), "17 tables, S1 to S17")
+# ---- Tables S18-S21: call-level summaries and gene specificity --------------------------------------------------------------------
+t18 <- rd("29_call_level", "29_call_tests.csv")
+t18a <- t18[t18$decoys == "all decoys", ]
+check(nrow(t18a) == 4 && identical(as.integer(t18a$edges_real_more[t18a$dataset == "AD cortex"]), c(61L, 65L)),
+      "call tests: four method-dataset rows against all decoys; AD edge counts 61 and 65")
+add_table("S18", "Significance calls of CellChat v2 and COMMOT: real pairs against their decoys, with edges and with cell-type pairs as units",
+          "decoys: the decoys against which the real pair is compared (all, or one type). call_rate_*: fraction of section-by-pair tests called significant (p < 0.05 and score > 0), by pair type. edges_*: edges whose real pair is called in more, fewer or the same fraction of sections as its decoys on average; edge_sign_p: two-sided sign test over edges (edges share genes and sections, so this count is descriptive). cp_*: cell-type pairs whose mean edge difference is above, below or equal to zero; cp_sign_p: two-sided sign test over cell-type pairs.",
+          t18, "results/29_call_level/29_call_tests.csv")
+t19 <- rd("29_call_level", "29_topk_summary.csv")
+nh <- rd("29_call_level", "29_topk_ad_without_homophilic.csv")
+t19 <- rbind(t19[, c("dataset", "method", "scope", "k", "n_sections", "share_real", "expected_share", "n_cell_type_pairs_top", "sections_below_expected", "sections_above_expected", "sign_p")],
+             data.frame(dataset = nh$dataset, method = nh$method, scope = nh$scope, k = nh$k, n_sections = NA_integer_, share_real = nh$share_real,
+                        expected_share = nh$expected_share, n_cell_type_pairs_top = NA_real_, sections_below_expected = NA_integer_, sections_above_expected = NA_integer_, sign_p = NA_real_))
+add_table("S19", "Share of documented pairs among the top-ranked tests of CellChat v2 and COMMOT",
+          "Within each section, all tests with a positive score (or only the significant ones) were ranked by communication probability (CellChat v2) or score (COMMOT), and the share of real pairs among the k highest was recorded (ties at the k-th score included). share_real and expected_share (the share of real pairs among all tests of the section) are means over sections; n_cell_type_pairs_top: number of sender-receiver cell-type pairs among the top-ranked tests (mean over sections). sections_below/above_expected and sign_p: sections in which the share was below or above expectation, with a two-sided sign test (AD cortex only).",
+          t19, "results/29_call_level/29_topk_summary.csv; results/29_call_level/29_topk_ad_without_homophilic.csv")
+
+t20 <- rd("29_call_level", "29_topk_pair_types.csv")
+add_table("S20", "Pair types among the top-ranked tests of CellChat v2 and COMMOT",
+          "share_of_top: fraction of the k highest-scoring tests of each section (pooled over sections; ties at the k-th score included) that are real pairs or decoys of each type; share_of_all_tests: the same fraction among all tests.",
+          t20, "results/29_call_level/29_topk_pair_types.csv")
+
+t21 <- rd("28_tutorial_ccc", "28_gene_specificity_summary.csv")
+check(nrow(t21) == 4 && setequal(t21$dtype, c("real", "swap_receptor", "swap_ligand", "matched")), "gene specificity: four pair types")
+add_table("S21", "Expression level and group specificity of the genes of real pairs and decoys in the breast cancer tutorial section",
+          "Medians over the pairs of each type (761 real pairs and their decoys). level: mean normalised expression of the ligand over the spots of the sending group, or of the receptor over the spots of the receiving group. specificity: that mean divided by the gene's mean over all spots of the section.",
+          t21, "results/28_tutorial_ccc/28_gene_specificity_summary.csv (per pair: 28_gene_specificity_per_pair.csv)")
+
+check(length(TAB) == 21 && identical(names(TAB), paste0("S", 1:21)), "21 tables, S1 to S21")
 
 # ---- Write csv files ----------------------------------------------------------------------------------
 slug <- c("visium_sections", "network_size", "edges", "decoys_audit", "decoys_tutorial", "decoys_inference", "stereoseq_sections",
           "software", "kernel_metrics", "kernel_range", "replacement_fit", "composition_baselines", "spikein_power",
-          "inference_edges", "inference_power", "cellchat_commot_summary", "cellchat_commot_edges")
-old <- list.files(OUT_DIR, pattern = "^Table_S[0-9]+_.*\\.csv$", full.names = TRUE)
+          "inference_edges", "inference_power", "cellchat_commot_summary", "cellchat_commot_edges", "call_tests", "top_ranked", "top_ranked_pair_types", "tutorial_gene_specificity")
+old <- c(list.files(OUT_DIR, pattern = "^Table_S[0-9]+_.*\\.csv$", full.names = TRUE),
+         setdiff(list.files(OUT_DIR, pattern = "^Additional_file_2_Tables_.*\\.xlsx$", full.names = TRUE), XLSX_FILE))
 if (length(old) > 0) {
   file.remove(old)
 }
-csv_name <- sprintf("Table_S%02d_%s.csv", 1:17, slug)
-for (i in 1:17) {
+csv_name <- sprintf("Table_S%02d_%s.csv", 1:21, slug)
+for (i in 1:21) {
   write.csv(TAB[[i]]$data, file.path(OUT_DIR, csv_name[i]), row.names = FALSE, na = "")
 }
 

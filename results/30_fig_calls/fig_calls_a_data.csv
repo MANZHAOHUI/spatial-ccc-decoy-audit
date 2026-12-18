@@ -1,0 +1,267 @@
+"method","dataset","decoys","cell_type_pair","n_edges","real_minus_decoy_call_rate"
+"CellChat v2","AD cortex","all decoys","ASC-EX",16,0.03125
+"CellChat v2","AD cortex","all decoys","ASC-INH",11,-0.0126945126945127
+"CellChat v2","AD cortex","all decoys","ASC-MG",5,-0.0225225225225225
+"CellChat v2","AD cortex","all decoys","ASC-ODC",2,-0.0112612612612613
+"CellChat v2","AD cortex","all decoys","ASC-VASC",14,-0.00386100386100386
+"CellChat v2","AD cortex","all decoys","EX-ASC",2,0.155405405405405
+"CellChat v2","AD cortex","all decoys","EX-INH",7,0.0611325611325612
+"CellChat v2","AD cortex","all decoys","EX-ODC",4,-0.0315315315315315
+"CellChat v2","AD cortex","all decoys","EX-VASC",12,0.00487987987987989
+"CellChat v2","AD cortex","all decoys","INH-ASC",4,0.0213963963963964
+"CellChat v2","AD cortex","all decoys","INH-EX",10,-0.00945945945945945
+"CellChat v2","AD cortex","all decoys","INH-ODC",3,-0.0225225225225225
+"CellChat v2","AD cortex","all decoys","INH-VASC",9,-0.008008008008008
+"CellChat v2","AD cortex","all decoys","MG-ASC",2,0.0382882882882883
+"CellChat v2","AD cortex","all decoys","MG-EX",1,0
+"CellChat v2","AD cortex","all decoys","MG-INH",1,-0.0900900900900901
+"CellChat v2","AD cortex","all decoys","MG-VASC",3,-0.0045045045045045
+"CellChat v2","AD cortex","all decoys","ODC-EX",6,0.0878378378378378
+"CellChat v2","AD cortex","all decoys","ODC-INH",3,0.0345345345345346
+"CellChat v2","AD cortex","all decoys","ODC-VASC",1,-0.0045045045045045
+"CellChat v2","AD cortex","all decoys","OPC-ASC",4,0.0731981981981982
+"CellChat v2","AD cortex","all decoys","OPC-EX",11,0.0687960687960688
+"CellChat v2","AD cortex","all decoys","OPC-INH",9,0.028028028028028
+"CellChat v2","AD cortex","all decoys","OPC-MG",2,-0.00225225225225225
+"CellChat v2","AD cortex","all decoys","OPC-ODC",1,0
+"CellChat v2","AD cortex","all decoys","OPC-VASC",10,-0.000900900900900899
+"CellChat v2","AD cortex","all decoys","VASC-ASC",5,0.0621621621621622
+"CellChat v2","AD cortex","all decoys","VASC-EX",9,0.002002002002002
+"CellChat v2","AD cortex","all decoys","VASC-INH",5,-0.0162162162162162
+"CellChat v2","AD cortex","all decoys","VASC-MG",8,0.00168918918918919
+"CellChat v2","AD cortex","swap_receptor","ASC-EX",15,-0.0189189189189189
+"CellChat v2","AD cortex","swap_receptor","ASC-INH",10,0.0108108108108108
+"CellChat v2","AD cortex","swap_receptor","ASC-MG",5,-0.121621621621622
+"CellChat v2","AD cortex","swap_receptor","ASC-ODC",2,-0.0135135135135135
+"CellChat v2","AD cortex","swap_receptor","ASC-VASC",13,-0.0478170478170478
+"CellChat v2","AD cortex","swap_receptor","EX-ASC",2,0.263513513513514
+"CellChat v2","AD cortex","swap_receptor","EX-INH",4,0.324324324324324
+"CellChat v2","AD cortex","swap_receptor","EX-ODC",4,-0.0337837837837838
+"CellChat v2","AD cortex","swap_receptor","EX-VASC",11,-0.0171990171990172
+"CellChat v2","AD cortex","swap_receptor","INH-ASC",4,0.0472972972972973
+"CellChat v2","AD cortex","swap_receptor","INH-EX",7,0.0308880308880309
+"CellChat v2","AD cortex","swap_receptor","INH-ODC",3,-0.0630630630630631
+"CellChat v2","AD cortex","swap_receptor","INH-VASC",7,0
+"CellChat v2","AD cortex","swap_receptor","MG-ASC",2,0.0135135135135135
+"CellChat v2","AD cortex","swap_receptor","MG-EX",1,0
+"CellChat v2","AD cortex","swap_receptor","MG-INH",1,0
+"CellChat v2","AD cortex","swap_receptor","MG-VASC",3,0.0135135135135135
+"CellChat v2","AD cortex","swap_receptor","ODC-EX",6,0.0360360360360361
+"CellChat v2","AD cortex","swap_receptor","ODC-INH",3,0.265765765765766
+"CellChat v2","AD cortex","swap_receptor","ODC-VASC",1,0
+"CellChat v2","AD cortex","swap_receptor","OPC-ASC",4,0.0675675675675676
+"CellChat v2","AD cortex","swap_receptor","OPC-EX",10,0.095945945945946
+"CellChat v2","AD cortex","swap_receptor","OPC-INH",8,0.035472972972973
+"CellChat v2","AD cortex","swap_receptor","OPC-MG",2,0
+"CellChat v2","AD cortex","swap_receptor","OPC-ODC",1,0
+"CellChat v2","AD cortex","swap_receptor","OPC-VASC",9,-0.003003003003003
+"CellChat v2","AD cortex","swap_receptor","VASC-ASC",5,0.027027027027027
+"CellChat v2","AD cortex","swap_receptor","VASC-EX",8,-0.0152027027027027
+"CellChat v2","AD cortex","swap_receptor","VASC-INH",4,0
+"CellChat v2","AD cortex","swap_receptor","VASC-MG",7,-0.00579150579150579
+"CellChat v2","AD cortex","swap_ligand","ASC-EX",15,0.105405405405405
+"CellChat v2","AD cortex","swap_ligand","ASC-INH",10,-0.0445945945945946
+"CellChat v2","AD cortex","swap_ligand","ASC-MG",5,0.0351351351351351
+"CellChat v2","AD cortex","swap_ligand","ASC-ODC",2,-0.0135135135135135
+"CellChat v2","AD cortex","swap_ligand","ASC-VASC",13,0.0114345114345114
+"CellChat v2","AD cortex","swap_ligand","EX-ASC",2,0.148648648648649
+"CellChat v2","AD cortex","swap_ligand","EX-INH",4,0.0810810810810811
+"CellChat v2","AD cortex","swap_ligand","EX-ODC",4,-0.0101351351351351
+"CellChat v2","AD cortex","swap_ligand","EX-VASC",11,0.00368550368550369
+"CellChat v2","AD cortex","swap_ligand","INH-ASC",4,-0.0101351351351351
+"CellChat v2","AD cortex","swap_ligand","INH-EX",7,-0.0637065637065637
+"CellChat v2","AD cortex","swap_ligand","INH-ODC",3,0
+"CellChat v2","AD cortex","swap_ligand","INH-VASC",7,-0.0463320463320463
+"CellChat v2","AD cortex","swap_ligand","MG-ASC",2,0.0675675675675676
+"CellChat v2","AD cortex","swap_ligand","MG-EX",1,0
+"CellChat v2","AD cortex","swap_ligand","MG-INH",1,-0.27027027027027
+"CellChat v2","AD cortex","swap_ligand","MG-VASC",3,-0.045045045045045
+"CellChat v2","AD cortex","swap_ligand","ODC-EX",6,0.155405405405405
+"CellChat v2","AD cortex","swap_ligand","ODC-INH",3,-0.121621621621622
+"CellChat v2","AD cortex","swap_ligand","ODC-VASC",1,-0.0135135135135135
+"CellChat v2","AD cortex","swap_ligand","OPC-ASC",4,0.111486486486486
+"CellChat v2","AD cortex","swap_ligand","OPC-EX",10,0.163513513513514
+"CellChat v2","AD cortex","swap_ligand","OPC-INH",8,0.0658783783783784
+"CellChat v2","AD cortex","swap_ligand","OPC-MG",2,0
+"CellChat v2","AD cortex","swap_ligand","OPC-ODC",1,0
+"CellChat v2","AD cortex","swap_ligand","OPC-VASC",9,-0.00900900900900901
+"CellChat v2","AD cortex","swap_ligand","VASC-ASC",5,0.0783783783783784
+"CellChat v2","AD cortex","swap_ligand","VASC-EX",8,0.0219594594594595
+"CellChat v2","AD cortex","swap_ligand","VASC-INH",4,-0.0304054054054054
+"CellChat v2","AD cortex","swap_ligand","VASC-MG",7,-0.0173745173745174
+"CellChat v2","AD cortex","matched","ASC-EX",15,-0.0225225225225225
+"CellChat v2","AD cortex","matched","ASC-INH",10,0.00540540540540541
+"CellChat v2","AD cortex","matched","ASC-MG",5,0.0189189189189189
+"CellChat v2","AD cortex","matched","ASC-ODC",2,-0.00675675675675676
+"CellChat v2","AD cortex","matched","ASC-VASC",13,0.00935550935550936
+"CellChat v2","AD cortex","matched","EX-ASC",2,0.0540540540540541
+"CellChat v2","AD cortex","matched","EX-INH",4,0.0472972972972973
+"CellChat v2","AD cortex","matched","EX-ODC",4,-0.0506756756756757
+"CellChat v2","AD cortex","matched","EX-VASC",11,0.0319410319410319
+"CellChat v2","AD cortex","matched","INH-ASC",4,0.027027027027027
+"CellChat v2","AD cortex","matched","INH-EX",7,-0.00193050193050191
+"CellChat v2","AD cortex","matched","INH-ODC",3,-0.0045045045045045
+"CellChat v2","AD cortex","matched","INH-VASC",7,0.0250965250965251
+"CellChat v2","AD cortex","matched","MG-ASC",2,0.0337837837837838
+"CellChat v2","AD cortex","matched","MG-EX",1,0
+"CellChat v2","AD cortex","matched","MG-INH",1,0
+"CellChat v2","AD cortex","matched","MG-VASC",3,0.018018018018018
+"CellChat v2","AD cortex","matched","ODC-EX",6,0.0720720720720721
+"CellChat v2","AD cortex","matched","ODC-INH",3,-0.0405405405405405
+"CellChat v2","AD cortex","matched","ODC-VASC",1,0
+"CellChat v2","AD cortex","matched","OPC-ASC",4,0.0405405405405405
+"CellChat v2","AD cortex","matched","OPC-EX",10,-0.0283783783783784
+"CellChat v2","AD cortex","matched","OPC-INH",8,0.00168918918918919
+"CellChat v2","AD cortex","matched","OPC-MG",2,-0.00675675675675676
+"CellChat v2","AD cortex","matched","OPC-ODC",1,0
+"CellChat v2","AD cortex","matched","OPC-VASC",9,0.0045045045045045
+"CellChat v2","AD cortex","matched","VASC-ASC",5,0.0810810810810811
+"CellChat v2","AD cortex","matched","VASC-EX",8,0.00168918918918919
+"CellChat v2","AD cortex","matched","VASC-INH",4,0.00337837837837838
+"CellChat v2","AD cortex","matched","VASC-MG",7,0.00579150579150579
+"CellChat v2","AD cortex","homophilic","ASC-EX",1,0.18018018018018
+"CellChat v2","AD cortex","homophilic","ASC-INH",1,-0.045045045045045
+"CellChat v2","AD cortex","homophilic","ASC-VASC",1,0.0630630630630631
+"CellChat v2","AD cortex","homophilic","EX-INH",3,-0.0585585585585586
+"CellChat v2","AD cortex","homophilic","EX-VASC",1,-0.00900900900900897
+"CellChat v2","AD cortex","homophilic","INH-EX",3,-0.00450450450450451
+"CellChat v2","AD cortex","homophilic","INH-VASC",2,-0.0112612612612613
+"CellChat v2","AD cortex","homophilic","OPC-EX",1,-0.0135135135135135
+"CellChat v2","AD cortex","homophilic","OPC-INH",1,-0.0225225225225225
+"CellChat v2","AD cortex","homophilic","OPC-VASC",1,0.0135135135135135
+"CellChat v2","AD cortex","homophilic","VASC-EX",1,-0.00450450450450451
+"CellChat v2","AD cortex","homophilic","VASC-INH",1,-0.045045045045045
+"CellChat v2","AD cortex","homophilic","VASC-MG",1,0.0540540540540541
+"COMMOT","AD cortex","all decoys","ASC-EX",16,-0.00788288288288288
+"COMMOT","AD cortex","all decoys","ASC-INH",11,3.39244395674868e-18
+"COMMOT","AD cortex","all decoys","ASC-MG",5,0.0297297297297297
+"COMMOT","AD cortex","all decoys","ASC-ODC",2,-0.0292792792792793
+"COMMOT","AD cortex","all decoys","ASC-VASC",14,0.00386100386100387
+"COMMOT","AD cortex","all decoys","EX-ASC",2,0.00225225225225225
+"COMMOT","AD cortex","all decoys","EX-INH",7,-0.00836550836550836
+"COMMOT","AD cortex","all decoys","EX-ODC",4,-0.00112612612612613
+"COMMOT","AD cortex","all decoys","EX-VASC",12,0.00788288288288289
+"COMMOT","AD cortex","all decoys","INH-ASC",4,0.0349099099099099
+"COMMOT","AD cortex","all decoys","INH-EX",10,0.0355855855855856
+"COMMOT","AD cortex","all decoys","INH-ODC",3,-0.003003003003003
+"COMMOT","AD cortex","all decoys","INH-VASC",9,-0.01001001001001
+"COMMOT","AD cortex","all decoys","MG-ASC",2,0.018018018018018
+"COMMOT","AD cortex","all decoys","MG-EX",1,-0.0225225225225225
+"COMMOT","AD cortex","all decoys","MG-INH",1,-0.0045045045045045
+"COMMOT","AD cortex","all decoys","MG-VASC",3,0.0540540540540541
+"COMMOT","AD cortex","all decoys","ODC-EX",6,-0.0045045045045045
+"COMMOT","AD cortex","all decoys","ODC-INH",3,-0.0015015015015015
+"COMMOT","AD cortex","all decoys","ODC-VASC",1,-0.0045045045045045
+"COMMOT","AD cortex","all decoys","OPC-ASC",4,-0.0394144144144144
+"COMMOT","AD cortex","all decoys","OPC-EX",11,-0.0122850122850123
+"COMMOT","AD cortex","all decoys","OPC-INH",9,0.00500500500500501
+"COMMOT","AD cortex","all decoys","OPC-MG",2,-0.0202702702702703
+"COMMOT","AD cortex","all decoys","OPC-ODC",1,-0.00900900900900901
+"COMMOT","AD cortex","all decoys","OPC-VASC",10,-0.0045045045045045
+"COMMOT","AD cortex","all decoys","VASC-ASC",5,-0.0369369369369369
+"COMMOT","AD cortex","all decoys","VASC-EX",9,-0.006006006006006
+"COMMOT","AD cortex","all decoys","VASC-INH",5,-0.0315315315315315
+"COMMOT","AD cortex","all decoys","VASC-MG",8,0.0225225225225225
+"COMMOT","AD cortex","swap_receptor","ASC-EX",15,-0.0135135135135135
+"COMMOT","AD cortex","swap_receptor","ASC-INH",10,0.00405405405405405
+"COMMOT","AD cortex","swap_receptor","ASC-MG",5,-0.00810810810810811
+"COMMOT","AD cortex","swap_receptor","ASC-ODC",2,-0.0405405405405405
+"COMMOT","AD cortex","swap_receptor","ASC-VASC",13,-0.00103950103950104
+"COMMOT","AD cortex","swap_receptor","EX-ASC",2,0
+"COMMOT","AD cortex","swap_receptor","EX-INH",4,0.0202702702702703
+"COMMOT","AD cortex","swap_receptor","EX-ODC",4,0
+"COMMOT","AD cortex","swap_receptor","EX-VASC",11,0.0122850122850123
+"COMMOT","AD cortex","swap_receptor","INH-ASC",4,0.0337837837837838
+"COMMOT","AD cortex","swap_receptor","INH-EX",7,0.0424710424710425
+"COMMOT","AD cortex","swap_receptor","INH-ODC",3,-0.00900900900900901
+"COMMOT","AD cortex","swap_receptor","INH-VASC",7,-0.0250965250965251
+"COMMOT","AD cortex","swap_receptor","MG-ASC",2,0.00675675675675676
+"COMMOT","AD cortex","swap_receptor","MG-EX",1,-0.0135135135135135
+"COMMOT","AD cortex","swap_receptor","MG-INH",1,-0.0405405405405405
+"COMMOT","AD cortex","swap_receptor","MG-VASC",3,0.0585585585585586
+"COMMOT","AD cortex","swap_receptor","ODC-EX",6,-0.00225225225225225
+"COMMOT","AD cortex","swap_receptor","ODC-INH",3,0
+"COMMOT","AD cortex","swap_receptor","ODC-VASC",1,0
+"COMMOT","AD cortex","swap_receptor","OPC-ASC",4,-0.0405405405405405
+"COMMOT","AD cortex","swap_receptor","OPC-EX",10,-0.00540540540540541
+"COMMOT","AD cortex","swap_receptor","OPC-INH",8,-0.00168918918918919
+"COMMOT","AD cortex","swap_receptor","OPC-MG",2,-0.0472972972972973
+"COMMOT","AD cortex","swap_receptor","OPC-ODC",1,0.0135135135135135
+"COMMOT","AD cortex","swap_receptor","OPC-VASC",9,-0.00900900900900901
+"COMMOT","AD cortex","swap_receptor","VASC-ASC",5,-0.0486486486486486
+"COMMOT","AD cortex","swap_receptor","VASC-EX",8,-0.00168918918918919
+"COMMOT","AD cortex","swap_receptor","VASC-INH",4,-0.00337837837837838
+"COMMOT","AD cortex","swap_receptor","VASC-MG",7,0.0115830115830116
+"COMMOT","AD cortex","swap_ligand","ASC-EX",15,-0.00720720720720721
+"COMMOT","AD cortex","swap_ligand","ASC-INH",10,-0.0135135135135135
+"COMMOT","AD cortex","swap_ligand","ASC-MG",5,0.0567567567567568
+"COMMOT","AD cortex","swap_ligand","ASC-ODC",2,-0.0337837837837838
+"COMMOT","AD cortex","swap_ligand","ASC-VASC",13,0
+"COMMOT","AD cortex","swap_ligand","EX-ASC",2,0
+"COMMOT","AD cortex","swap_ligand","EX-INH",4,-0.0472972972972973
+"COMMOT","AD cortex","swap_ligand","EX-ODC",4,-0.00337837837837838
+"COMMOT","AD cortex","swap_ligand","EX-VASC",11,0.00737100737100737
+"COMMOT","AD cortex","swap_ligand","INH-ASC",4,0.0168918918918919
+"COMMOT","AD cortex","swap_ligand","INH-EX",7,0.0675675675675676
+"COMMOT","AD cortex","swap_ligand","INH-ODC",3,0
+"COMMOT","AD cortex","swap_ligand","INH-VASC",7,-0.00965250965250965
+"COMMOT","AD cortex","swap_ligand","MG-ASC",2,0.027027027027027
+"COMMOT","AD cortex","swap_ligand","MG-EX",1,-0.0405405405405405
+"COMMOT","AD cortex","swap_ligand","MG-INH",1,0
+"COMMOT","AD cortex","swap_ligand","MG-VASC",3,0.0225225225225225
+"COMMOT","AD cortex","swap_ligand","ODC-EX",6,-0.00675675675675676
+"COMMOT","AD cortex","swap_ligand","ODC-INH",3,-0.0045045045045045
+"COMMOT","AD cortex","swap_ligand","ODC-VASC",1,-0.0135135135135135
+"COMMOT","AD cortex","swap_ligand","OPC-ASC",4,-0.0506756756756757
+"COMMOT","AD cortex","swap_ligand","OPC-EX",10,-0.00945945945945946
+"COMMOT","AD cortex","swap_ligand","OPC-INH",8,0.00844594594594595
+"COMMOT","AD cortex","swap_ligand","OPC-MG",2,-0.027027027027027
+"COMMOT","AD cortex","swap_ligand","OPC-ODC",1,-0.0135135135135135
+"COMMOT","AD cortex","swap_ligand","OPC-VASC",9,-0.00900900900900901
+"COMMOT","AD cortex","swap_ligand","VASC-ASC",5,-0.0378378378378378
+"COMMOT","AD cortex","swap_ligand","VASC-EX",8,-0.0152027027027027
+"COMMOT","AD cortex","swap_ligand","VASC-INH",4,-0.0439189189189189
+"COMMOT","AD cortex","swap_ligand","VASC-MG",7,0.00965250965250965
+"COMMOT","AD cortex","matched","ASC-EX",15,0
+"COMMOT","AD cortex","matched","ASC-INH",10,-0.00135135135135135
+"COMMOT","AD cortex","matched","ASC-MG",5,0.0405405405405405
+"COMMOT","AD cortex","matched","ASC-ODC",2,-0.0135135135135135
+"COMMOT","AD cortex","matched","ASC-VASC",13,0.00311850311850312
+"COMMOT","AD cortex","matched","EX-ASC",2,0.00675675675675676
+"COMMOT","AD cortex","matched","EX-INH",4,-0.0236486486486486
+"COMMOT","AD cortex","matched","EX-ODC",4,0
+"COMMOT","AD cortex","matched","EX-VASC",11,0.0085995085995086
+"COMMOT","AD cortex","matched","INH-ASC",4,0.0540540540540541
+"COMMOT","AD cortex","matched","INH-EX",7,0.0212355212355212
+"COMMOT","AD cortex","matched","INH-ODC",3,0
+"COMMOT","AD cortex","matched","INH-VASC",7,-0.00193050193050193
+"COMMOT","AD cortex","matched","MG-ASC",2,0.0202702702702703
+"COMMOT","AD cortex","matched","MG-EX",1,-0.0135135135135135
+"COMMOT","AD cortex","matched","MG-INH",1,0.027027027027027
+"COMMOT","AD cortex","matched","MG-VASC",3,0.0810810810810811
+"COMMOT","AD cortex","matched","ODC-EX",6,-0.0045045045045045
+"COMMOT","AD cortex","matched","ODC-INH",3,0
+"COMMOT","AD cortex","matched","ODC-VASC",1,0
+"COMMOT","AD cortex","matched","OPC-ASC",4,-0.027027027027027
+"COMMOT","AD cortex","matched","OPC-EX",10,-0.0202702702702703
+"COMMOT","AD cortex","matched","OPC-INH",8,0.0185810810810811
+"COMMOT","AD cortex","matched","OPC-MG",2,0.0135135135135135
+"COMMOT","AD cortex","matched","OPC-ODC",1,-0.027027027027027
+"COMMOT","AD cortex","matched","OPC-VASC",9,0.003003003003003
+"COMMOT","AD cortex","matched","VASC-ASC",5,-0.0243243243243243
+"COMMOT","AD cortex","matched","VASC-EX",8,-0.00168918918918919
+"COMMOT","AD cortex","matched","VASC-INH",4,-0.0506756756756757
+"COMMOT","AD cortex","matched","VASC-MG",7,0.027027027027027
+"COMMOT","AD cortex","homophilic","ASC-EX",1,-0.0225225225225225
+"COMMOT","AD cortex","homophilic","ASC-INH",1,0.036036036036036
+"COMMOT","AD cortex","homophilic","ASC-VASC",1,0.045045045045045
+"COMMOT","AD cortex","homophilic","EX-INH",3,0.00300300300300301
+"COMMOT","AD cortex","homophilic","EX-VASC",1,-0.00900900900900901
+"COMMOT","AD cortex","homophilic","INH-EX",3,0.0165165165165165
+"COMMOT","AD cortex","homophilic","INH-VASC",2,-0.00225225225225225
+"COMMOT","AD cortex","homophilic","OPC-EX",1,-0.018018018018018
+"COMMOT","AD cortex","homophilic","OPC-INH",1,-0.0225225225225225
+"COMMOT","AD cortex","homophilic","OPC-VASC",1,0
+"COMMOT","AD cortex","homophilic","VASC-EX",1,-0.0045045045045045
+"COMMOT","AD cortex","homophilic","VASC-INH",1,-0.027027027027027
+"COMMOT","AD cortex","homophilic","VASC-MG",1,0.0675675675675676

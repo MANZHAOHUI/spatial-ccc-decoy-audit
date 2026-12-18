@@ -1,0 +1,223 @@
+"method","dataset","scope","section","k","n_top","n_real","share_real","expected_share","n_cell_type_pairs_top"
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human2",10,10,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human2",20,20,1,0.05,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human2",50,50,4,0.08,0.142857142857143,15
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human3",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human3",20,20,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human3",50,50,5,0.1,0.142857142857143,15
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human4",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human4",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human4",50,50,7,0.14,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human5",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human5",20,20,0,0,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human5",50,50,4,0.08,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human6",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human6",20,20,0,0,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human6",50,50,4,0.08,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human7",10,10,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human7",20,20,1,0.05,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human7",50,50,4,0.08,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human8",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human8",20,20,0,0,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Dec_13_2021_Human8",50,50,10,0.2,0.142857142857143,14
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human1",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human1",20,20,1,0.05,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human1",50,50,6,0.12,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human2",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human2",20,20,0,0,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human2",50,50,4,0.08,0.142857142857143,15
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human3",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human3",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human3",50,50,5,0.1,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human4",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human4",20,20,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human4",50,50,6,0.12,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human5",10,10,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human5",20,20,2,0.1,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human5",50,50,7,0.14,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human7",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human7",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human7",50,50,6,0.12,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human8",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human8",20,20,0,0,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Dec_20_2021_Human8",50,50,4,0.08,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",20,20,0,0,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",50,50,4,0.08,0.142857142857143,16
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",20,20,1,0.05,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",50,50,7,0.14,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",20,20,2,0.1,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",50,50,6,0.12,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",20,20,0,0,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",50,50,7,0.14,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",50,50,5,0.1,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",10,10,0,0,0.142857142857143,4
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",20,20,1,0.05,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",50,50,8,0.16,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",20,20,1,0.05,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",50,50,3,0.06,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",20,20,0,0,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",50,50,5,0.1,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",10,10,0,0,0.142857142857143,7
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",20,20,0,0,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",50,50,2,0.04,0.142857142857143,15
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",20,20,2,0.1,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",50,50,3,0.06,0.142857142857143,16
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",20,20,1,0.05,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",50,50,8,0.16,0.142857142857143,16
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",10,10,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",50,50,7,0.14,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",10,10,0,0,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",20,20,0,0,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",50,50,2,0.04,0.142857142857143,14
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",10,10,1,0.1,0.142857142857143,4
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",20,20,1,0.05,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",50,50,5,0.1,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",20,20,2,0.1,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",50,50,6,0.12,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",20,20,2,0.1,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",50,50,7,0.14,0.142857142857143,10
+"CellChat v2","AD cortex","all tests","Oct_2021_2",10,10,0,0,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Oct_2021_2",20,20,2,0.1,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Oct_2021_2",50,50,7,0.14,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Oct_2021_3",10,10,1,0.1,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Oct_2021_3",20,20,3,0.15,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Oct_2021_3",50,50,4,0.08,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Oct_2021_4",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Oct_2021_4",20,20,2,0.1,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Oct_2021_4",50,50,5,0.1,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Oct_2021_5",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Oct_2021_5",20,20,1,0.05,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Oct_2021_5",50,50,8,0.16,0.142857142857143,13
+"CellChat v2","AD cortex","all tests","Oct_2021_6",10,10,1,0.1,0.142857142857143,4
+"CellChat v2","AD cortex","all tests","Oct_2021_6",20,20,3,0.15,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Oct_2021_6",50,50,6,0.12,0.142857142857143,12
+"CellChat v2","AD cortex","all tests","Oct_2021_7",10,10,1,0.1,0.142857142857143,5
+"CellChat v2","AD cortex","all tests","Oct_2021_7",20,20,2,0.1,0.142857142857143,8
+"CellChat v2","AD cortex","all tests","Oct_2021_7",50,50,7,0.14,0.142857142857143,11
+"CellChat v2","AD cortex","all tests","Oct_2021_8",10,10,0,0,0.142857142857143,6
+"CellChat v2","AD cortex","all tests","Oct_2021_8",20,20,1,0.05,0.142857142857143,9
+"CellChat v2","AD cortex","all tests","Oct_2021_8",50,50,5,0.1,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human2",10,10,2,0.2,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human2",20,20,3,0.15,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human2",50,50,10,0.2,0.142857142857143,15
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human3",10,10,0,0,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human3",20,20,2,0.1,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human3",50,50,6,0.12,0.142857142857143,15
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human4",10,10,0,0,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human4",20,20,1,0.05,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human4",50,50,6,0.12,0.142857142857143,11
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human5",10,10,0,0,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human5",20,20,1,0.05,0.142857142857143,11
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human5",50,50,6,0.12,0.142857142857143,16
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human6",10,10,1,0.1,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human6",20,20,2,0.1,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human6",50,50,6,0.12,0.142857142857143,15
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human7",10,10,1,0.1,0.142857142857143,4
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human7",20,20,2,0.1,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human7",50,50,6,0.12,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human8",10,10,1,0.1,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human8",20,20,2,0.1,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Dec_13_2021_Human8",50,50,4,0.08,0.142857142857143,15
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human1",10,10,3,0.3,0.142857142857143,4
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human1",20,20,4,0.2,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human1",50,50,8,0.16,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human2",10,10,2,0.2,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human2",20,20,4,0.2,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human2",50,50,12,0.24,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human3",10,10,2,0.2,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human3",20,20,5,0.25,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human3",50,50,8,0.16,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human4",10,10,1,0.1,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human4",20,20,3,0.15,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human4",50,50,7,0.14,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human5",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human5",20,20,3,0.15,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human5",50,50,7,0.14,0.142857142857143,11
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human7",10,10,0,0,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human7",20,20,4,0.2,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human7",50,50,9,0.18,0.142857142857143,14
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human8",10,10,1,0.1,0.142857142857143,3
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human8",20,20,2,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Dec_20_2021_Human8",50,50,7,0.14,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",10,10,0,0,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",20,20,0,0,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_1",50,50,3,0.06,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",10,10,1,0.1,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",20,20,1,0.05,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_10",50,50,6,0.12,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",20,20,3,0.15,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_11",50,50,10,0.2,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",10,10,3,0.3,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",20,20,4,0.2,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_12",50,50,6,0.12,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",20,20,2,0.1,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_13",50,50,7,0.14,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",10,10,1,0.1,0.142857142857143,4
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",20,20,2,0.1,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_14",50,50,8,0.16,0.142857142857143,14
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",10,10,0,0,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",20,20,0,0,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_15",50,50,5,0.1,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",10,10,0,0,0.142857142857143,4
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",20,20,1,0.05,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_16",50,50,8,0.16,0.142857142857143,11
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",10,10,2,0.2,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",20,20,5,0.25,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_2",50,50,8,0.16,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",20,20,3,0.15,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_3",50,50,6,0.12,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",10,10,0,0,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",20,20,2,0.1,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_4",50,50,6,0.12,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",10,10,1,0.1,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",20,20,2,0.1,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_5",50,50,10,0.2,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",10,10,2,0.2,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",20,20,4,0.2,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_6",50,50,8,0.16,0.142857142857143,13
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",10,10,0,0,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",20,20,2,0.1,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_7",50,50,8,0.16,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",20,20,1,0.05,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_8",50,50,7,0.14,0.142857142857143,16
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",10,10,0,0,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",20,20,4,0.2,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Nov_24_2021_VisiumHuman_9",50,50,10,0.2,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Oct_2021_2",10,10,1,0.1,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Oct_2021_2",20,20,3,0.15,0.142857142857143,10
+"COMMOT","AD cortex","all tests","Oct_2021_2",50,50,11,0.22,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Oct_2021_3",10,10,0,0,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Oct_2021_3",20,20,0,0,0.142857142857143,11
+"COMMOT","AD cortex","all tests","Oct_2021_3",50,50,4,0.08,0.142857142857143,17
+"COMMOT","AD cortex","all tests","Oct_2021_4",10,10,4,0.4,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Oct_2021_4",20,20,4,0.2,0.142857142857143,9
+"COMMOT","AD cortex","all tests","Oct_2021_4",50,50,7,0.14,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Oct_2021_5",10,10,2,0.2,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Oct_2021_5",20,20,4,0.2,0.142857142857143,7
+"COMMOT","AD cortex","all tests","Oct_2021_5",50,50,8,0.16,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Oct_2021_6",10,10,2,0.2,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Oct_2021_6",20,20,3,0.15,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Oct_2021_6",50,50,11,0.22,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Oct_2021_7",10,10,1,0.1,0.142857142857143,5
+"COMMOT","AD cortex","all tests","Oct_2021_7",20,20,1,0.05,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Oct_2021_7",50,50,6,0.12,0.142857142857143,12
+"COMMOT","AD cortex","all tests","Oct_2021_8",10,10,2,0.2,0.142857142857143,6
+"COMMOT","AD cortex","all tests","Oct_2021_8",20,20,2,0.1,0.142857142857143,8
+"COMMOT","AD cortex","all tests","Oct_2021_8",50,50,8,0.16,0.142857142857143,11

@@ -1,9 +1,15 @@
-"method","decoy_type","n_edges","win_rate_mean","n_cell_type_pairs","pairs_real_higher","pairs_decoy_higher","pairs_tied","sign_test_p","call_rate_real","call_rate_decoy"
-"CellChat v2 (spatial mode)","swap_ligand",162,0.529320987654321,30,7,7,16,1,0.144144144144144,0.105105105105105
-"CellChat v2 (spatial mode)","swap_receptor",162,0.498456790123457,30,6,3,21,0.5078125,0.144144144144144,0.114698031364698
-"CellChat v2 (spatial mode)","matched",162,0.557098765432099,30,6,3,21,0.5078125,0.144144144144144,0.123206539873207
-"CellChat v2 (spatial mode)","homophilic",18,0.425925925925926,13,2,4,7,0.6875,0.144144144144144,0.254504504504505
-"COMMOT","swap_ligand",162,0.487654320987654,30,11,10,9,1,0.0504504504504504,0.0507173840507174
-"COMMOT","swap_receptor",162,0.564814814814815,30,8,4,18,0.3876953125,0.0504504504504504,0.0497997997997998
-"COMMOT","matched",162,0.526234567901235,30,7,8,15,1,0.0504504504504504,0.0444611277944611
-"COMMOT","homophilic",18,0.435185185185185,13,3,5,5,0.7265625,0.0504504504504504,0.0680680680680681
+"dataset","method","decoy_type","n_edges","win_rate_mean","n_cell_type_pairs","pairs_real_higher","pairs_decoy_higher","pairs_tied","sign_test_p","call_rate_real","call_rate_decoy"
+"AD cortex (37 Visium sections)","CellChat v2 (spatial mode)","swap_ligand",162,0.529320987654321,30,7,7,16,1,0.144144144144144,0.105105105105105
+"AD cortex (37 Visium sections)","CellChat v2 (spatial mode)","swap_receptor",162,0.498456790123457,30,6,3,21,0.5078125,0.144144144144144,0.114698031364698
+"AD cortex (37 Visium sections)","CellChat v2 (spatial mode)","matched",162,0.557098765432099,30,6,3,21,0.5078125,0.144144144144144,0.123206539873207
+"AD cortex (37 Visium sections)","CellChat v2 (spatial mode)","homophilic",18,0.425925925925926,13,2,4,7,0.6875,0.144144144144144,0.254504504504505
+"AD cortex (37 Visium sections)","COMMOT","swap_ligand",162,0.487654320987654,30,11,10,9,1,0.0504504504504504,0.0507173840507174
+"AD cortex (37 Visium sections)","COMMOT","swap_receptor",162,0.564814814814815,30,8,4,18,0.3876953125,0.0504504504504504,0.0497997997997998
+"AD cortex (37 Visium sections)","COMMOT","matched",162,0.526234567901235,30,7,8,15,1,0.0504504504504504,0.0444611277944611
+"AD cortex (37 Visium sections)","COMMOT","homophilic",18,0.435185185185185,13,3,5,5,0.7265625,0.0504504504504504,0.0680680680680681
+"Breast cancer tutorial (1 Visium section)","CellChat v2 (spatial mode)","swap_ligand",761,0.580814717477004,17,5,2,10,0.453125,0.810775295663601,0.790927021696253
+"Breast cancer tutorial (1 Visium section)","CellChat v2 (spatial mode)","swap_receptor",761,0.587385019710907,17,6,1,10,0.125,0.810775295663601,0.806176084099869
+"Breast cancer tutorial (1 Visium section)","CellChat v2 (spatial mode)","matched",761,0.388414367060885,17,1,5,11,0.21875,0.810775295663601,0.571897570584373
+"Breast cancer tutorial (1 Visium section)","COMMOT","swap_ligand",761,0.568659658344284,17,4,1,12,0.375,0.574244415243101,0.527284681130835
+"Breast cancer tutorial (1 Visium section)","COMMOT","swap_receptor",761,0.518396846254928,17,4,1,12,0.375,0.574244415243101,0.584099868593955
+"Breast cancer tutorial (1 Visium section)","COMMOT","matched",761,0.63808585194919,17,8,1,8,0.0390625,0.574244415243101,0.369008535784636

@@ -5,6 +5,7 @@ Fig. 3,figures/Fig3.png|.pdf,scripts/15_figures_audit.R,results/15_figures/fig_c
 Fig. 4,figures/Fig4.png|.pdf,scripts/15_figures_audit.R,results/15_figures/fig_power.png|.pdf,results/15_figures/fig_power_data.csv; results/13_power/13_power_summary.csv
 Fig. 5,figures/Fig5.png|.pdf,scripts/18_main_figures.R,results/18_main_figures/fig_knockoff.png|.pdf,results/18_main_figures/fig_knockoff_data.csv; results/09_decoy_knockoff/09b_edges_*.csv
 Fig. 6,figures/Fig6.png|.pdf,scripts/20_fig_generality.R,results/20_fig_generality/fig_generality.png|.pdf,results/20_fig_generality/fig_generality_[a-h]_data.csv; results/16_stereoseq/; results/17_cellchat/; results/23_commot/
+Fig. 7,figures/Fig7.png|.pdf,scripts/30_fig_calls.R,results/30_fig_calls/fig_calls.png|.pdf,results/30_fig_calls/fig_calls_[a-f]_data.csv; results/29_call_level/; results/28_tutorial_ccc/
 Fig. S1,figures/FigS1.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS2_samples.png|.pdf,results/19_supp_figures/figS2a_data.csv; results/19_supp_figures/figS2b_data.csv
 Fig. S2,figures/FigS2.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS3_deconvolution.png|.pdf,results/19_supp_figures/figS3a_data.csv; results/19_supp_figures/figS3b_data.csv
 Fig. S3,figures/FigS3.png|.pdf,scripts/19_supp_figures.R,results/19_supp_figures/figS4_niche.png|.pdf,results/19_supp_figures/figS4a_data.csv; results/19_supp_figures/figS4b_data.csv

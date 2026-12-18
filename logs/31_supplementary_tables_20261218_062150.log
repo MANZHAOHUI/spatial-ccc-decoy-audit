@@ -1,0 +1,60 @@
+[06:21:50] Log file: <PROJ_DIR>/logs/31_supplementary_tables_20261218_062150.log
+[06:21:50] R version: R version 4.5.3 (2026-03-11)
+[06:21:50] writexl 2.0.1
+[06:21:50] Check passed: 39 Visium sections, 37 in the primary analysis
+[06:21:50] Check passed: donor identities exchanged in eight sections of one capture batch
+[06:21:50] Check passed: two excluded sections: one unverifiable identity, one with a median of 398 detected genes per spot
+[06:21:50] S1: 39 rows x 14 columns
+[06:21:50] Check passed: stMLnet prior: 42 sender-receiver pairs, 30 with edges, 180 edges
+[06:21:50] Check passed: CollecTRI sensitivity network: 25 pairs with edges, 164 edges
+[06:21:50] S2: 84 rows x 8 columns
+[06:21:50] Check passed: 180 edges: 97 secreted, 83 contact-dependent
+[06:21:50] Check passed: 18 homophilic edges
+[06:21:50] S3: 180 rows x 8 columns
+[06:21:50] Check passed: audit decoys: six per edge, 1,080 rows
+[06:21:50] S4: 1080 rows x 9 columns
+[06:21:50] Check passed: tutorial data: 767 real pairs and 4,602 decoys
+[06:21:50] S5: 5369 rows x 6 columns
+[06:21:50] Check passed: inference decoys: 40 per edge, 7,200 rows
+[06:21:50] S6: 7200 rows x 9 columns
+[06:21:50] Check passed: Stereo-seq: 12 sections, 398,741 nuclei, 289,106 assigned
+[06:21:50] S7: 12 rows x 13 columns
+[06:21:50] S8: 32 rows x 4 columns
+[06:21:50] Check passed: AD cortex, 1/d kernel: median rho with ligand-swapped decoys 0.996
+[06:21:50] Check passed: AD cortex, receptor-positive spots: 0.85
+[06:21:50] Check passed: Stereo-seq, receptor-positive cells: 0.61
+[06:21:50] S9: 62 rows x 9 columns
+[06:21:50] Check passed: AD cortex: 53% of receiving spots without ligand at lambda = 100 um, 81% at 50 um
+[06:21:50] S10: 78 rows x 7 columns
+[06:21:50] Check passed: AD cortex, 1/d kernel: real forest better in 14, 18 and 10 of 26 cell-type pairs
+[06:21:50] Check passed: tutorial data: 7, 7 and 11 of 17 cell-type pairs
+[06:21:50] S11: 15 rows x 9 columns
+[06:21:50] Check passed: composition alone better than the real pairs in 24 of 26 cell-type pairs
+[06:21:50] S12: 7 rows x 7 columns
+[06:21:50] Check passed: AD cortex, 10% injected: 23 of 26 cell-type pairs for all three decoy types
+[06:21:50] S13: 42 rows x 11 columns
+[06:21:50] Check passed: real pair ranks first for 5, 8, 4, 4 and 4 edges (pooled, control, early AD, late-stage AD, DSAD)
+[06:21:50] Check passed: one edge selected in the pooled sections and in controls, none in a disease group
+[06:21:50] Check passed: 174 edges scored in early AD
+[06:21:50] Check passed: Visium detection rates found for every edge
+[06:21:50] Check passed: script 29 reproduces the selections of script 09 for every edge and unit
+[06:21:50] Check passed: no edge selected in any unit with a detection floor of 1%, 2% or 5%
+[06:21:50] S14: 894 rows x 20 columns
+[06:21:50] Check passed: t = 3 on 30% of targets: real pair first for 79% of edges
+[06:21:50] S15: 7 rows x 8 columns
+[06:21:50] Check passed: significant calls for real pairs: 14.4% (CellChat v2) and 5.0% (COMMOT)
+[06:21:50] S16: 14 rows x 12 columns
+[06:21:50] Check passed: CellChat v2 (spatial mode): edges in which the real pair is called more / less often than its decoys = 61 / 91
+[06:21:50] Check passed: COMMOT: edges in which the real pair is called more / less often than its decoys = 65 / 95
+[06:21:50] Check passed: tutorial: 761 edges for each method
+[06:21:50] S17: 1882 rows x 12 columns
+[06:21:50] Check passed: call tests: four method-dataset rows against all decoys; AD edge counts 61 and 65
+[06:21:50] S18: 18 rows x 19 columns
+[06:21:50] S19: 30 rows x 11 columns
+[06:21:50] S20: 54 rows x 6 columns
+[06:21:50] Check passed: gene specificity: four pair types
+[06:21:50] S21: 4 rows x 5 columns
+[06:21:50] Check passed: 21 tables, S1 to S21
+[06:21:50] Written: <PROJ_DIR>/tables/Additional_file_2_Tables_S1-S21.xlsx
+[06:21:50] Written: <PROJ_DIR>/TABLE_MAP.csv
+[06:21:50] Done.
