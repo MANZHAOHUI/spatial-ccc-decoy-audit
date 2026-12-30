@@ -133,7 +133,7 @@
 "CellChat v2","AD cortex","homophilic","VASC-INH",1,-0.045045045045045
 "CellChat v2","AD cortex","homophilic","VASC-MG",1,0.0540540540540541
 "COMMOT","AD cortex","all decoys","ASC-EX",16,-0.00788288288288288
-"COMMOT","AD cortex","all decoys","ASC-INH",11,3.39244395674868e-18
+"COMMOT","AD cortex","all decoys","ASC-INH",11,0
 "COMMOT","AD cortex","all decoys","ASC-MG",5,0.0297297297297297
 "COMMOT","AD cortex","all decoys","ASC-ODC",2,-0.0292792792792793
 "COMMOT","AD cortex","all decoys","ASC-VASC",14,0.00386100386100387
@@ -338,7 +338,7 @@
 "COMMOT","Breast cancer tutorial","all decoys","Endothelial-Epithelial",11,0.242424242424242
 "COMMOT","Breast cancer tutorial","all decoys","Endothelial-Malignant",68,0.115196078431373
 "COMMOT","Breast cancer tutorial","all decoys","Epithelial-Macrophage",2,-0.166666666666667
-"COMMOT","Breast cancer tutorial","all decoys","Epithelial-Malignant",15,7.39413834944309e-18
+"COMMOT","Breast cancer tutorial","all decoys","Epithelial-Malignant",15,0
 "COMMOT","Breast cancer tutorial","all decoys","Epithelial-Stroma",14,-0.0833333333333333
 "COMMOT","Breast cancer tutorial","all decoys","Macrophage-Stroma",79,0.137130801687764
 "COMMOT","Breast cancer tutorial","all decoys","Macrophage-Tcell",58,-0.0517241379310345

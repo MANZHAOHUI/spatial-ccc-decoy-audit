@@ -8,8 +8,8 @@ authors:
     given-names: Zhaohui
     orcid: "https://orcid.org/0000-0003-2537-1425"
     affiliation: "CapitalBio Technology Co., Ltd."
-version: "1.1.1"
-date-released: "2026-12-18"
+version: "1.1.2"
+date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/MANZHAOHUI/spatial-ccc-decoy-audit"
 keywords:

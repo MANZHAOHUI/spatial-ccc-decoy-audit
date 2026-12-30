@@ -82,13 +82,20 @@ for (x in NET) {
 # =============================================================================
 log_msg("==== (1) Significance calls ====")
 DEC_SETS <- c("all decoys", "swap_receptor", "swap_ligand", "matched", "homophilic")
+# Call rates are fractions with small denominators, so a difference that is exactly zero can come out as about 1e-18 in floating point and be
+# counted as a sign. Such differences are set to zero before signs are counted; real non-zero differences are far above the tolerance.
+ZERO_TOL <- 1e-9
+snap0 <- function(v) {
+  v[abs(v) < ZERO_TOL] <- 0
+  v
+}
 edge_diff <- function(x, decoys) {
   y <- if (decoys == "all decoys") x else x[x$dtype %in% c("real", decoys) & x$edge %in% x$edge[x$dtype == decoys], ]
   if (nrow(y) == 0) return(NULL)
   pe <- aggregate(sig ~ edge + sender + receiver + I(dtype == "real"), y, mean)
   names(pe)[4] <- "is_real"
   w <- reshape(pe, idvar = c("edge", "sender", "receiver"), timevar = "is_real", direction = "wide")
-  w$diff <- w$sig.TRUE - w$sig.FALSE
+  w$diff <- snap0(w$sig.TRUE - w$sig.FALSE)
   w$cp <- paste(w$sender, w$receiver, sep = "-")
   w
 }
@@ -98,7 +105,7 @@ call_tests <- do.call(rbind, lapply(NET, function(x) {
     w <- edge_diff(x, ds)
     if (is.null(w)) return(NULL)
     e_pos <- sum(w$diff > 0); e_neg <- sum(w$diff < 0)
-    cpd <- tapply(w$diff, w$cp, mean)
+    cpd <- snap0(tapply(w$diff, w$cp, mean))
     c_pos <- sum(cpd > 0); c_neg <- sum(cpd < 0)
     out <- data.frame(method = x$method[1], dataset = x$dataset[1], decoys = ds, n_sections = length(unique(x$section)), n_edges = nrow(w),
                       call_rate_real = unname(rates["real"]), call_rate_swap_ligand = unname(rates["swap_ligand"]),
@@ -118,7 +125,7 @@ cp_diff <- do.call(rbind, lapply(NET, function(x) {
   do.call(rbind, lapply(DEC_SETS, function(ds) {
     w <- edge_diff(x, ds)
     if (is.null(w)) return(NULL)
-    cpd <- tapply(w$diff, w$cp, mean)
+    cpd <- snap0(tapply(w$diff, w$cp, mean))
     data.frame(method = x$method[1], dataset = x$dataset[1], decoys = ds, cell_type_pair = names(cpd), n_edges = as.integer(table(w$cp)[names(cpd)]),
                real_minus_decoy_call_rate = unname(cpd), stringsAsFactors = FALSE)
   }))
