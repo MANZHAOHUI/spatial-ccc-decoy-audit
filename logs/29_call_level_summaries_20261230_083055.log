@@ -1,0 +1,115 @@
+[08:30:55] Log file: <PROJ_DIR>/logs/29_call_level_summaries_20261230_083055.log
+[08:30:55] R version: R version 4.5.3 (2026-03-11)
+[08:30:56] Check passed: CellChat v2, AD cortex: every edge has its real pair and six decoys in every section (37 sections, 180 edges)
+[08:30:56] Check passed: COMMOT, AD cortex: every edge has its real pair and six decoys in every section (37 sections, 180 edges)
+[08:30:56] Check passed: CellChat v2, Breast cancer tutorial: every edge has its real pair and six decoys in every section (1 sections, 761 edges)
+[08:30:56] Check passed: COMMOT, Breast cancer tutorial: every edge has its real pair and six decoys in every section (1 sections, 761 edges)
+[08:30:56] ==== (1) Significance calls ====
+[08:30:56] CellChat v2, AD cortex, real against all decoys: edges real called more often 61, less often 91 (p = 0.0184); cell-type pairs 14 vs 14, tied 2 of 30 (p = 1); matched rates 14.41% vs 12.84%, difference 1.58 points (95% interval over edges 0.26 to 2.98, over cell-type pairs 0.36 to 2.92); donors 26 vs 11, tied 0
+[08:30:57] CellChat v2, AD cortex, real against swap_receptor: edges real called more often 55, less often 49 (p = 0.624); cell-type pairs 13 vs 10, tied 7 of 30 (p = 0.678); matched rates 13.21% vs 11.47%, difference 1.74 points (95% interval over edges -0.49 to 4.1, over cell-type pairs -0.7 to 4.79); donors 27 vs 10, tied 0
+[08:30:57] CellChat v2, AD cortex, real against swap_ligand: edges real called more often 61, less often 57 (p = 0.783); cell-type pairs 13 vs 13, tied 4 of 30 (p = 1); matched rates 13.21% vs 10.51%, difference 2.7 points (95% interval over edges 0.29 to 5.27, over cell-type pairs -0.31 to 5.67); donors 30 vs 7, tied 0
+[08:30:57] CellChat v2, AD cortex, real against matched: edges real called more often 55, less often 48 (p = 0.555); cell-type pairs 18 vs 8, tied 4 of 30 (p = 0.0755); matched rates 13.21% vs 12.32%, difference 0.89 points (95% interval over edges -0.36 to 2.14, over cell-type pairs -0.17 to 2.07); donors 23 vs 12, tied 2
+[08:30:58] CellChat v2, AD cortex, real against homophilic: edges real called more often 6, less often 10 (p = 0.454); cell-type pairs 4 vs 9, tied 0 of 13 (p = 0.267); matched rates 25.23% vs 25.45%, difference -0.23 points (95% interval over edges -3.18 to 2.95, over cell-type pairs -2.72 to 3.31); donors 17 vs 20, tied 0
+[08:30:58] COMMOT, AD cortex, real against all decoys: edges real called more often 65, less often 95 (p = 0.0216); cell-type pairs 10 vs 19, tied 1 of 30 (p = 0.136); matched rates 5.05% vs 5.03%, difference 0.02 points (95% interval over edges -0.55 to 0.59, over cell-type pairs -0.65 to 0.72); donors 15 vs 21, tied 1
+[08:30:59] COMMOT, AD cortex, real against swap_receptor: edges real called more often 52, less often 66 (p = 0.231); cell-type pairs 9 vs 17, tied 4 of 30 (p = 0.169); matched rates 4.79% vs 4.98%, difference -0.19 points (95% interval over edges -0.88 to 0.51, over cell-type pairs -0.88 to 0.55); donors 15 vs 21, tied 1
+[08:30:59] COMMOT, AD cortex, real against swap_ligand: edges real called more often 48, less often 80 (p = 0.00593); cell-type pairs 8 vs 18, tied 4 of 30 (p = 0.0755); matched rates 4.79% vs 5.07%, difference -0.28 points (95% interval over edges -1.05 to 0.48, over cell-type pairs -1.11 to 0.68); donors 16 vs 18, tied 3
+[08:30:59] COMMOT, AD cortex, real against matched: edges real called more often 68, less often 59 (p = 0.478); cell-type pairs 13 vs 12, tied 5 of 30 (p = 1); matched rates 4.79% vs 4.45%, difference 0.34 points (95% interval over edges -0.36 to 1.04, over cell-type pairs -0.38 to 1.12); donors 17 vs 15, tied 5
+[08:31:00] COMMOT, AD cortex, real against homophilic: edges real called more often 6, less often 9 (p = 0.607); cell-type pairs 5 vs 7, tied 1 of 13 (p = 0.774); matched rates 7.36% vs 6.81%, difference 0.55 points (95% interval over edges -1.05 to 2.18, over cell-type pairs -0.65 to 1.78); donors 11 vs 22, tied 4
+[08:31:00] CellChat v2, Breast cancer tutorial, real against all decoys: edges real called more often 413, less often 131 (p = 5.28e-35); cell-type pairs 14 vs 2, tied 1 of 17 (p = 0.00418); matched rates 81.08% vs 72.3%, difference 8.78 points (95% interval over edges 6.72 to 10.84, over cell-type pairs 5.08 to 11.06)
+[08:31:01] CellChat v2, Breast cancer tutorial, real against swap_receptor: edges real called more often 167, less often 108 (p = 0.000449); cell-type pairs 8 vs 6, tied 3 of 17 (p = 0.791); matched rates 81.08% vs 80.62%, difference 0.46 points (95% interval over edges -2.63 to 3.61, over cell-type pairs -4.49 to 4.38)
+[08:31:01] CellChat v2, Breast cancer tutorial, real against swap_ligand: edges real called more often 113, less often 73 (p = 0.00412); cell-type pairs 7 vs 4, tied 6 of 17 (p = 0.549); matched rates 81.08% vs 79.09%, difference 1.97 points (95% interval over edges -0.39 to 4.34, over cell-type pairs 0.16 to 3.35)
+[08:31:02] CellChat v2, Breast cancer tutorial, real against matched: edges real called more often 297, less often 29 (p = 3.88e-57); cell-type pairs 14 vs 1, tied 2 of 17 (p = 0.000977); matched rates 81.08% vs 57.19%, difference 23.87 points (95% interval over edges 21.09 to 26.78, over cell-type pairs 14.69 to 31.69)
+[08:31:02] COMMOT, Breast cancer tutorial, real against all decoys: edges real called more often 375, less often 265 (p = 1.57e-05); cell-type pairs 10 vs 5, tied 2 of 17 (p = 0.302); matched rates 57.42% vs 49.34%, difference 8.08 points (95% interval over edges 5.32 to 10.84, over cell-type pairs 2.75 to 11.9)
+[08:31:02] COMMOT, Breast cancer tutorial, real against swap_receptor: edges real called more often 185, less often 185 (p = 1); cell-type pairs 6 vs 8, tied 3 of 17 (p = 0.791); matched rates 57.42% vs 58.41%, difference -0.99 points (95% interval over edges -4.53 to 2.56, over cell-type pairs -5.43 to 2.76)
+[08:31:03] COMMOT, Breast cancer tutorial, real against swap_ligand: edges real called more often 199, less often 141 (p = 0.00195); cell-type pairs 6 vs 7, tied 4 of 17 (p = 1); matched rates 57.42% vs 52.73%, difference 4.73 points (95% interval over edges 1.45 to 8.15, over cell-type pairs -1.68 to 10.68)
+[08:31:03] COMMOT, Breast cancer tutorial, real against matched: edges real called more often 290, less often 90 (p = 1.23e-25); cell-type pairs 13 vs 3, tied 1 of 17 (p = 0.0213); matched rates 57.42% vs 36.9%, difference 20.52 points (95% interval over edges 17.08 to 23.98, over cell-type pairs 13.44 to 26)
+[08:31:04] Check passed: AD cortex edge counts reproduce the published 61/91 (CellChat v2) and 65/95 (COMMOT)
+[08:31:04] Check passed: AD cortex call rates of real pairs reproduce 14.4% and 5.0%
+[08:31:04] ==== (2) Top-ranked tests ====
+[08:31:04] CellChat v2, AD cortex, all tests, top 10: real share 0.011 (expected 0.143; cell-type pairs in the top 6.1; 37 sections; below/above expected 37/0; 4 real entries against 52.9 expected, 45 distinct tests, label exchange within edges p = 0.0245)
+[08:31:04] CellChat v2, AD cortex, all tests, top 20: real share 0.05 (expected 0.143; cell-type pairs in the top 9.2; 37 sections; below/above expected 35/2; 37 real entries against 105.7 expected, 92 distinct tests, label exchange within edges p = 0.0573)
+[08:31:04] CellChat v2, AD cortex, all tests, top 50: real share 0.11 (expected 0.143; cell-type pairs in the top 12.6; 37 sections; below/above expected 33/4; 203 real entries against 264.3 expected, 229 distinct tests, label exchange within edges p = 0.29)
+[08:31:04] CellChat v2, AD cortex, significant tests, top 10: real share 0.059 (expected 0.143; cell-type pairs in the top 5.6; 37 sections; below/above expected 31/6; 22 real entries against 52.9 expected, 61 distinct tests, label exchange within edges p = 0.153)
+[08:31:04] CellChat v2, AD cortex, significant tests, top 20: real share 0.097 (expected 0.143; cell-type pairs in the top 8.1; 37 sections; below/above expected 28/9; 72 real entries against 105.9 expected, 126 distinct tests, label exchange within edges p = 0.289)
+[08:31:04] CellChat v2, AD cortex, significant tests, top 50: real share 0.155 (expected 0.143; cell-type pairs in the top 10.9; 33 sections; below/above expected 17/16; 256 real entries against 235.9 expected, 253 distinct tests, label exchange within edges p = 0.631)
+[08:31:04] COMMOT, AD cortex, all tests, top 10: real share 0.111 (expected 0.143; cell-type pairs in the top 5.7; 37 sections; below/above expected 26/11; 41 real entries against 52.9 expected, 141 distinct tests, label exchange within edges p = 0.488)
+[08:31:04] COMMOT, AD cortex, all tests, top 20: real share 0.123 (expected 0.143; cell-type pairs in the top 8.6; 37 sections; below/above expected 20/17; 91 real entries against 105.7 expected, 220 distinct tests, label exchange within edges p = 0.55)
+[08:31:04] COMMOT, AD cortex, all tests, top 50: real share 0.148 (expected 0.143; cell-type pairs in the top 13.3; 37 sections; below/above expected 20/17; 273 real entries against 264.3 expected, 385 distinct tests, label exchange within edges p = 0.8)
+[08:31:04] COMMOT, AD cortex, significant tests, top 10: real share 0.146 (expected 0.143; cell-type pairs in the top 5.9; 37 sections; below/above expected 18/19; 54 real entries against 52.9 expected, 232 distinct tests, label exchange within edges p = 0.92)
+[08:31:04] COMMOT, AD cortex, significant tests, top 20: real share 0.162 (expected 0.143; cell-type pairs in the top 9.1; 37 sections; below/above expected 12/25; 120 real entries against 105.7 expected, 407 distinct tests, label exchange within edges p = 0.252)
+[08:31:04] COMMOT, AD cortex, significant tests, top 50: real share 0.146 (expected 0.143; cell-type pairs in the top 12.7; 17 sections; below/above expected 9/8; 124 real entries against 121.4 expected, 437 distinct tests, label exchange within edges p = 0.859)
+[08:31:04] CellChat v2, Breast cancer tutorial, all tests, top 10: real share 0.1 (expected 0.143; cell-type pairs in the top 3; 1 sections; below/above expected 1/0; 1 real entries against 1.4 expected, 10 distinct tests, label exchange within edges p = 1)
+[08:31:04] CellChat v2, Breast cancer tutorial, all tests, top 20: real share 0.15 (expected 0.143; cell-type pairs in the top 5; 1 sections; below/above expected 0/1; 3 real entries against 2.9 expected, 20 distinct tests, label exchange within edges p = 1)
+[08:31:04] CellChat v2, Breast cancer tutorial, all tests, top 50: real share 0.22 (expected 0.143; cell-type pairs in the top 6; 1 sections; below/above expected 0/1; 11 real entries against 7.1 expected, 50 distinct tests, label exchange within edges p = 0.133)
+[08:31:04] CellChat v2, Breast cancer tutorial, significant tests, top 10: real share 0.1 (expected 0.143; cell-type pairs in the top 3; 1 sections; below/above expected 1/0; 1 real entries against 1.4 expected, 10 distinct tests, label exchange within edges p = 1)
+[08:31:04] CellChat v2, Breast cancer tutorial, significant tests, top 20: real share 0.2 (expected 0.143; cell-type pairs in the top 5; 1 sections; below/above expected 0/1; 4 real entries against 2.9 expected, 20 distinct tests, label exchange within edges p = 0.607)
+[08:31:04] CellChat v2, Breast cancer tutorial, significant tests, top 50: real share 0.24 (expected 0.143; cell-type pairs in the top 7; 1 sections; below/above expected 0/1; 12 real entries against 7.1 expected, 50 distinct tests, label exchange within edges p = 0.0627)
+[08:31:04] COMMOT, Breast cancer tutorial, all tests, top 10: real share 0.4 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 4 real entries against 1.4 expected, 10 distinct tests, label exchange within edges p = 0.0605)
+[08:31:04] COMMOT, Breast cancer tutorial, all tests, top 20: real share 0.55 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 11 real entries against 2.9 expected, 20 distinct tests, label exchange within edges p = 1.04e-05)
+[08:31:04] COMMOT, Breast cancer tutorial, all tests, top 50: real share 0.3 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 15 real entries against 7.1 expected, 50 distinct tests, label exchange within edges p = 0.00383)
+[08:31:04] COMMOT, Breast cancer tutorial, significant tests, top 10: real share 0.4 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 4 real entries against 1.4 expected, 10 distinct tests, label exchange within edges p = 0.0605)
+[08:31:04] COMMOT, Breast cancer tutorial, significant tests, top 20: real share 0.55 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 11 real entries against 2.9 expected, 20 distinct tests, label exchange within edges p = 1.04e-05)
+[08:31:04] COMMOT, Breast cancer tutorial, significant tests, top 50: real share 0.3 (expected 0.143; cell-type pairs in the top 1; 1 sections; below/above expected 0/1; 15 real entries against 7.1 expected, 50 distinct tests, label exchange within edges p = 0.00383)
+[08:31:05]   AD cortex without homophilic edges, CellChat v2, top 10: real share 0.011 (expected 0.143)
+[08:31:05]   AD cortex without homophilic edges, COMMOT, top 10: real share 0.111 (expected 0.143)
+[08:31:05]   AD cortex without homophilic edges, CellChat v2, top 20: real share 0.061 (expected 0.143)
+[08:31:05]   AD cortex without homophilic edges, COMMOT, top 20: real share 0.123 (expected 0.143)
+[08:31:05]   AD cortex without homophilic edges, CellChat v2, top 50: real share 0.133 (expected 0.143)
+[08:31:05]   AD cortex without homophilic edges, COMMOT, top 50: real share 0.148 (expected 0.143)
+[08:31:05]   top 10, CellChat v2, AD cortex, homophilic: 0.041 of top-ranked tests (0.086 of all tests)
+[08:31:05]   top 10, CellChat v2, AD cortex, matched: 0.162 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, CellChat v2, AD cortex, real: 0.011 of top-ranked tests (0.143 of all tests)
+[08:31:05]   top 10, CellChat v2, AD cortex, swap_ligand: 0.23 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, CellChat v2, AD cortex, swap_receptor: 0.557 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, COMMOT, AD cortex, homophilic: 0 of top-ranked tests (0.086 of all tests)
+[08:31:05]   top 10, COMMOT, AD cortex, matched: 0.235 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, COMMOT, AD cortex, real: 0.111 of top-ranked tests (0.143 of all tests)
+[08:31:05]   top 10, COMMOT, AD cortex, swap_ligand: 0.219 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, COMMOT, AD cortex, swap_receptor: 0.435 of top-ranked tests (0.257 of all tests)
+[08:31:05]   top 10, CellChat v2, Breast cancer tutorial, matched: 0.3 of top-ranked tests (0.286 of all tests)
+[08:31:05]   top 10, CellChat v2, Breast cancer tutorial, real: 0.1 of top-ranked tests (0.143 of all tests)
+[08:31:05]   top 10, CellChat v2, Breast cancer tutorial, swap_ligand: 0.4 of top-ranked tests (0.286 of all tests)
+[08:31:05]   top 10, CellChat v2, Breast cancer tutorial, swap_receptor: 0.2 of top-ranked tests (0.286 of all tests)
+[08:31:05]   top 10, COMMOT, Breast cancer tutorial, matched: 0.1 of top-ranked tests (0.286 of all tests)
+[08:31:05]   top 10, COMMOT, Breast cancer tutorial, real: 0.4 of top-ranked tests (0.143 of all tests)
+[08:31:05]   top 10, COMMOT, Breast cancer tutorial, swap_ligand: 0.4 of top-ranked tests (0.286 of all tests)
+[08:31:05]   top 10, COMMOT, Breast cancer tutorial, swap_receptor: 0.1 of top-ranked tests (0.286 of all tests)
+[08:31:05] ==== (3) Detection floor ====
+[08:31:05] Check passed: All 37 sections: every edge has its Visium detection rate
+[08:31:05] Check passed: All 37 sections: filter reproduces the selections of script 09c
+[08:31:05] Check passed: Control: every edge has its Visium detection rate
+[08:31:05] Check passed: Control: filter reproduces the selections of script 09c
+[08:31:05] Check passed: Early AD: every edge has its Visium detection rate
+[08:31:05] Check passed: Early AD: filter reproduces the selections of script 09c
+[08:31:05] Check passed: Late-stage AD: every edge has its Visium detection rate
+[08:31:05] Check passed: Late-stage AD: filter reproduces the selections of script 09c
+[08:31:05] Check passed: DSAD: every edge has its Visium detection rate
+[08:31:05] Check passed: DSAD: filter reproduces the selections of script 09c
+[08:31:05]   All 37 sections, floor 0: 180 edges, 2 real first, 0 selected
+[08:31:05]   All 37 sections, floor 0.01: 162 edges, 0 real first, 0 selected
+[08:31:05]   All 37 sections, floor 0.02: 135 edges, 0 real first, 0 selected
+[08:31:05]   All 37 sections, floor 0.05: 104 edges, 0 real first, 0 selected
+[08:31:05]   Control, floor 0: 180 edges, 6 real first, 0 selected
+[08:31:05]   Control, floor 0.01: 162 edges, 4 real first, 0 selected
+[08:31:05]   Control, floor 0.02: 135 edges, 3 real first, 0 selected
+[08:31:05]   Control, floor 0.05: 104 edges, 2 real first, 0 selected
+[08:31:05]   Early AD, floor 0: 174 edges, 1 real first, 0 selected
+[08:31:05]   Early AD, floor 0.01: 162 edges, 1 real first, 0 selected
+[08:31:05]   Early AD, floor 0.02: 135 edges, 1 real first, 0 selected
+[08:31:05]   Early AD, floor 0.05: 104 edges, 1 real first, 0 selected
+[08:31:05]   Late-stage AD, floor 0: 180 edges, 3 real first, 0 selected
+[08:31:05]   Late-stage AD, floor 0.01: 162 edges, 3 real first, 0 selected
+[08:31:05]   Late-stage AD, floor 0.02: 135 edges, 3 real first, 0 selected
+[08:31:05]   Late-stage AD, floor 0.05: 104 edges, 2 real first, 0 selected
+[08:31:05]   DSAD, floor 0: 180 edges, 1 real first, 0 selected
+[08:31:05]   DSAD, floor 0.01: 162 edges, 0 real first, 0 selected
+[08:31:05]   DSAD, floor 0.02: 135 edges, 0 real first, 0 selected
+[08:31:05]   DSAD, floor 0.05: 104 edges, 0 real first, 0 selected
+[08:31:05] Check passed: no edge is selected in any unit without a detection floor
+[08:31:05] Check passed: no edge is selected in any unit with a detection floor of 1%, 2% or 5%
+[08:31:05] ==== (4) Gene diversity ====
+[08:31:05]   real pairs: 162 edges, 65 distinct genes (35 ligand side, 30 receptor side)
+[08:31:05]   first ligand-swapped decoys: 162 edges, 120 distinct genes (93 ligand side, 30 receptor side)
+[08:31:05]   first expression-matched decoys: 162 edges, 292 distinct genes (153 ligand side, 144 receptor side)
+[08:31:05] Result tables written to <PROJ_DIR>/results/29_call_level
+[08:31:05] Done.

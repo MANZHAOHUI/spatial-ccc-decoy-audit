@@ -4,7 +4,7 @@
 # Purpose: assemble the supplementary tables of the article (Additional file 2, Tables S1-S21) from the
 #          result tables written by scripts 02-29. No new analysis is done: every value is copied from a
 #          result table, and the script stops if a count stated in the article is not reproduced.
-# Input:  PROJ_DIR/results/ (csv files of scripts 02, 02d, 07, 09b, 12-14, 16, 17, 19, 21-26, 28 and 29; run after 28-30).
+# Input:  PROJ_DIR/results/ (csv files of scripts 02, 02d, 07, 09c, 12-14, 16, 17, 19, 21-26, 28, 29 and 29b; run after 28-30).
 # Output: PROJ_DIR/tables/Table_S01 ... Table_S21 (csv, one per table),
 #         PROJ_DIR/tables/Additional_file_2_Tables_S1-S21.xlsx (one sheet per table plus a contents sheet),
 #         PROJ_DIR/TABLE_MAP.csv (table -> source files); log.
@@ -103,23 +103,23 @@ add_table("S1", "Visium sections of GSE233208 and sample curation",
 n <- rd("07_network", "07_network_size.csv")
 st <- n[n$prior == "stMLnet_TFTG", ]
 check(nrow(st) == 42 && sum(st$LR) == 180 && sum(st$LR > 0) == 30, "stMLnet prior: 42 sender-receiver pairs, 30 with edges, 180 edges")
-cl <- n[n$prior == "CollecTRI", ]
-check(sum(cl$LR) == 164 && sum(cl$LR > 0) == 25, "CollecTRI sensitivity network: 25 pairs with edges, 164 edges")
-names(n) <- c("tf_target_prior", "cell_type_pair", "sender", "receiver", "n_ligand_receptor_edges", "n_receptors", "n_transcription_factors", "n_targets")
+n <- st[, names(st) != "prior"]
+names(n) <- c("cell_type_pair", "sender", "receiver", "n_ligand_receptor_edges", "n_receptors", "n_transcription_factors", "n_targets")
 add_table("S2", "Size of the multilayer network for every sender-receiver cell-type pair",
-          "tf_target_prior: stMLnet_TFTG (primary network) or CollecTRI (sensitivity network). Counts are ligand-receptor edges, receptors, transcription factors and downstream targets connected by stMLnet's network module.",
+          "Counts are ligand-receptor edges, receptors, transcription factors and downstream targets connected by stMLnet's network module.",
           n, "results/07_network/07_network_size.csv")
 
 # ---- Table S3: the 180 edges ----------------------------------------------------
-e <- rd("09_decoy_knockoff", "09b_edges_all.csv")
+e <- rd("09_decoy_knockoff", "09c_edges_all.csv")
 check(nrow(e) == 180 && sum(e$class == "secreted") == 97 && sum(e$class == "contact") == 83, "180 edges: 97 secreted, 83 contact-dependent")
 check(sum(e$ligand == e$receptor) == 18, "18 homophilic edges")
-t3 <- e[order(e$receiver, e$sender, e$ligand, e$receptor), c("edge", "sender", "ligand", "receptor", "receiver", "class", "n_tg")]
+t3 <- e[order(e$receiver, e$sender, e$ligand, e$receptor), c("edge", "sender", "ligand", "receptor", "receiver", "class", "incl_n_tg", "n_tg")]
 t3$homophilic <- t3$ligand == t3$receptor
-names(t3)[names(t3) == "n_tg"] <- "n_downstream_targets"
+names(t3)[names(t3) == "incl_n_tg"] <- "n_downstream_targets"
+names(t3)[names(t3) == "n_tg"] <- "n_targets_scored"
 add_table("S3", "The 180 ligand-receptor edges of the AD cortex network",
-          "class: secreted (includes extracellular-matrix pairs) or contact-dependent. n_downstream_targets: targets used to score the edge in the decoy-calibrated inference. homophilic: ligand and receptor are the same gene. Cell types: ASC astrocytes, EX excitatory neurons, INH inhibitory neurons, MG microglia, ODC oligodendrocytes, OPC oligodendrocyte precursors, VASC vascular cells.",
-          t3, "results/09_decoy_knockoff/09b_edges_all.csv")
+          "class: secreted (includes extracellular-matrix pairs) or contact-dependent. n_downstream_targets: targets downstream of the receptor that are detected in the pooled sections. n_targets_scored: targets used to score the edge in the decoy-calibrated inference, after removing every gene that is a ligand or receptor of the edge or of one of its 40 decoys. homophilic: ligand and receptor are the same gene. Cell types: ASC astrocytes, EX excitatory neurons, INH inhibitory neurons, MG microglia, ODC oligodendrocytes, OPC oligodendrocyte precursors, VASC vascular cells.",
+          t3, "results/09_decoy_knockoff/09c_edges_all.csv")
 
 # ---- Tables S4-S6: decoys -------------------------------------------------------
 au <- rd("09_decoy_knockoff", "26_decoys_audit_AD.csv")
@@ -130,8 +130,10 @@ add_table("S4", "Decoy pairs used in the audits of the AD cortex (six per edge)"
 dm <- rd("12_demo_audit", "12_decoy_table.csv")
 check(sum(dm$type == "real") == 767 && sum(dm$type != "real") == 4602, "tutorial data: 767 real pairs and 4,602 decoys")
 names(dm) <- c("pair", "real_pair", "type", "forest", "sender", "receiver")
+dm$in_CellChatDB_v2 <- dm$pair %in% rd("12_demo_audit", "12_pairs_in_CellChatDB.csv")$pair
+check(identical(dm$pair[dm$type != "real" & dm$in_CellChatDB_v2], "APP_SORL1"), "one tutorial decoy, APP-SORL1, is listed in CellChatDB v2")
 add_table("S5", "Real pairs and decoys of the stMLnet tutorial data",
-          "pair: ligand_receptor used as feature; real_pair: the real pair it stands for; type: real, swap_receptor, swap_ligand or matched; forest: 0 for the forest with real pairs, 1-6 for the replacement forest in which the decoy is used.",
+          "pair: ligand_receptor used as feature; real_pair: the real pair it stands for; type: real, swap_receptor, swap_ligand or matched; forest: 0 for the forest with real pairs, 1-6 for the replacement forest in which the decoy is used. Decoys were required to be absent from the ligand-receptor list distributed with stMLnet; in_CellChatDB_v2: the pair is listed in CellChatDB v2 (one decoy, APP_SORL1).",
           dm, "results/12_demo_audit/12_decoy_table.csv")
 ko <- rd("09_decoy_knockoff", "26_decoys_knockoff_AD.csv")
 check(nrow(ko) == 7200 && all(table(ko$edge) == 40), "inference decoys: 40 per edge, 7,200 rows")
@@ -156,19 +158,19 @@ sw <- data.frame(
                "Python", "COMMOT", "POT", "scanpy", "anndata", "numpy", "pandas"),
   version = c("4.4.1", "1.7.5", "0.18.0", "2.2.1", "5.4.0", "1.3.16", "4.0.3", "2.2.0.9001 (commit 75253cd)", "commit bfffc8f",
               "3.12.13", "0.0.3", "0.9.4", "1.10.4", "0.10.9", "1.26.4", "2.1.4",
-              "4.5.3", "1.7.5", "2.2.0.9001 (commit 75253cd)", "0.28", "1.1.0", "2.26.1", "4.0.5", "1.3.2", "2.0.1",
+              "4.5.3", "1.7.5", "2.2.0.9001 (commit 75253cd)", "0.28", "1.1.0", "2.26.1", "4.0.3", "1.3.2", "2.0.1",
               "3.12.16", "0.0.3", "0.9.4", "1.10.4", "0.10.9", "1.26.4", "2.1.4"),
-  platform = c(rep("Windows 11 (scripts 00-25)", 16), rep("Linux (scripts 26-31)", 16)),
-  used_for = c("all analyses of scripts 00-25 except COMMOT", "sparse matrices", "random forests", "deconvolution", "reading the Visium and single-nucleus objects",
-               "reading Stereo-seq cell-bin files", "figures", "ligand-receptor database (CellChatDB v2) and CellChat v2 audit",
+  platform = c(rep("Windows 11 (scripts 00-17 and 21-24)", 16), rep("Linux (scripts 09c, 18-20, 25, 26 and 28-31)", 16)),
+  used_for = c("all analyses of scripts 00-17 and 21-24 except COMMOT", "sparse matrices", "random forests", "deconvolution", "reading the Visium and single-nucleus objects",
+               "reading Stereo-seq cell-bin files", "Figs 2-4, S4 and S5", "ligand-receptor database (CellChatDB v2) and CellChat v2 audit",
                "network module, activity and importance functions", "COMMOT", "COMMOT audit", "optimal transport (COMMOT dependency)",
                "COMMOT dependency", "COMMOT dependency", "COMMOT dependency", "COMMOT dependency",
-               "tables, tutorial CellChat v2 run, call-level summaries, Fig. 7", "sparse matrices", "CellChat v2 on the tutorial section and environment check",
-               "CellChat dependency", "CellChat dependency", "CellChat dependency", "Fig. 7", "Fig. 7", "Additional file 2",
+               "final decoy-calibrated inference and signal injection, tutorial CellChat v2 run, call-level and forest summaries, tables, Figs 1, 5-7, S1-S3 and S6-S8", "sparse matrices", "CellChat v2 on the tutorial section and environment check",
+               "CellChat dependency", "CellChat dependency", "CellChat dependency", "Figs 1, 5-7, S1-S3 and S6-S8", "Figs 1, 5-7, S1-S3 and S6-S8", "Additional file 2",
                "COMMOT", "COMMOT on the tutorial section and environment check", "optimal transport (COMMOT dependency)",
                "COMMOT dependency", "COMMOT dependency", "COMMOT dependency", "COMMOT dependency"),
   stringsAsFactors = FALSE)
-add_table("S8", "Software versions", "Versions recorded in the run logs. Scripts 26-31 were run with the same CellChat commit and the same COMMOT, POT, scanpy, anndata, numpy and pandas versions as scripts 17 and 23; script 28a checks that this environment reproduces their results on one section.", sw, "logs/")
+add_table("S8", "Software versions", "Versions recorded in the run logs. Scripts 26 and 28-31 were run with the same CellChat commit and the same COMMOT, POT, scanpy, anndata, numpy and pandas versions as scripts 17 and 23; script 28a checks that this environment reproduces their results on one section.", sw, "logs/")
 
 # ---- Table S9: ligand identity under the two kernels --------------------------------
 k14 <- rd("14_kernel", "14_kernel_summary.csv")
@@ -207,11 +209,16 @@ a2 <- data.frame("stMLnet tutorial data (Visium)", "stMLnet_1/d", r12$type, r12$
 a3 <- data.frame("Prefrontal cortex (Stereo-seq)", r16$kernel, r16$decoy_type, r16$n_models, r16$delta_r2_median, r16$frac_models_real_higher, r16$n_cp, r16$cp_real_higher, r16$sign_p, stringsAsFactors = FALSE)
 names(a1) <- names(a2) <- names(a3) <- h
 t11 <- rbind(a1, a2, a3)
+t11$targets <- "all targets"
+fs <- rd("29_call_level", "29b_forest_sensitivity.csv")
+fs <- fs[fs$targets != "all targets", ]
+fs$kernel <- "stMLnet_1/d"
+t11 <- rbind(t11, fs[, names(t11)])
 check(identical(a1$pairs_real_higher[a1$kernel == "stMLnet_1/d"], c(14L, 18L, 10L)), "AD cortex, 1/d kernel: real forest better in 14, 18 and 10 of 26 cell-type pairs")
 check(identical(a2$pairs_real_higher, c(7L, 7L, 11L)), "tutorial data: 7, 7 and 11 of 17 cell-type pairs")
 add_table("S11", "Replacement audit: model fit of the real forests against the decoy forests",
-          "delta_r2_median: median over targets of the out-of-bag R2 of the real forest minus the mean R2 of the two replacement forests of the stated decoy type. pairs_real_higher: cell-type pairs whose median difference is positive; sign_test_p: two-sided sign test over cell-type pairs.",
-          t11, "results/21_visium_diffusion/21_replacement_summary.csv; results/12_demo_audit/12_model_r2_by_decoy_type.csv; results/16_stereoseq/16_replacement_summary.csv")
+          "delta_r2_median: median over targets of the out-of-bag R2 of the real forest minus the mean R2 of the two replacement forests of the stated decoy type. pairs_real_higher: cell-type pairs whose median difference is positive; sign_test_p: two-sided sign test over cell-type pairs. targets: all targets, or the sensitivity analyses restricted to targets whose seven forests were all fitted with the same number of features, or to targets that are not themselves a ligand or receptor among the features.",
+          t11, "results/21_visium_diffusion/21_replacement_summary.csv; results/12_demo_audit/12_model_r2_by_decoy_type.csv; results/16_stereoseq/16_replacement_summary.csv; results/29_call_level/29b_forest_sensitivity.csv")
 
 # ---- Table S12: composition and depth baselines -------------------------------------------
 cmp <- rd("21_visium_diffusion", "21_composition_summary.csv")
@@ -235,48 +242,49 @@ add_table("S13", "Spike-in power of the replacement audit",
 # ---- Table S14: decoy-calibrated inference ------------------------------------------------------
 units <- c(all = "all 37 sections", Control = "control", earlyAD = "early AD", AD = "late-stage AD", AD_DS = "DSAD")
 inf <- do.call(rbind, lapply(names(units), function(u) {
-  d <- rd("09_decoy_knockoff", paste0("09b_edges_", u, ".csv"))
+  d <- rd("09_decoy_knockoff", paste0("09c_edges_", u, ".csv"))
   d$sections <- units[u]
   d[!is.na(d$real), ]
 }))
 first <- tapply(inf$kappa == 0, inf$sections, sum)[units]
 sel   <- tapply(inf$selected, inf$sections, sum)[units]
-check(identical(as.integer(first), c(5L, 8L, 4L, 4L, 4L)), "real pair ranks first for 5, 8, 4, 4 and 4 edges (pooled, control, early AD, late-stage AD, DSAD)")
-check(identical(as.integer(sel), c(1L, 1L, 0L, 0L, 0L)), "one edge selected in the pooled sections and in controls, none in a disease group")
+check(identical(as.integer(first), c(2L, 6L, 1L, 3L, 1L)), "real pair ranks first for 2, 6, 1, 3 and 1 edges (pooled, control, early AD, late-stage AD, DSAD)")
+check(sum(sel) == 0 && sum(inf$selected_second) == 0, "no edge selected in any unit, under either gap statistic")
+check(identical(as.integer(tapply(inf$incl_kappa == 0, inf$sections, sum)[units]), c(5L, 8L, 4L, 4L, 4L)) && sum(inf$incl_selected) == 2,
+      "with the predictor genes among the responses: real pair first for 5, 8, 4, 4 and 4 edges and CDH3-CDH3 selected in two units")
 check(sum(inf$sections == "early AD") == 174, "174 edges scored in early AD")
 det <- rd("19_supp_figures", "figS5_detection_data.csv")
 inf$det_ligand <- det$det_ligand[match(inf$edge, det$edge)]
 inf$det_receptor <- det$det_receptor[match(inf$edge, det$edge)]
 check(!anyNA(inf$det_ligand) && !anyNA(inf$det_receptor), "Visium detection rates found for every edge")
-fl <- rd("29_call_level", "29_knockoff_detection_floor_edges.csv")
-fl$sections <- units[fl$unit]
-for (f in c(0.01, 0.02, 0.05)) {
-  g <- fl[fl$detection_floor == f, ]
-  v <- g$selected[match(paste(inf$sections, inf$edge), paste(g$sections, g$edge))]
-  inf[[paste0("sel_floor_", f)]] <- ifelse(is.na(v), NA, v)
-}
-g0 <- fl[fl$detection_floor == 0, ]
-check(identical(g0$selected[match(paste(inf$sections, inf$edge), paste(g0$sections, g0$edge))], as.logical(inf$selected)),
-      "script 29 reproduces the selections of script 09 for every edge and unit")
-check(sum(inf$sel_floor_0.01, na.rm = TRUE) == 0 && sum(inf$sel_floor_0.02, na.rm = TRUE) == 0 && sum(inf$sel_floor_0.05, na.rm = TRUE) == 0,
-      "no edge selected in any unit with a detection floor of 1%, 2% or 5%")
+fl <- rd("29_call_level", "29_knockoff_detection_floor.csv")
+check(all(fl$n_selected == 0), "no edge selected with a detection floor of 0, 1%, 2% or 5%")
 t14 <- data.frame(sections = inf$sections, edge = inf$edge, sender = inf$sender, ligand = inf$ligand, receptor = inf$receptor, receiver = inf$receiver,
-                  class = inf$class, n_downstream_targets = inf$n_tg, score_real = inf$real, score_decoy_median = inf$decoy_median,
-                  score_decoy_max = inf$decoy_max, p_empirical = inf$p_emp, real_ranks_first = inf$kappa == 0, tau = inf$tau,
-                  selected_fdr_0.1 = inf$selected, visium_detection_ligand = inf$det_ligand, visium_detection_receptor = inf$det_receptor,
-                  selected_floor_1pct = inf$sel_floor_0.01, selected_floor_2pct = inf$sel_floor_0.02, selected_floor_5pct = inf$sel_floor_0.05,
-                  stringsAsFactors = FALSE)
+                  class = inf$class, n_targets_scored = inf$n_tg, score_real = inf$real, score_decoy_median = inf$decoy_median,
+                  score_decoy_max = inf$decoy_max, n_decoys_scored = inf$n_decoy_scored, p_empirical = inf$p_emp, real_ranks_first = inf$kappa == 0, tau = inf$tau,
+                  selected_q_0.1 = inf$selected, visium_detection_ligand = inf$det_ligand, visium_detection_receptor = inf$det_receptor,
+                  ligand_or_receptor_among_own_targets = inf$real_gene_in_targets, score_real_without_exclusion = inf$incl_real,
+                  p_empirical_without_exclusion = inf$incl_p_emp, selected_without_exclusion = inf$incl_selected, stringsAsFactors = FALSE)
 add_table("S14", "Decoy-calibrated inference with a diffusion kernel: every edge in the pooled sections and in each diagnostic group",
-          "score: mean squared t statistic of the supply-by-receptor interaction over the edge's downstream targets, for the real pair and for its 40 decoys. p_empirical: (1 + decoys scoring at least the real pair)/41. tau: highest score minus the median. selected_fdr_0.1: selected by the multiple-knockoff filter at q = 0.1. visium_detection_*: fraction of the 108,322 spots of the 37 sections in which the ligand or receptor is detected. selected_floor_*: selected when the filter is applied only to the edges whose ligand and receptor are both detected in at least 1%, 2% or 5% of spots (empty: edge below the floor).",
-          t14, "results/09_decoy_knockoff/09b_edges_all.csv, 09b_edges_Control.csv, 09b_edges_earlyAD.csv, 09b_edges_AD.csv, 09b_edges_AD_DS.csv; results/19_supp_figures/figS5_detection_data.csv; results/29_call_level/29_knockoff_detection_floor_edges.csv")
+          "score: mean squared t statistic of the supply-by-receptor interaction over the edge's downstream targets, for the real pair and for its 40 decoys; genes that are a ligand or receptor of any of the 41 candidate pairs were removed from the targets. n_decoys_scored: decoys with a score (a decoy whose predictors are collinear has none). p_empirical: (1 + decoys scoring at least the real pair)/(1 + n_decoys_scored). tau: highest score minus the median of the 41 scores. selected_q_0.1: selected by the filter at nominal q = 0.1. visium_detection_*: fraction of the 108,322 spots of the 37 sections in which the ligand or receptor is detected. *_without_exclusion: the same quantities with the predictor genes kept among the targets.",
+          t14, "results/09_decoy_knockoff/09c_edges_all.csv, 09c_edges_Control.csv, 09c_edges_earlyAD.csv, 09c_edges_AD.csv, 09c_edges_AD_DS.csv; results/19_supp_figures/figS5_detection_data.csv")
 
 # ---- Table S15: power of the decoy-calibrated inference ----------------------------------------------
 kp <- rd("25_knockoff_power", "25_knockoff_power_summary.csv")
-check(round(kp$rank_first[kp$t0 == 3 & !is.na(kp$frac) & kp$frac == 0.3], 2) == 0.79, "t = 3 on 30% of targets: real pair first for 79% of edges")
-names(kp) <- c("expected_t", "fraction_of_targets", "n_edges", "frac_edges_real_first", "p_empirical_median", "frac_edges_p_below_0.05", "n_selected", "frac_selected")
-add_table("S15", "Power of the decoy-calibrated inference by signal injection",
-          "expected_t: expected t statistic of the injected supply-by-receptor signal on the spiked targets (0: no injection); fraction_of_targets: fraction of each edge's targets that were spiked.",
-          kp, "results/25_knockoff_power/25_knockoff_power_summary.csv")
+mx <- rd("25_knockoff_power", "25_knockoff_power_mixture.csv")
+check(nrow(kp) == 7 && nrow(mx) == 18, "power: 7 settings with signal on every edge or none, 18 with signal on a fraction of the edges")
+t15 <- rbind(
+  data.frame(expected_t = kp$t0, fraction_of_targets = kp$frac, fraction_of_edges_with_signal = ifelse(kp$t0 == 0, 0, 1), n_draws = kp$n_draws,
+             frac_edges_real_first = kp$rank_first, frac_edges_real_first_min = kp$rank_first_min, frac_edges_real_first_max = kp$rank_first_max,
+             frac_edges_p_at_most_0.05 = kp$frac_p_at_most_0.05, n_selected = kp$n_selected, n_selected_min = kp$n_selected_min, n_selected_max = kp$n_selected_max,
+             frac_carriers_selected = ifelse(kp$t0 == 0, NA, kp$frac_selected), false_discovery_proportion = NA_real_),
+  data.frame(expected_t = mx$t0, fraction_of_targets = mx$frac, fraction_of_edges_with_signal = mx$frac_edges_with_signal, n_draws = mx$n_draws,
+             frac_edges_real_first = NA_real_, frac_edges_real_first_min = NA_real_, frac_edges_real_first_max = NA_real_, frac_edges_p_at_most_0.05 = NA_real_,
+             n_selected = mx$n_selected_mean, n_selected_min = NA_real_, n_selected_max = NA_real_, frac_carriers_selected = mx$frac_carriers_selected,
+             false_discovery_proportion = mx$fdp_mean))
+add_table("S15", "Detection and false discoveries of the decoy-calibrated inference under signal injection",
+          "expected_t: expected t statistic of the injected supply-by-receptor signal on the spiked targets (0: no injection); fraction_of_targets: fraction of each edge's targets that were spiked; fraction_of_edges_with_signal: fraction of the 180 edges that carried signal, the others keeping their observed scores; n_draws: random draws of the spiked targets (and of the carrier edges). Values are means over draws, with the range where given. frac_carriers_selected: fraction of the edges with signal selected at q = 0.1; false_discovery_proportion: mean fraction of selected edges without injected signal.",
+          t15, "results/25_knockoff_power/25_knockoff_power_summary.csv, 25_knockoff_power_mixture.csv")
 
 # ---- Tables S16-S17: CellChat v2 and COMMOT -----------------------------------------------------------
 AD_LAB <- "AD cortex (37 Visium sections)"; TU_LAB <- "Breast cancer tutorial (1 Visium section)"
@@ -289,7 +297,7 @@ check(round(cs$sig_rate_real[1], 3) == 0.144 && round(ms$sig_rate_real[1], 3) ==
 names(t16) <- c("dataset", "method", "decoy_type", "n_edges", "win_rate_mean", "n_cell_type_pairs", "pairs_real_higher", "pairs_decoy_higher", "pairs_tied",
                 "sign_test_p", "call_rate_real", "call_rate_decoy")
 add_table("S16", "CellChat v2 and COMMOT: real pairs against each decoy type in the AD cortex and in the breast cancer tutorial section",
-          "win_rate_mean: mean over edges of the fraction of decoys whose mean communication probability (CellChat v2) or score (COMMOT) was exceeded by the real pair's, ties counted as half. call_rate: fraction of section-by-pair tests called significant. pairs_*: cell-type pairs whose median win rate minus 0.5 is above, below or equal to zero; sign_test_p: two-sided sign test over cell-type pairs.",
+          "win_rate_mean: mean over edges of the fraction of decoys whose mean communication probability (CellChat v2) or score (COMMOT) was exceeded by the real pair's, ties counted as half. call_rate_decoy: fraction of section-by-pair tests of the stated decoy type called significant; call_rate_real: the same fraction for all real pairs (180 edges in the cortex; rates on the edges that have the stated decoys are in Table S18). pairs_*: cell-type pairs whose median win rate minus 0.5 is above, below or equal to zero; sign_test_p: two-sided sign test over cell-type pairs.",
           t16, "results/17_cellchat/17_cellchat_summary.csv; results/23_commot/23_commot_summary.csv; results/28_tutorial_ccc/28_cellchat_summary.csv, 28_commot_summary.csv")
 ce <- rd("17_cellchat", "17_cellchat_per_edge.csv"); ce <- cbind(dataset = AD_LAB, method = "CellChat v2 (spatial mode)", ce, stringsAsFactors = FALSE)
 me <- rd("23_commot", "23_commot_per_edge.csv");     me <- cbind(dataset = AD_LAB, method = "COMMOT", me, stringsAsFactors = FALSE)
@@ -315,15 +323,16 @@ t18a <- t18[t18$decoys == "all decoys", ]
 check(nrow(t18a) == 4 && identical(as.integer(t18a$edges_real_more[t18a$dataset == "AD cortex"]), c(61L, 65L)),
       "call tests: four method-dataset rows against all decoys; AD edge counts 61 and 65")
 add_table("S18", "Significance calls of CellChat v2 and COMMOT: real pairs against their decoys, with edges and with cell-type pairs as units",
-          "decoys: the decoys against which the real pair is compared (all, or one type). call_rate_*: fraction of section-by-pair tests called significant (p < 0.05 and score > 0), by pair type. edges_*: edges whose real pair is called in more, fewer or the same fraction of sections as its decoys on average; edge_sign_p: two-sided sign test over edges (edges share genes and sections, so this count is descriptive). cp_*: cell-type pairs whose mean edge difference is above, below or equal to zero; cp_sign_p: two-sided sign test over cell-type pairs.",
+          "decoys: the decoys against which the real pair is compared (all, or one type). call_rate_*: fraction of section-by-pair tests called significant (p < 0.05 and score > 0), by pair type, over all edges. matched_rate_*: the same fractions on the edges that have decoys of the stated type. rate_difference: mean over these edges of the real pair's call rate minus that of its decoys; diff_ci_edges_* and diff_ci_pairs_*: 95% percentile bootstrap intervals from 10,000 resamples of edges or of whole cell-type pairs. donors_*: donors in which the matched rate of real pairs was above, below or equal to that of the decoys (all donors share the same pairs). edges_*: edges whose real pair is called in more, fewer or the same fraction of sections as its decoys on average; edge_sign_p: two-sided sign test over edges (edges share genes and sections, so this count is descriptive). cp_*: cell-type pairs whose mean edge difference is above, below or equal to zero; cp_sign_p: two-sided sign test over cell-type pairs.",
           t18, "results/29_call_level/29_call_tests.csv")
 t19 <- rd("29_call_level", "29_topk_summary.csv")
 nh <- rd("29_call_level", "29_topk_ad_without_homophilic.csv")
-t19 <- rbind(t19[, c("dataset", "method", "scope", "k", "n_sections", "share_real", "expected_share", "n_cell_type_pairs_top", "sections_below_expected", "sections_above_expected", "sign_p")],
+t19 <- rbind(t19[, c("dataset", "method", "scope", "k", "n_sections", "share_real", "expected_share", "n_cell_type_pairs_top", "sections_below_expected", "sections_above_expected", "n_real_total", "n_real_expected", "n_distinct_tests", "p_label_exchange")],
              data.frame(dataset = nh$dataset, method = nh$method, scope = nh$scope, k = nh$k, n_sections = NA_integer_, share_real = nh$share_real,
-                        expected_share = nh$expected_share, n_cell_type_pairs_top = NA_real_, sections_below_expected = NA_integer_, sections_above_expected = NA_integer_, sign_p = NA_real_))
+                        expected_share = nh$expected_share, n_cell_type_pairs_top = NA_real_, sections_below_expected = NA_integer_, sections_above_expected = NA_integer_,
+                        n_real_total = NA_integer_, n_real_expected = NA_real_, n_distinct_tests = NA_integer_, p_label_exchange = NA_real_))
 add_table("S19", "Share of documented pairs among the top-ranked tests of CellChat v2 and COMMOT",
-          "Within each section, all tests with a positive score (or only the significant ones) were ranked by communication probability (CellChat v2) or score (COMMOT), and the share of real pairs among the k highest was recorded (ties at the k-th score included). share_real and expected_share (the share of real pairs among all tests of the section) are means over sections; n_cell_type_pairs_top: number of sender-receiver cell-type pairs among the top-ranked tests (mean over sections). sections_below/above_expected and sign_p: sections in which the share was below or above expectation, with a two-sided sign test (AD cortex only).",
+          "Within each section, all tests with a positive score (or only the significant ones) were ranked by communication probability (CellChat v2) or score (COMMOT), and the share of real pairs among the k highest was recorded (ties at the k-th score included). share_real and expected_share (the share of real pairs among all tests of the section) are means over sections; n_cell_type_pairs_top: number of sender-receiver cell-type pairs among the top-ranked tests (mean over sections). sections_below/above_expected: sections in which the share was below or above expectation. n_real_total and n_real_expected: real pairs among all top-ranked entries and one seventh of the entries; n_distinct_tests: distinct candidate pairs (edge and candidate) among the entries. p_label_exchange: two-sided p value from the exact distribution of n_real_total when one of the seven candidates of every edge is designated real at random, the same in all sections.",
           t19, "results/29_call_level/29_topk_summary.csv; results/29_call_level/29_topk_ad_without_homophilic.csv")
 
 t20 <- rd("29_call_level", "29_topk_pair_types.csv")

@@ -104,7 +104,7 @@ rd <- function(k) read.csv(file.path(RES_DIR, IN[k]), check.names = FALSE, strin
 DEC_COL <- c(swap_ligand = "#D55E00", swap_receptor = "#0072B2", matched = "#009E73", homophilic = "#999999")
 DEC_LAB <- c(swap_ligand = "Ligand\nswapped", swap_receptor = "Receptor\nswapped", matched = "Expression-\nmatched genes", homophilic = "Homophilic\nself-pair")
 DEC_SHORT <- c(swap_ligand = "Ligand\nswap", swap_receptor = "Receptor\nswap", matched = "Matched\ngenes", homophilic = "Homo-\nphilic")
-DEC_ROT <- c(swap_ligand = "Ligand swap", swap_receptor = "Receptor swap", matched = "Matched genes", homophilic = "Homophilic")
+DEC_ROT <- c(swap_ligand = "Ligand swap", swap_receptor = "Receptor swap", matched = "Matched genes", homophilic = "Self-pair decoys")
 th_rot <- theme(axis.text.x = element_text(angle = 40, hjust = 1, vjust = 1))
 KER_COL <- c("stMLnet_1/d" = "#7F7F7F", diffusion_K0 = "#CC79A7")
 KER_LAB <- c("stMLnet_1/d" = "stMLnet kernel (1/d, untruncated)", diffusion_K0 = "Diffusion kernel (K0, 600 µm)")
@@ -207,16 +207,21 @@ pC <- ggplot(cpd, aes(decoy_type, delta, colour = decoy_type)) +
 # CellChat v2 (17) and COMMOT (23): the same tests, drawn the same way
 # =============================================================================
 sig_table <- function(net, summ, tool) {
-  sg <- aggregate(sig ~ dtype, net, function(v) c(rate = mean(v), n = length(v)))
-  sg <- data.frame(dtype = sg$dtype, rate = sg$sig[, "rate"], n = sg$sig[, "n"])
+  # real pairs and decoys on the same edges: the 162 edges with swapped and matched decoys, and the 18 homophilic edges with self-pair decoys
+  homo <- unique(net$edge[net$dtype == "homophilic"])
+  net$grp <- ifelse(net$dtype == "real", ifelse(net$edge %in% homo, "real_self", "real"), net$dtype)
+  sg <- aggregate(sig ~ grp, net, function(v) c(rate = mean(v), n = length(v)))
+  sg <- data.frame(dtype = sg$grp, rate = sg$sig[, "rate"], n = sg$sig[, "n"])
+  pooled <- mean(net$sig[net$dtype == "real"])
   for (tp in summ$decoy_type) {
     s <- summ[summ$decoy_type == tp, ]
-    check(abs(sg$rate[sg$dtype == tp] - s$sig_rate_decoy) < 1e-9 && abs(sg$rate[sg$dtype == "real"] - s$sig_rate_real) < 1e-9,
-          paste0(tool, " 显著比例：真实 ", round(s$sig_rate_real, 4), "，", tp, " ", round(s$sig_rate_decoy, 4), "（与汇总表一致）"))
+    check(abs(sg$rate[sg$dtype == tp] - s$sig_rate_decoy) < 1e-9 && abs(pooled - s$sig_rate_real) < 1e-9,
+          paste0(tool, " 显著比例：", tp, " ", round(s$sig_rate_decoy, 4), "，对应的真实配对 ", round(sg$rate[sg$dtype == if (tp == "homophilic") "real_self" else "real"], 4),
+                 "，全部 180 条真实配对合并 ", round(pooled, 4), "（与汇总表一致）"))
   }
   sg$lo <- sg$rate - 1.96 * sqrt(sg$rate * (1 - sg$rate) / sg$n)
   sg$hi <- sg$rate + 1.96 * sqrt(sg$rate * (1 - sg$rate) / sg$n)
-  sg$dtype <- factor(sg$dtype, levels = c("real", names(DEC_LAB)))
+  sg$dtype <- factor(sg$dtype, levels = c("real", "swap_ligand", "swap_receptor", "matched", "real_self", "homophilic"))
   sg$tool <- tool
   sg
 }
@@ -247,9 +252,11 @@ sig_panel <- function(sg, title) {
   ggplot(sg, aes(dtype, rate, fill = dtype)) +
     geom_col(width = 0.65, show.legend = FALSE) +
     geom_errorbar(aes(ymin = pmax(lo, 0), ymax = hi), width = 0.2, linewidth = 0.3) +
-    scale_fill_manual(values = c(real = "#333333", DEC_COL)) +
-    scale_x_discrete(labels = c(real = "Real pairs", DEC_ROT)) +
-    scale_y_continuous(labels = scales::percent_format(accuracy = 1), expand = expansion(mult = c(0, 0.1))) +
+    scale_fill_manual(values = c(real = "#333333", real_self = "#333333", DEC_COL)) +
+    geom_vline(xintercept = 4.5, linewidth = 0.3, linetype = 3, colour = "grey50") +
+    scale_x_discrete(labels = c(real = "Real pairs", real_self = "Real self-pairs", DEC_ROT)) +
+    scale_y_continuous(breaks = function(l) if (max(l) > 0.2) seq(0, 0.3, 0.1) else seq(0, 0.1, 0.02), labels = scales::percent_format(accuracy = 1),
+                       expand = expansion(mult = c(0, 0.1))) +
     labs(x = NULL, y = "Significant calls (p < 0.05)\nper section × pair", title = title) + th + th_rot +
     theme(plot.title = element_text(size = 8, face = "bold"))
 }

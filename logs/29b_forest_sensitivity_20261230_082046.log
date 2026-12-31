@@ -1,0 +1,28 @@
+[08:20:46] Log file: <PROJ_DIR>/logs/29b_forest_sensitivity_20261230_082046.log
+[08:20:46] R version: R version 4.5.3 (2026-03-11)
+[08:20:47] Check passed: AD cortex (Visium): 1288 targets
+[08:20:47] dataset = AD cortex (Visium); n_targets = 1288; n_distinct_target_genes = 900; n_forests_planned = 9016; n_forests_fitted = 9014; n_targets_all_seven = 1286; n_targets_equal_features = 1153; n_forests_fewer_than_10_features = 7720; n_targets_that_are_also_predictors = 6
+[08:20:47]   incomplete: OPC-INH ANKRD55; OPC-MG P2RY12
+[08:20:47]   AD cortex (Visium), all targets, swap_receptor: real forest better in 14 of 26 cell-type pairs (p = 0.845; 1288 targets)
+[08:20:47]   AD cortex (Visium), all targets, swap_ligand: real forest better in 18 of 26 cell-type pairs (p = 0.0755; 1288 targets)
+[08:20:47]   AD cortex (Visium), all targets, matched: real forest better in 10 of 26 cell-type pairs (p = 0.327; 1288 targets)
+[08:20:47]   AD cortex (Visium), equal number of features in all seven forests, swap_receptor: real forest better in 15 of 26 cell-type pairs (p = 0.557; 1153 targets)
+[08:20:47]   AD cortex (Visium), equal number of features in all seven forests, swap_ligand: real forest better in 17 of 26 cell-type pairs (p = 0.169; 1153 targets)
+[08:20:47]   AD cortex (Visium), equal number of features in all seven forests, matched: real forest better in 10 of 26 cell-type pairs (p = 0.327; 1153 targets)
+[08:20:47]   AD cortex (Visium), target not among the predictors, swap_receptor: real forest better in 15 of 26 cell-type pairs (p = 0.557; 1282 targets)
+[08:20:47]   AD cortex (Visium), target not among the predictors, swap_ligand: real forest better in 18 of 26 cell-type pairs (p = 0.0755; 1282 targets)
+[08:20:47]   AD cortex (Visium), target not among the predictors, matched: real forest better in 10 of 26 cell-type pairs (p = 0.327; 1282 targets)
+[08:20:47] Check passed: stMLnet tutorial data (Visium): 282 targets
+[08:20:47] dataset = stMLnet tutorial data (Visium); n_targets = 282; n_distinct_target_genes = 195; n_forests_planned = 1974; n_forests_fitted = 1974; n_targets_all_seven = 282; n_targets_equal_features = 282; n_forests_fewer_than_10_features = 637; n_targets_that_are_also_predictors = 8
+[08:20:47]   stMLnet tutorial data (Visium), all targets, swap_receptor: real forest better in 7 of 17 cell-type pairs (p = 0.629; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), all targets, swap_ligand: real forest better in 7 of 17 cell-type pairs (p = 0.629; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), all targets, matched: real forest better in 11 of 17 cell-type pairs (p = 0.332; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), equal number of features in all seven forests, swap_receptor: real forest better in 7 of 17 cell-type pairs (p = 0.629; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), equal number of features in all seven forests, swap_ligand: real forest better in 7 of 17 cell-type pairs (p = 0.629; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), equal number of features in all seven forests, matched: real forest better in 11 of 17 cell-type pairs (p = 0.332; 282 targets)
+[08:20:47]   stMLnet tutorial data (Visium), target not among the predictors, swap_receptor: real forest better in 7 of 17 cell-type pairs (p = 0.629; 274 targets)
+[08:20:47]   stMLnet tutorial data (Visium), target not among the predictors, swap_ligand: real forest better in 7 of 17 cell-type pairs (p = 0.629; 274 targets)
+[08:20:47]   stMLnet tutorial data (Visium), target not among the predictors, matched: real forest better in 11 of 17 cell-type pairs (p = 0.332; 274 targets)
+[08:20:47] Check passed: all targets: counts of scripts 10 and 12 reproduced
+[08:20:47] Tutorial pairs listed in CellChatDB v2: real 360 of 767; decoys: APP_SORL1
+[08:20:47] Done.

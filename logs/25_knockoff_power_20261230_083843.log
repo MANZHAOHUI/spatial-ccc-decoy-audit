@@ -1,0 +1,42 @@
+[08:38:45] Log file: <PROJ_DIR>/logs/25_knockoff_power_20261230_083843.log
+[08:38:45] R version: R version 4.5.3 (2026-03-11); Matrix 1.7.5
+[08:38:45] ==== Part 1: data ====
+[08:38:45] Check passed: 09c table matches the edges one to one
+[08:38:55] Check passed: Visium counts and analysis input have the same spot order
+[08:39:16] Check passed: at most six adjacent spots
+[08:39:24] ==== Part 2: injection and rescoring ====
+[08:40:40]   30 of 180 edges
+[08:41:57]   60 of 180 edges
+[08:43:16]   90 of 180 edges
+[08:44:27]   120 of 180 edges
+[08:45:43]   150 of 180 edges
+[08:47:15]   180 of 180 edges
+[08:47:15] ==== Part 3: checks and summaries ====
+[08:47:15] Check passed: without injection, scores and p values of all 180 edges equal 09c
+[08:47:15]   t0 = 0 (no injection): real pair first 1.1% of edges (1.1-1.1 over 1 draws); selected 0 (0-0)
+[08:47:15]   t0 = 2 on 10% of targets: real pair first 13.2% of edges (10.6-14.4 over 20 draws); selected 0 (0-0)
+[08:47:15]   t0 = 2 on 30% of targets: real pair first 57.3% of edges (55.6-59.4 over 20 draws); selected 103.2 (100-107)
+[08:47:15]   t0 = 3 on 10% of targets: real pair first 40% of edges (36.1-43.3 over 20 draws); selected 72 (65-78)
+[08:47:15]   t0 = 3 on 30% of targets: real pair first 81.9% of edges (80.6-82.8 over 20 draws); selected 147.3 (145-149)
+[08:47:15]   t0 = 5 on 10% of targets: real pair first 81.1% of edges (80-82.2 over 20 draws); selected 145.9 (144-148)
+[08:47:15]   t0 = 5 on 30% of targets: real pair first 96.2% of edges (96.1-96.7 over 20 draws); selected 173.2 (173-174)
+[08:47:20]   t0 = 2 on 10% of targets, 10% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 2 on 10% of targets, 25% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 2 on 10% of targets, 50% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 2 on 30% of targets, 10% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 2 on 30% of targets, 25% of edges with signal: carriers selected 36.5%, mean false discovery proportion 0.007
+[08:47:20]   t0 = 2 on 30% of targets, 50% of edges with signal: carriers selected 57.1%, mean false discovery proportion 0.018
+[08:47:20]   t0 = 3 on 10% of targets, 10% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 3 on 10% of targets, 25% of edges with signal: carriers selected 0%, mean false discovery proportion 0
+[08:47:20]   t0 = 3 on 10% of targets, 50% of edges with signal: carriers selected 37.5%, mean false discovery proportion 0.022
+[08:47:20]   t0 = 3 on 30% of targets, 10% of edges with signal: carriers selected 82.5%, mean false discovery proportion 0
+[08:47:20]   t0 = 3 on 30% of targets, 25% of edges with signal: carriers selected 82%, mean false discovery proportion 0.039
+[08:47:20]   t0 = 3 on 30% of targets, 50% of edges with signal: carriers selected 81.9%, mean false discovery proportion 0.013
+[08:47:20]   t0 = 5 on 10% of targets, 10% of edges with signal: carriers selected 79.8%, mean false discovery proportion 0
+[08:47:20]   t0 = 5 on 10% of targets, 25% of edges with signal: carriers selected 81%, mean false discovery proportion 0.039
+[08:47:20]   t0 = 5 on 10% of targets, 50% of edges with signal: carriers selected 81%, mean false discovery proportion 0.014
+[08:47:20]   t0 = 5 on 30% of targets, 10% of edges with signal: carriers selected 96.3%, mean false discovery proportion 0
+[08:47:20]   t0 = 5 on 30% of targets, 25% of edges with signal: carriers selected 96.1%, mean false discovery proportion 0.033
+[08:47:20]   t0 = 5 on 30% of targets, 50% of edges with signal: carriers selected 96.2%, mean false discovery proportion 0.011
+[08:47:27] Saved figS8_knockoff_power.png / .pdf (180 x 78 mm, 600 dpi)
+[08:47:27] Done.

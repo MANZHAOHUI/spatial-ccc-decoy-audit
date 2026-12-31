@@ -1,0 +1,40 @@
+[08:10:38] Log file: <PROJ_DIR>/logs/09c_response_exclusion_20261230_081038.log
+[08:10:38] R version: R version 4.5.3 (2026-03-11); Matrix 1.7.5
+[08:10:38] ==== Part 1: data ====
+[08:10:38] Check passed: the 18 homophilic edges take the self-pair decoys of 09b
+[08:10:38] Check passed: 180 edges with 40 decoys each
+[08:10:38] Edges whose ligand or receptor is one of their own targets: 40; with any of the 41 candidate pairs: 155; targets removed per edge: median 3, range 0-10
+[08:10:53] Check passed: Visium counts and analysis input have the same spot order
+[08:11:14] Check passed: at most six adjacent spots
+[08:11:15] ==== Part 2: scores ====
+[08:12:49]   30 of 180 edges
+[08:14:19]   60 of 180 edges
+[08:15:40]   90 of 180 edges
+[08:16:52]   120 of 180 edges
+[08:18:17]   150 of 180 edges
+[08:19:57]   180 of 180 edges
+[08:19:57] ==== Part 3: tables and filter ====
+[08:19:57] Check passed: all: scores without the exclusion reproduce scripts 09/09b (largest difference 7.1e-12)
+[08:19:57] Check passed: all: p values and selections without the exclusion equal 09b
+[08:19:57]   all, predictor genes excluded: 180 edges, real first 2 (expected 4.4), p <= 0.05 for 5, selected 0 (highest minus second: 0)
+[08:19:57]   all, predictor genes included: 180 edges, real first 5 (expected 4.4), p <= 0.05 for 8, selected 1 (highest minus second: 1)
+[08:19:57] Check passed: Control: scores without the exclusion reproduce scripts 09/09b (largest difference 2.1e-11)
+[08:19:57] Check passed: Control: p values and selections without the exclusion equal 09b
+[08:19:57]   Control, predictor genes excluded: 180 edges, real first 6 (expected 4.4), p <= 0.05 for 8, selected 0 (highest minus second: 0)
+[08:19:57]   Control, predictor genes included: 180 edges, real first 8 (expected 4.4), p <= 0.05 for 9, selected 1 (highest minus second: 3)
+[08:19:57] Check passed: earlyAD: scores without the exclusion reproduce scripts 09/09b (largest difference 5e-12)
+[08:19:57] Check passed: earlyAD: p values and selections without the exclusion equal 09b
+[08:19:57]   earlyAD, predictor genes excluded: 174 edges, real first 1 (expected 4.2), p <= 0.05 for 3, selected 0 (highest minus second: 0)
+[08:19:57]   earlyAD, predictor genes included: 174 edges, real first 4 (expected 4.2), p <= 0.05 for 7, selected 0 (highest minus second: 0)
+[08:19:57] Check passed: AD: scores without the exclusion reproduce scripts 09/09b (largest difference 1.1e-12)
+[08:19:58] Check passed: AD: p values and selections without the exclusion equal 09b
+[08:19:58]   AD, predictor genes excluded: 180 edges, real first 3 (expected 4.4), p <= 0.05 for 5, selected 0 (highest minus second: 0)
+[08:19:58]   AD, predictor genes included: 180 edges, real first 4 (expected 4.4), p <= 0.05 for 8, selected 0 (highest minus second: 0)
+[08:19:58] Check passed: AD_DS: scores without the exclusion reproduce scripts 09/09b (largest difference 6.3e-13)
+[08:19:58] Check passed: AD_DS: p values and selections without the exclusion equal 09b
+[08:19:58]   AD_DS, predictor genes excluded: 180 edges, real first 1 (expected 4.4), p <= 0.05 for 5, selected 0 (highest minus second: 0)
+[08:19:58]   AD_DS, predictor genes included: 180 edges, real first 4 (expected 4.4), p <= 0.05 for 8, selected 0 (highest minus second: 1)
+[08:19:58] Real pair first in both late-stage AD and DSAD: 0; selected 0
+[08:19:58] Scores of the pooled sections with and without the exclusion: Spearman 0.885
+[08:20:02] Result saved: <DATA_DIR>/derived/09c_response_exclusion.rds
+[08:20:02] Done.

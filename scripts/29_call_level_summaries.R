@@ -1,14 +1,20 @@
 # =============================================================================
 # 29_call_level_summaries.R
 # Project: multilayer spatial signalling networks in the Alzheimer's disease cortical microenvironment
-# Purpose: summaries of the decoy audits at the level at which users read the output, computed from the result tables of scripts 09b, 17, 19,
+# Purpose: summaries of the decoy audits at the level at which users read the output, computed from the result tables of scripts 09c, 17, 19,
 #   23, 26 and 28. No method is rerun.
 #   (1) Significance calls of CellChat v2 and COMMOT, real pair against all its decoys and against each decoy type, with edges and with
 #       cell-type pairs as units. Edges share genes and sections, so the cell-type pair is the unit of inference, as in the stMLnet replacement
-#       audit; edge counts are descriptive.
+#       audit; edge counts are descriptive. Rates of real pairs are given for the edges that have decoys of the stated type (matched rates), so
+#       that real pairs and decoys are compared on the same edges. The difference in call rate is given with 95% bootstrap intervals that
+#       resample edges or whole cell-type pairs, and by donor (one section per donor): the donors share one fixed panel of pairs, so donor
+#       counts show consistency across donors and not replication across pairs.
 #   (2) The top of each method's ranking: within each section, the share of documented (real) pairs among the k highest-scoring tests
 #       (k = 10, 20, 50), against the share of real pairs among all tests of that section (1 in 7), and which pair types fill the top.
-#   (3) Decoy-calibrated inference with a floor on Visium detection: the multiple-knockoff filter of script 09 applied to the edges whose
+#       Reference distribution: label exchange within edges. For every edge one of its seven candidates is designated 'real' at random, the
+#       same one in every section, with the ranking held fixed; the exact distribution of the number of 'real' entries in the top k follows by
+#       convolution over edges. It respects the reuse of the same pairs in every section, which a test over sections does not.
+#   (3) Decoy-calibrated inference with a floor on Visium detection: the filter of script 09c applied to the edges whose
 #       ligand and receptor are both detected in at least 1%, 2% or 5% of spots.
 #   (4) Gene diversity of the feature sets compared with the composition baseline (real pairs, first ligand-swapped decoys, first matched decoys).
 # Input: PROJ_DIR/results/ (09_decoy_knockoff, 17_cellchat, 19_supp_figures, 23_commot, 28_tutorial_ccc).
@@ -25,6 +31,8 @@ TOP_K    <- c(10, 20, 50)
 FLOORS   <- c(0.01, 0.02, 0.05)
 K_DECOY  <- 40      # decoys per edge in the decoy-calibrated inference (script 09)
 Q_FDR    <- 0.1     # target FDR (script 09)
+N_BOOT   <- 10000   # bootstrap resamples
+SEED     <- 20260914
 UNITS    <- c(all = "All 37 sections", Control = "Control", earlyAD = "Early AD", AD = "Late-stage AD", AD_DS = "DSAD")
 
 for (d in c(OUT_DIR, LOG_DIR)) {
@@ -105,6 +113,16 @@ call_tests <- do.call(rbind, lapply(NET, function(x) {
     w <- edge_diff(x, ds)
     if (is.null(w)) return(NULL)
     e_pos <- sum(w$diff > 0); e_neg <- sum(w$diff < 0)
+    # matched comparison on the edges that have decoys of this type
+    y <- x[x$edge %in% w$edge & (x$dtype == "real" | (if (ds == "all decoys") x$dtype != "real" else x$dtype == ds)), ]
+    rs_ <- tapply(y$sig[y$dtype == "real"], y$section[y$dtype == "real"], mean)
+    ds_ <- tapply(y$sig[y$dtype != "real"], y$section[y$dtype != "real"], mean)
+    dn <- snap0(rs_ - ds_[names(rs_)])
+    set.seed(SEED)
+    b_edge <- replicate(N_BOOT, mean(sample(w$diff, replace = TRUE)))
+    cs <- tapply(w$diff, w$cp, sum); cn <- tapply(w$diff, w$cp, length)
+    b_cp <- replicate(N_BOOT, { i <- sample(length(cs), replace = TRUE); sum(cs[i]) / sum(cn[i]) })
+    one <- length(rs_) == 1
     cpd <- snap0(tapply(w$diff, w$cp, mean))
     c_pos <- sum(cpd > 0); c_neg <- sum(cpd < 0)
     out <- data.frame(method = x$method[1], dataset = x$dataset[1], decoys = ds, n_sections = length(unique(x$section)), n_edges = nrow(w),
@@ -114,10 +132,18 @@ call_tests <- do.call(rbind, lapply(NET, function(x) {
                       edges_real_more = e_pos, edges_real_fewer = e_neg, edges_tied = sum(w$diff == 0),
                       edge_sign_p = binom.test(e_pos, max(1, e_pos + e_neg))$p.value,
                       n_cell_type_pairs = length(cpd), cp_real_more = c_pos, cp_real_fewer = c_neg, cp_tied = sum(cpd == 0),
-                      cp_sign_p = binom.test(c_pos, max(1, c_pos + c_neg))$p.value, stringsAsFactors = FALSE)
+                      cp_sign_p = binom.test(c_pos, max(1, c_pos + c_neg))$p.value,
+                      matched_rate_real = mean(y$sig[y$dtype == "real"]), matched_rate_decoy = mean(y$sig[y$dtype != "real"]), rate_difference = mean(w$diff),
+                      diff_ci_edges_low = unname(quantile(b_edge, 0.025)), diff_ci_edges_high = unname(quantile(b_edge, 0.975)),
+                      diff_ci_pairs_low = unname(quantile(b_cp, 0.025)), diff_ci_pairs_high = unname(quantile(b_cp, 0.975)),
+                      donors_real_more = if (one) NA_integer_ else sum(dn > 0), donors_real_fewer = if (one) NA_integer_ else sum(dn < 0),
+                      donors_tied = if (one) NA_integer_ else sum(dn == 0), stringsAsFactors = FALSE)
     log_msg(x$method[1], ", ", x$dataset[1], ", real against ", ds, ": edges real called more often ", e_pos, ", less often ", e_neg,
             " (p = ", signif(out$edge_sign_p, 3), "); cell-type pairs ", c_pos, " vs ", c_neg, ", tied ", out$cp_tied, " of ", length(cpd),
-            " (p = ", signif(out$cp_sign_p, 3), ")")
+            " (p = ", signif(out$cp_sign_p, 3), "); matched rates ", round(100 * out$matched_rate_real, 2), "% vs ", round(100 * out$matched_rate_decoy, 2), "%, difference ",
+            round(100 * out$rate_difference, 2), " points (95% interval over edges ", round(100 * out$diff_ci_edges_low, 2), " to ", round(100 * out$diff_ci_edges_high, 2),
+            ", over cell-type pairs ", round(100 * out$diff_ci_pairs_low, 2), " to ", round(100 * out$diff_ci_pairs_high, 2), ")",
+            if (!one) paste0("; donors ", out$donors_real_more, " vs ", out$donors_real_fewer, ", tied ", out$donors_tied) else "")
     out
   }))
 }))
@@ -162,20 +188,40 @@ names(nsec)[5] <- "n_sections"
 topk <- merge(topk, nsec)
 topk$sections_below_expected <- NA_integer_
 topk$sections_above_expected <- NA_integer_
-topk$sign_p <- NA_real_
+topk$n_real_total <- NA_integer_
+topk$n_real_expected <- NA_real_
+topk$p_label_exchange <- NA_real_
+label_exchange <- function(x, scope, k) {
+  y <- if (scope == "all tests") x else x[x$sig, ]
+  y <- y[y$score > 0, ]
+  top <- do.call(rbind, lapply(split(y, y$section), function(s) if (nrow(s) < k) NULL else s[s$score >= sort(s$score, decreasing = TRUE)[k], ]))
+  tab <- table(factor(top$edge), factor(top$set, levels = 0:6))
+  obs <- sum(tab[, 1]); pr <- 1
+  for (i in seq_len(nrow(tab))) {
+    out <- numeric(length(pr) + max(tab[i, ]))
+    for (j in tab[i, ]) out[seq_along(pr) + j] <- out[seq_along(pr) + j] + pr / 7
+    pr <- out
+  }
+  lo <- sum(pr[seq_len(obs + 1)]); hi <- sum(pr[(obs + 1):length(pr)])
+  list(obs = obs, exp = sum(tab) / 7, p = min(1, 2 * min(lo, hi)), n_edges = nrow(tab), n_tests = sum(tab > 0))
+}
+topk$n_distinct_tests <- NA_integer_
 for (i in seq_len(nrow(topk))) {
   s <- topk_sec[topk_sec$method == topk$method[i] & topk_sec$dataset == topk$dataset[i] & topk_sec$scope == topk$scope[i] & topk_sec$k == topk$k[i], ]
   b <- sum(s$share_real < s$expected_share); a <- sum(s$share_real > s$expected_share)
   topk$sections_below_expected[i] <- b
   topk$sections_above_expected[i] <- a
-  if (nrow(s) > 1) topk$sign_p[i] <- binom.test(b, b + a)$p.value
+  x <- NET[[which(vapply(NET, function(z) z$method[1] == topk$method[i] && z$dataset[1] == topk$dataset[i], logical(1)))]]
+  le <- label_exchange(x, topk$scope[i], topk$k[i])
+  topk$n_real_total[i] <- le$obs; topk$n_real_expected[i] <- le$exp; topk$p_label_exchange[i] <- le$p; topk$n_distinct_tests[i] <- le$n_tests
 }
 topk <- topk[order(topk$dataset, topk$method, topk$scope, topk$k), ]
 for (i in seq_len(nrow(topk))) {
   log_msg(topk$method[i], ", ", topk$dataset[i], ", ", topk$scope[i], ", top ", topk$k[i], ": real share ", round(topk$share_real[i], 3),
           " (expected ", round(topk$expected_share[i], 3), "; cell-type pairs in the top ", round(topk$n_cell_type_pairs_top[i], 1), "; ",
           topk$n_sections[i], " sections; below/above expected ",
-          topk$sections_below_expected[i], "/", topk$sections_above_expected[i], if (!is.na(topk$sign_p[i])) paste0(", p = ", signif(topk$sign_p[i], 3)) else "", ")")
+          topk$sections_below_expected[i], "/", topk$sections_above_expected[i], "; ", topk$n_real_total[i], " real entries against ",
+          round(topk$n_real_expected[i], 1), " expected, ", topk$n_distinct_tests[i], " distinct tests, label exchange within edges p = ", signif(topk$p_label_exchange[i], 3), ")")
 }
 # AD cortex without homophilic edges and decoys (the self-pair decoys score high in both methods)
 topk_nohomo <- do.call(rbind, lapply(NET[1:2], function(x) {
@@ -232,11 +278,11 @@ mk_filter <- function(kappa, tau, K, q) {   # identical to script 09
 det <- rd("19_supp_figures", "figS5_detection_data.csv")[, c("edge", "det_ligand", "det_receptor", "det_min")]
 floor_edges <- list()
 floor_tab <- do.call(rbind, lapply(names(UNITS), function(u) {
-  e <- rd("09_decoy_knockoff", paste0("09b_edges_", u, ".csv"))
+  e <- rd("09_decoy_knockoff", paste0("09c_edges_", u, ".csv"))
   e <- e[!is.na(e$real), ]
   e <- merge(e, det, by = "edge", all.x = TRUE)
   check(!anyNA(e$det_min), paste0(UNITS[u], ": every edge has its Visium detection rate"))
-  check(identical(mk_filter(e$kappa, e$tau, K_DECOY, Q_FDR), as.logical(e$selected)), paste0(UNITS[u], ": filter reproduces the selections of script 09"))
+  check(identical(mk_filter(e$kappa, e$tau, K_DECOY, Q_FDR), as.logical(e$selected)), paste0(UNITS[u], ": filter reproduces the selections of script 09c"))
   out <- do.call(rbind, lapply(c(0, FLOORS), function(f) {
     s <- e[e$det_min >= f, ]
     sel <- mk_filter(s$kappa, s$tau, K_DECOY, Q_FDR)
@@ -249,7 +295,8 @@ floor_tab <- do.call(rbind, lapply(names(UNITS), function(u) {
 floor_edges <- do.call(rbind, floor_edges)
 for (i in seq_len(nrow(floor_tab))) log_msg("  ", floor_tab$unit[i], ", floor ", floor_tab$detection_floor[i], ": ", floor_tab$n_edges[i], " edges, ",
                                             floor_tab$n_real_first[i], " real first, ", floor_tab$n_selected[i], " selected")
-check(all(floor_tab$n_selected[floor_tab$detection_floor > 0] == 0), "no edge is selected in any unit once edges below a 1% detection floor are removed")
+check(all(floor_tab$n_selected == 0), "no edge is selected in any unit without a detection floor")
+check(all(floor_tab$n_selected[floor_tab$detection_floor > 0] == 0), "no edge is selected in any unit with a detection floor of 1%, 2% or 5%")
 
 # =============================================================================
 # (4) Gene diversity of the feature sets in the composition comparison

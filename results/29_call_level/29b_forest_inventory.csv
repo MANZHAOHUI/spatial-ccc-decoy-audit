@@ -1,0 +1,3 @@
+"dataset","n_targets","n_distinct_target_genes","n_forests_planned","n_forests_fitted","n_targets_all_seven","n_targets_equal_features","n_forests_fewer_than_10_features","n_targets_that_are_also_predictors"
+"AD cortex (Visium)",1288,900,9016,9014,1286,1153,7720,6
+"stMLnet tutorial data (Visium)",282,195,1974,1974,282,282,637,8

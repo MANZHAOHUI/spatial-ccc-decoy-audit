@@ -6,12 +6,12 @@
 #   figS2_samples: sample checks - XIST and Y-linked gene expression against recorded sex (02b); median genes detected per spot (02).
 #   figS3_deconvolution: agreement of RCTD with the authors' SPOTlight at sample-mean level; mean cell-type weights per layer (04).
 #   figS4_niche: mean cell-type weights per niche; niche fractions per section (05).
-#   figS5_detection: real-pair score in the decoy competition test (09b) against Visium detection rates of ligand/receptor (whether sparse genes score higher).
+#   figS5_detection: real-pair score in the decoy-calibrated inference (09c) against Visium detection rates of ligand/receptor (whether sparse genes score higher).
 #   Also logged: (1) near-field share of the 1/d weight on the Visium hexagonal lattice (central spot of a section, within 300 µm); (2) sign tests of the 10/12 feature-level win rates
-#   summarised per cell-type pair; (3) absolute level of real-pair and decoy scores in 09b (mean t² ≈ 1 under the null).
+#   summarised per cell-type pair; (3) absolute level of real-pair and decoy scores in 09c (mean t² ≈ 1 under the null).
 #   Key numbers in the figures are checked one by one against the script logs (any mismatch stops the script).
 # Input: result tables of 02, 02b, 02d, 04, 05, 10 and 12 under PROJ_DIR/results/; 07_visium_counts.rds,
-#       09_decoy_scores.rds and 09b_homophilic.rds under DATA_DIR/derived/.
+#       09c_response_exclusion.rds under DATA_DIR/derived/.
 # Output: figures and plotting data tables under PROJ_DIR/results/19_supp_figures/; log.
 # Environment: Windows + RStudio. Run the whole script with the Source button; about 1 minute.
 # =============================================================================
@@ -286,20 +286,19 @@ cp_sign(r10, sub("^([^|]+)\\|[^|]+\\|[^|]+\\|([^|]+)$", "\\1-\\2", r10$edge), "A
 cp_sign(r12, sub("\\|.*$", "", r12$edge), "示范数据")
 
 # =============================================================================
-# figS5_detection: 09b real-pair score against gene detection rate; absolute level of scores
+# figS5_detection: 09c real-pair score against gene detection rate; absolute level of scores
 # =============================================================================
 log_msg("==== figS5_detection ====")
-for (f in c("07_visium_counts.rds", "09_decoy_scores.rds", "09b_homophilic.rds")) {
+for (f in c("07_visium_counts.rds", "09c_response_exclusion.rds")) {
   if (!file.exists(file.path(DERIVED_DIR, f))) stop("找不到 ", f)
 }
 if (!requireNamespace("Matrix", quietly = TRUE)) stop("缺少 R 包 Matrix")
 suppressPackageStartupMessages(library(Matrix))   # row names and comparison operators of sparse count matrices need the Matrix namespace
-r09 <- readRDS(file.path(DERIVED_DIR, "09_decoy_scores.rds"))
-r09b <- readRDS(file.path(DERIVED_DIR, "09b_homophilic.rds"))
-E <- r09$edges
-tb <- r09b$tables[["all"]]
-check(nrow(tb) == 180 && setequal(tb$edge, E$edge), "09b 合并单元结果表含 180 条边")
-log_msg("09b 合并单元：真实配对得分（下游靶基因 S×R 的 t² 均值）中位数 ", round(median(tb$real), 3), "，诱饵得分中位数的中位数 ",
+r09c <- readRDS(file.path(DERIVED_DIR, "09c_response_exclusion.rds"))
+E <- r09c$edges
+tb <- r09c$tables[["all"]]
+check(nrow(tb) == 180 && setequal(tb$edge, E$edge), "09c 合并单元结果表含 180 条边")
+log_msg("09c 合并单元：真实配对得分（下游靶基因 S×R 的 t² 均值）中位数 ", round(median(tb$real), 3), "，诱饵得分中位数的中位数 ",
         round(median(tb$decoy_median), 3), "，诱饵最大值的中位数 ", round(median(tb$decoy_max), 3), "（全部为零假设时 t² 均值约 1）")
 vc <- readRDS(file.path(DERIVED_DIR, "07_visium_counts.rds"))
 if (is.list(vc) && !inherits(vc, "Matrix")) vc <- vc[[1]]
@@ -312,16 +311,17 @@ invisible(gc())
 tb$det_ligand <- det[E$ligand[match(tb$edge, E$edge)]]
 tb$det_receptor <- det[E$receptor[match(tb$edge, E$edge)]]
 tb$det_min <- pmin(tb$det_ligand, tb$det_receptor)
-log_msg("入选边的配体/受体检出率：")
-print(tb[tb$selected, c("edge", "real", "p_emp", "det_ligand", "det_receptor")], row.names = FALSE, digits = 3)
+log_msg("真实配对排第一的边及其配体/受体检出率（入选 ", sum(tb$selected), " 条）：")
+print(tb[tb$kappa == 0, c("edge", "real", "p_emp", "det_ligand", "det_receptor")], row.names = FALSE, digits = 3)
 rho_det <- cor(tb$det_min, tb$real, method = "spearman")
 log_msg("真实配对得分与配体/受体检出率较低者的 Spearman 相关：", round(rho_det, 3), "（180 条边）")
-tb$status <- ifelse(tb$selected, "Selected (FDR 0.1)", ifelse(tb$kappa == 0, "Real pair ranks first", "Other"))
-tb$status <- factor(tb$status, levels = c("Other", "Real pair ranks first", "Selected (FDR 0.1)"))
-pS5 <- ggplot(tb, aes(det_min, real, colour = status)) +
+check(sum(tb$selected) == 0, "合并单元没有入选的边")
+tb$status <- factor(ifelse(tb$kappa == 0, "Real pair ranks first", "Other"), levels = c("Other", "Real pair ranks first"))
+tb <- tb[order(tb$status), ]
+pS5 <- ggplot(tb, aes(det_min, real, colour = status, shape = status)) +
   geom_point(size = 1.2, alpha = 0.9) +
   scale_x_log10(labels = function(v) paste0(signif(100 * v, 2), "%")) + scale_y_log10() +
-  scale_colour_manual(values = c("grey60", "#0072B2", "#D55E00"), name = NULL) +
+  scale_colour_manual(values = c("grey60", "#0072B2"), name = NULL) + scale_shape_manual(values = c(16, 17), name = NULL) +
   labs(x = "Detection rate of the less-detected gene of the pair (fraction of spots)", y = "Real-pair score (all 37 sections)") +
   th + theme(legend.position = "top")
 save_fig(pS5, "figS5_detection", 75)
